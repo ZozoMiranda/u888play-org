@@ -1,1 +1,1 @@
-{"buildCommand":"npm run build:jogos","outputDirectory":"dist/jogos","installCommand":"npm ci","trailingSlash":true}
+{"buildCommand":"npm run build:play","outputDirectory":"dist/play","installCommand":"npm ci","trailingSlash":true}
