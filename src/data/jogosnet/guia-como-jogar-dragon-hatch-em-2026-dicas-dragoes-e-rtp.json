@@ -1,0 +1,192 @@
+{
+ "site": "guia",
+ "id": "como-jogar-dragon-hatch-em-2026-dicas-dragoes-e-rtp",
+ "slug": "dragon-hatch-dragoes-e-barra-de-coleta",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Dragon Hatch: dragões e barra de coleta",
+ "meta": {
+  "title": "Dragon Hatch: Guia dos 4 Dragões e da Barra de Coleta",
+  "description": "Manual do Dragon Hatch (PG Soft): como a barra de coleta funciona, o que fazem os dragões da Terra, Água, Fogo e a Rainha, RTP 96,83% e cuidados. 18+.",
+  "h1": "Dragon Hatch: guia dos quatro dragões e da barra de coleta"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O coração do Dragon Hatch não está nos símbolos, mas na barra acima da grade. É ela que acorda os dragões e cria as cascatas mais longas. Este manual explica a barra passo a passo e o que cada dragão faz quando desperta."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Dado"
+     ],
+     "rows": [
+      [
+       "Provedor",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x5, pagamento por grupos (cluster)"
+      ],
+      [
+       "Cascata",
+       "Sim, a cada vitória"
+      ],
+      [
+       "RTP",
+       "96,83%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.027x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como a barra de coleta funciona",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Cada símbolo que faz parte de um grupo premiado explode.",
+      "Os símbolos que explodem são contados na barra acima da grade.",
+      "Novos símbolos caem e, se formarem outro grupo, a contagem continua.",
+      "Ao atingir 10, 30, 50 e 70 símbolos no mesmo giro, um dragão desperta.",
+      "Quando a sequência de cascatas termina, a barra volta a zero."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que cada dragão faz",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Dragão",
+      "Gatilho",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Terra",
+       "10 símbolos",
+       "Remove da grade todos os naipes (símbolos de menor valor)"
+      ],
+      [
+       "Água",
+       "30 símbolos",
+       "Coloca 4 Wilds em posições aleatórias"
+      ],
+      [
+       "Fogo",
+       "50 símbolos",
+       "Preenche a grade com um símbolo em padrão quadriculado"
+      ],
+      [
+       "Rainha Dragão",
+       "70 símbolos",
+       "Transforma símbolos baixos em altos ou em Wilds"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O efeito de um dragão costuma criar novos grupos, e a contagem segue. Por isso um único giro pode acordar mais de um dragão."
+    }
+   ]
+  },
+  {
+   "h2": "Símbolos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Menor valor: naipes de pedra (ouros, paus, copas e espadas).",
+      "Maior valor: dragões bebês verde, azul e vermelho e o Olho da Rainha Dragão.",
+      "Wild: substitui os outros símbolos para completar grupos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como acompanhar uma sessão",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Observe a barra, não só os prêmios: ela mostra quão perto o giro chegou de cada dragão.",
+      "Sessões médias mostram melhor o ritmo do jogo do que dez giros soltos.",
+      "Se usar o automático, configure limite de perda."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cuidados",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "A barra zera ao fim de cada sequência: não existe \"carga\" acumulada entre giros.",
+      "Não há horário pagante; cada giro é sorteado pelo gerador de números aleatórios.",
+      "Defina limite de gasto e tempo antes de começar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quantos símbolos acordam a Rainha Dragão?"
+    },
+    {
+     "t": "p",
+     "x": "70 símbolos premiados no mesmo giro."
+    },
+    {
+     "t": "h3",
+     "x": "A barra guarda progresso entre giros?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ela volta a zero quando as cascatas terminam."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Dragon Hatch?"
+    },
+    {
+     "t": "p",
+     "x": "96,83%, com volatilidade média."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, na demo oficial da PG Soft."
+    }
+   ]
+  }
+ ]
+}

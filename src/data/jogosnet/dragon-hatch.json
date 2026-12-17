@@ -79,28 +79,21 @@
    "h2": "Símbolos de pagamento",
    "blocks": [
     {
-     "t": "p",
-     "x": "GRUPO"
-    },
-    {
-     "t": "p",
-     "x": "SÍMBOLOS"
-    },
-    {
-     "t": "p",
-     "x": "Menor valor"
-    },
-    {
-     "t": "p",
-     "x": "Naipes de baralho esculpidos em pedra (ouros, paus, copas e espadas)"
-    },
-    {
-     "t": "p",
-     "x": "Maior valor"
-    },
-    {
-     "t": "p",
-     "x": "Dragões bebês (verde, azul e vermelho) e o Olho da Rainha Dragão"
+     "t": "table",
+     "head": [
+      "Grupo",
+      "Símbolos"
+     ],
+     "rows": [
+      [
+       "Menor valor",
+       "Naipes de baralho esculpidos em pedra (ouros, paus, copas e espadas)"
+      ],
+      [
+       "Maior valor",
+       "Dragões bebês (verde, azul e vermelho) e o Olho da Rainha Dragão"
+      ]
+     ]
     },
     {
      "t": "p",
@@ -132,32 +125,18 @@
        "Water Dragon (Água)",
        "30",
        "Adiciona 4 Wilds em posições aleatórias"
+      ],
+      [
+       "Fire Dragon (Fogo)",
+       "50",
+       "Insere um símbolo aleatório (exceto Wild) em padrão quadriculado"
+      ],
+      [
+       "Dragon Queen (Rainha)",
+       "70",
+       "Transforma símbolos de baixo pagamento em de alto pagamento ou em Wilds"
       ]
      ]
-    },
-    {
-     "t": "p",
-     "x": "Fire Dragon (Fogo)"
-    },
-    {
-     "t": "p",
-     "x": "50"
-    },
-    {
-     "t": "p",
-     "x": "Insere um símbolo aleatório (exceto Wild) em padrão quadriculado"
-    },
-    {
-     "t": "p",
-     "x": "Dragon Queen (Rainha)"
-    },
-    {
-     "t": "p",
-     "x": "70"
-    },
-    {
-     "t": "p",
-     "x": "Transforma símbolos de baixo pagamento em de alto pagamento ou em Wilds"
     },
     {
      "t": "p",
@@ -248,7 +227,7 @@
     },
     {
      "t": "p",
-     "x": "Os ganhos são sempre aleatórios, teste o jogo em diferentes horários e escolha o que for mais confortável para você."
+     "x": "Não. Cada giro é sorteado de forma independente, e o horário não muda a chance de ganhar. Termos como \"horário pagante\" não descrevem nenhum mecanismo real do jogo."
     },
     {
      "t": "h3",
@@ -273,10 +252,6 @@
     {
      "t": "p",
      "x": "Sim, você pode jogar Dragon Hatch na u888 junto com diversos outros slots online disponíveis na plataforma."
-    },
-    {
-     "t": "p",
-     "x": "-----------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -354,5 +329,7 @@
     }
    ]
   }
- ]
+ ],
+ "id": "dragon-hatch",
+ "site": "jogos"
 }

@@ -1,0 +1,232 @@
+{
+ "site": "brasil",
+ "id": "dragon-hatch",
+ "slug": "dragon-hatch",
+ "tipo": "jogo",
+ "demo": "dragon-hatch",
+ "nome": "Dragon Hatch",
+ "meta": {
+  "title": "Dragon Hatch: RTP 96,83%, Dragões e Orçamento em Resumo",
+  "description": "Dragon Hatch em resumo: RTP 96,83%, volatilidade média, grupos de 4+, barra de coleta com 4 dragões e teto de 2.027x. Para quem quer menos oscilação. 18+.",
+  "h1": "Dragon Hatch em resumo: os dragões, os números e para quem serve"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Dragon Hatch é um slot da PG Soft com RTP de 96,83%, volatilidade média, grade 5x5, pagamento por grupos de 4 ou mais símbolos e prêmio máximo de 2.027x. Uma barra de coleta acorda quatro dragões dentro do mesmo giro. Não tem compra de bônus nem rodadas grátis tradicionais."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: RTP alto e teto baixo. É um slot para sessões mais estáveis, não para quem busca prêmios de dezenas de milhares de vezes a aposta."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x5"
+      ],
+      [
+       "Forma de pagar",
+       "Grupos de 4+ iguais (horizontal ou vertical)"
+      ],
+      [
+       "RTP",
+       "96,83%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.027x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A barra de coleta em uma tabela",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Marca",
+      "Dragão",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "10",
+       "Terra",
+       "Remove naipes (baixo valor)"
+      ],
+      [
+       "30",
+       "Água",
+       "+4 Wilds aleatórios"
+      ],
+      [
+       "50",
+       "Fogo",
+       "Símbolo aleatório em padrão xadrez"
+      ],
+      [
+       "70",
+       "Rainha",
+       "Baixo valor vira alto valor ou Wild"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A barra zera a cada giro."
+    }
+   ]
+  },
+  {
+   "h2": "Comparação rápida com outros slots do catálogo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Jogo",
+      "RTP",
+      "Volatilidade",
+      "Ganho máximo"
+     ],
+     "rows": [
+      [
+       "Dragon Hatch",
+       "96,83%",
+       "Média",
+       "2.027x"
+      ],
+      [
+       "Wild Bandito",
+       "96,73%",
+       "Média",
+       "25.000x"
+      ],
+      [
+       "Sweet Bonanza",
+       "96,48%",
+       "Média-alta a alta",
+       "21.100x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dragon Hatch tem o maior RTP do trio e o menor teto. Na prática, oscila menos."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade média, uma referência é aposta por giro = limite da sessão ÷ 120. Com R$ 60 de limite, R$ 0,50 por giro."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta antes de começar.",
+      "Não aumentar a aposta para recuperar perdas.",
+      "Parar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "RTP de 96,83%",
+       "Teto de 2.027x"
+      ],
+      [
+       "Volatilidade média",
+       "Barra zera a cada giro"
+      ],
+      [
+       "Mecânica clara e visual",
+       "Sem rodadas grátis tradicionais"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem quer uma sessão mais estável e gosta de progressão dentro do giro. Quem procura bônus de compra ou prêmios muito altos deve olhar outros jogos. A demo desta página mostra em poucos minutos como a barra se comporta."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Dragon Hatch?"
+    },
+    {
+     "t": "p",
+     "x": "96,83%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "2.027x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "A barra de coleta acumula entre giros?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ela zera a cada nova rodada."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário pagante?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é independente e aleatório."
+    }
+   ]
+  }
+ ]
+}

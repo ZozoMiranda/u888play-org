@@ -1,0 +1,198 @@
+{
+ "site": "guia",
+ "id": "aviator",
+ "slug": "aviator",
+ "tipo": "jogo",
+ "demo": null,
+ "nome": "Aviator",
+ "meta": {
+  "title": "Aviator na U888: Regras, Cash Out e Aposta Dupla",
+  "description": "Manual do Aviator da Spribe: como funciona o multiplicador, cash out manual e automático, aposta dupla, RTP de 97%, Provably Fair e checklist antes de jogar. 18+.",
+  "h1": "Aviator: manual de regras, cash out e aposta dupla"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Aviator, da Spribe, não é um slot: é um crash game. Não há rolos nem símbolos, só um avião subindo e um multiplicador crescendo até cair. Este manual explica as regras de uma rodada, os dois tipos de cash out, a aposta dupla e a conta que todo jogador precisa fazer antes de usar duas apostas."
+    }
+   ]
+  },
+  {
+   "h2": "Dados oficiais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Spribe"
+      ],
+      [
+       "Categoria",
+       "Crash game"
+      ],
+      [
+       "Mecânica",
+       "Multiplicador crescente e retirada antes da queda"
+      ],
+      [
+       "RTP",
+       "97%"
+      ],
+      [
+       "Resultado",
+       "Gerado por RNG, com verificação Provably Fair"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 1: a rodada",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Antes da decolagem há uma janela curta para definir a aposta.",
+      "O avião decola e o multiplicador sobe a partir de 1,00x.",
+      "Você clica em cash out quando quiser: recebe a aposta vezes o multiplicador daquele instante.",
+      "Se o avião cair antes do clique, a aposta da rodada é perdida."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: aposta de R$ 10 e cash out em 2,50x devolvem R$ 25. A queda pode acontecer em 1,01x ou muito acima disso, sem aviso."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 2: cash out automático",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Você define um multiplicador, por exemplo 1,80x, e o jogo retira a aposta sozinho ao atingi-lo. Se o avião cair antes, a aposta é perdida do mesmo jeito. O automático não muda a chance de ganhar; ele só evita decisões por impulso."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 3: aposta dupla",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dois painéis independentes permitem duas apostas na mesma rodada, cada uma com sua saída. A conta que importa: para que a saída mais cedo cubra o custo da rodada inteira, o valor que ela devolve precisa ser igual ou maior que a soma das duas apostas."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Apostas",
+      "Saída do painel 1",
+      "Retorno do painel 1",
+      "Custo total",
+      "Cobre a rodada?"
+     ],
+     "rows": [
+      [
+       "R$ 5 + R$ 5",
+       "1,50x",
+       "R$ 7,50",
+       "R$ 10",
+       "Não"
+      ],
+      [
+       "R$ 5 + R$ 5",
+       "2,00x",
+       "R$ 10,00",
+       "R$ 10",
+       "Empata"
+      ],
+      [
+       "R$ 8 + R$ 2",
+       "1,30x",
+       "R$ 10,40",
+       "R$ 10",
+       "Sim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 4: RTP e Provably Fair",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O RTP de 97% é uma média de muitas rodadas e não prevê sessão. O sistema Provably Fair permite verificar, depois da rodada, que o resultado não foi alterado. Isso não significa que dá para prever a próxima queda."
+    }
+   ]
+  },
+  {
+   "h2": "Checklist antes de jogar na U888",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Defina limite de perda e de tempo.",
+      "Decida antes o estilo de saída e configure o cash out automático.",
+      "Se usar aposta dupla, faça a conta da tabela acima.",
+      "Faça pausas: as rodadas são rápidas.",
+      "Nunca aumente a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não funciona",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sinais, robôs, \"hacks\" e horários pagantes não funcionam. O resultado é gerado no servidor e cada rodada é independente. Desconfie de quem pede pagamento por \"padrões\" ou pede senha e depósito em conta de terceiros."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Aviator?"
+    },
+    {
+     "t": "p",
+     "x": "97%, segundo a Spribe."
+    },
+    {
+     "t": "h3",
+     "x": "O cash out automático aumenta a chance de ganhar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ele apenas executa a retirada no multiplicador que você escolheu."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para prever quando o avião cai?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O resultado é aleatório e independente da rodada anterior."
+    },
+    {
+     "t": "h3",
+     "x": "Aposta dupla protege contra perdas?"
+    },
+    {
+     "t": "p",
+     "x": "Só se a primeira saída devolver pelo menos o valor das duas apostas somadas."
+    }
+   ]
+  }
+ ],
+ "og": "/img/og/og-aviator.webp"
+}

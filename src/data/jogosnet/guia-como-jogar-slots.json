@@ -1,0 +1,210 @@
+{
+ "site": "guia",
+ "id": "como-jogar-slots",
+ "slug": "como-jogar-slots",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Como jogar slots",
+ "meta": {
+  "title": "Como Jogar Slots na U888: Guia Prático de Primeira Sessão",
+  "description": "Guia prático para jogar slots na U888: termos da tela, RNG, RTP e volatilidade, como escolher o primeiro jogo, passo a passo e limites. Para iniciantes, 18+.",
+  "h1": "Como jogar slots na U888: guia prático para a primeira sessão"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Este guia é um roteiro de primeira sessão: o que cada termo da tela significa, como o resultado é decidido, como escolher um jogo e o que configurar antes de girar. Ao final, há uma lista de verificação para usar sempre."
+    }
+   ]
+  },
+  {
+   "h2": "Os termos da tela",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Termo",
+      "O que significa"
+     ],
+     "rows": [
+      [
+       "Rolos",
+       "Colunas que giram e mostram os símbolos"
+      ],
+      [
+       "Linhas ou formas de ganhar",
+       "Caminhos ou regras que definem uma combinação premiada"
+      ],
+      [
+       "Wild",
+       "Curinga: substitui outros símbolos"
+      ],
+      [
+       "Scatter",
+       "Símbolo que costuma ativar rodadas grátis, em qualquer posição"
+      ],
+      [
+       "Rodadas grátis",
+       "Giros do bônus, sem descontar saldo"
+      ],
+      [
+       "Cascata",
+       "Símbolos vencedores somem e novos caem no lugar"
+      ],
+      [
+       "Multiplicador",
+       "Número que multiplica o prêmio"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como o resultado é decidido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O resultado vem do RNG, o gerador de números aleatórios. No momento em que você clica em girar, a combinação já está definida. Cada giro é independente: perder várias vezes não \"acumula\" prêmio, e ganhar não \"esfria\" o jogo. Por isso não existe horário pagante."
+    }
+   ]
+  },
+  {
+   "h2": "Os dois números do painel",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Número",
+      "O que indica",
+      "Como usar"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "Percentual médio devolvido em milhões de giros (ex.: 96% = R$ 96 a cada R$ 100, em média)",
+       "Compare jogos; não use como previsão de sessão"
+      ],
+      [
+       "Volatilidade",
+       "Frequência e tamanho dos prêmios",
+       "Baixa/média para sessões estáveis; alta para prêmios raros e maiores"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como escolher o primeiro jogo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Prefira volatilidade média e regras curtas, como Donny Dough, Wild Bandito ou Dragon Hatch.",
+      "Abra a tela de informações e leia os bônus.",
+      "Jogue a demo grátis por 10 a 15 minutos.",
+      "Só então escolha a aposta com dinheiro real."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Configuração antes de girar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Limite de gasto: quanto você aceita perder na sessão.",
+      "Limite de tempo: quanto tempo vai jogar.",
+      "Meta de saída: em que valor de ganho você para.",
+      "Aposta por giro: uma referência prudente é o limite de gasto dividido por 120 a 200.",
+      "Autoplay: se usar, configure limite de perda."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Aumentar a aposta para recuperar perdas.",
+      "Comprar bônus caro nas primeiras rodadas.",
+      "Acreditar em sinais, robôs ou horários.",
+      "Jogar cansado, irritado ou depois de beber."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Lista de verificação",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Antes de jogar",
+      "Feito?"
+     ],
+     "rows": [
+      [
+       "Li as regras e o RTP do jogo",
+       "Sim / Não"
+      ],
+      [
+       "Testei a demo",
+       "Sim / Não"
+      ],
+      [
+       "Defini limite de gasto, tempo e meta",
+       "Sim / Não"
+      ],
+      [
+       "Escolhi aposta compatível com a volatilidade",
+       "Sim / Não"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o melhor slot para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Um de volatilidade média e regras simples, testado antes na demo."
+    },
+    {
+     "t": "h3",
+     "x": "O que é RTP?"
+    },
+    {
+     "t": "p",
+     "x": "O percentual médio que o jogo devolve ao longo de milhões de giros. Não prevê o resultado de uma sessão."
+    },
+    {
+     "t": "h3",
+     "x": "Existe estratégia para ganhar?"
+    },
+    {
+     "t": "p",
+     "x": "Não existe estratégia que garanta ganho. O que existe é controle de orçamento e tempo."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim. Muitos jogos têm demo oficial com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

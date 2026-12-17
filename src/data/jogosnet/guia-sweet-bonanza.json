@@ -1,0 +1,214 @@
+{
+ "site": "guia",
+ "id": "sweet-bonanza",
+ "slug": "sweet-bonanza",
+ "tipo": "jogo",
+ "demo": "sweet-bonanza",
+ "nome": "Sweet Bonanza",
+ "meta": {
+  "title": "Sweet Bonanza: Regras, Bombas e Ante Bet na U888",
+  "description": "Manual do Sweet Bonanza da Pragmatic Play: pagamento em qualquer lugar com 8+ símbolos, cascata, bombas de 2x a 100x, Ante Bet, compra de bônus e RTP 96,48%. 18+.",
+  "h1": "Sweet Bonanza: manual de regras, bombas multiplicadoras e Ante Bet"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sweet Bonanza, da Pragmatic Play, é um dos slots mais jogados do Brasil. A regra principal é simples, mas há dois detalhes que mudam o custo da sessão: o Ante Bet e a compra de bônus. Este manual explica cada regra na ordem em que ela acontece e termina com um checklist para jogar na U888."
+    }
+   ]
+  },
+  {
+   "h2": "Dados oficiais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "6 rolos x 5 linhas"
+      ],
+      [
+       "Forma de pagar",
+       "Pagamento em qualquer lugar (8+ símbolos iguais)"
+      ],
+      [
+       "RTP",
+       "96,48%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta a alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x a aposta"
+      ],
+      [
+       "Recursos",
+       "Cascata, bombas multiplicadoras, rodadas grátis, Ante Bet, compra de bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 1: quando um giro paga",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existem linhas. O prêmio acontece quando 8 ou mais símbolos iguais aparecem em qualquer lugar da grade. Quanto mais símbolos iguais, maior o pagamento."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grupo",
+      "Símbolos",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Frutas",
+       "Banana, uva, melancia, ameixa, maçã",
+       "Menor"
+      ],
+      [
+       "Doces",
+       "Azul, verde, roxo",
+       "Maior"
+      ],
+      [
+       "Coração vermelho",
+       "Doce em forma de coração",
+       "Mais alto entre os comuns"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 2: cascata (Tumble)",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depois de cada prêmio, os símbolos vencedores somem e novos caem do alto. Se formarem nova combinação, ela paga, e o processo continua até não haver mais vitória."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 3: rodadas grátis",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Ativação: 4 ou mais pirulitos (Scatter) em qualquer posição.",
+      "Quantidade: 10 rodadas grátis.",
+      "Bombas multiplicadoras: aparecem só no bônus, com valores de 2x a 100x.",
+      "Aplicação: no fim de cada sequência de cascatas, os valores das bombas na tela são somados e aplicados ao ganho daquela sequência."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 4: Ante Bet e compra de bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Custo",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Ante Bet",
+       "+25% em cada giro",
+       "Dobra a chance de ativar as rodadas grátis"
+      ],
+      [
+       "Compra de bônus",
+       "100x a aposta",
+       "Entra direto nas rodadas grátis"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nenhuma das duas garante prêmio. As duas aumentam o gasto. A compra de bônus pode não estar disponível em todas as plataformas e mercados."
+    }
+   ]
+  },
+  {
+   "h2": "Checklist para jogar na U888",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Teste a demo grátis desta página por pelo menos 50 giros.",
+      "Conte quantas vezes 8 ou mais símbolos iguais apareceram.",
+      "Observe como as bombas são somadas no fim da cascata, se o bônus aparecer.",
+      "Decida antes se vai usar Ante Bet: ele encarece cada giro em 25%.",
+      "Defina limite de gasto, de tempo e de ganho.",
+      "Use aposta que aguente uma sequência longa sem prêmio: a volatilidade é alta."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não funciona",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existe horário pagante, \"slot quente\" ou sinal que antecipe o bônus. Cada giro é independente e definido por gerador de números aleatórios. O RTP de 96,48% é uma média de longo prazo."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quantos símbolos são necessários para ganhar?"
+    },
+    {
+     "t": "p",
+     "x": "8 ou mais símbolos iguais em qualquer lugar da tela."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto valem as bombas multiplicadoras?"
+    },
+    {
+     "t": "p",
+     "x": "De 2x a 100x. Elas só aparecem nas rodadas grátis e são somadas no fim da sequência de cascatas."
+    },
+    {
+     "t": "h3",
+     "x": "Vale a pena usar o Ante Bet?"
+    },
+    {
+     "t": "p",
+     "x": "Ele dobra a chance de ativar o bônus, mas cada giro fica 25% mais caro. Só use se isso couber no seu limite de gasto."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "21.100x a aposta, segundo a Pragmatic Play."
+    }
+   ]
+  }
+ ]
+}

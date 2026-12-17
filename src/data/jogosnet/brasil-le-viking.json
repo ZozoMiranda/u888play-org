@@ -1,0 +1,230 @@
+{
+ "site": "brasil",
+ "id": "le-viking",
+ "slug": "le-viking",
+ "tipo": "jogo",
+ "demo": "le-viking",
+ "nome": "Le Viking",
+ "meta": {
+  "title": "Le Viking: RTP 96,32%, Hold and Win e 4 Bônus em Resumo",
+  "description": "Le Viking em resumo: RTP 96,32%, volatilidade alta, 15.625 formas, Raid Spins, caldeirão, multiplicadores de casa até x10 e quatro bônus. 18+.",
+  "h1": "Le Viking em resumo: Raid Spins, bônus e quanto arriscar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Le Viking, da Hacksaw Gaming (2024), é um slot de volatilidade alta com RTP de 96,32%, grade 6x5, 15.625 formas de ganhar e prêmio máximo de 10.000x. O potencial está no Raid Spins (hold and win com 6+ moedas) e em quatro bônus com multiplicadores de casa, trevos e um caldeirão que recolhe valores."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: os bônus são escalonados de 3 a 6 FS e os mais fortes são raros. Exige orçamento planejado."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2024"
+      ],
+      [
+       "Grade",
+       "6 colunas x 5 linhas"
+      ],
+      [
+       "Formas de ganhar",
+       "15.625"
+      ],
+      [
+       "RTP",
+       "96,32%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ],
+      [
+       "Estilo",
+       "Hold and win"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Raid Spins",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Ativação: 6 ou mais moedas no jogo base.",
+      "Vidas: 3, recarregadas a cada novo símbolo útil.",
+      "Símbolos pegajosos: moedas, diamantes e trevos.",
+      "Fim: moedas e diamantes revelam valores; trevo verde multiplica vizinhos; trevo dourado multiplica todos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os quatro bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Bônus",
+      "Multiplicadores de casa",
+      "Diferencial"
+     ],
+     "rows": [
+      [
+       "3 FS",
+       "Berserk",
+       "x2 nas casas dos FS",
+       "Caldeirão Mágico recolhe valores"
+      ],
+      [
+       "4 FS",
+       "Valkyrie",
+       "4 casas em x3",
+       "Mesma lógica, base mais forte"
+      ],
+      [
+       "5 FS",
+       "Ragnarök",
+       "5 casas em x5",
+       "Ponto de partida alto"
+      ],
+      [
+       "6 FS",
+       "Journey to Valhalla",
+       "6 casas em x10",
+       "Sem moedas de bronze e prata"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Em todos: símbolo Coração soma +1 vida máxima, até 5."
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A compra do Berserk tem RTP informado de 96,29%, quase igual ao do jogo base. Comprar não aumenta a expectativa de retorno; só concentra o gasto. Converta para reais antes: com aposta de R$ 1, uma compra de 100x custa R$ 100."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade alta, use como referência aposta por giro = limite da sessão ÷ 200. Com R$ 100 de limite, R$ 0,50 por giro."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta definidos antes.",
+      "Sem aumentar aposta para recuperar perdas.",
+      "Parar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Quatro níveis de bônus com progressão clara",
+       "Bônus fortes são raros"
+      ],
+      [
+       "Caldeirão e trevos criam combinações grandes",
+       "Muitos elementos para acompanhar"
+      ],
+      [
+       "Raid Spins acontece no jogo base",
+       "Valores baixos são comuns no Raid Spins"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem gosta de hold and win e aceita volatilidade alta. Quem procura prêmios frequentes e simples pode preferir slots de linhas com volatilidade média. A demo nesta página mostra o ritmo do Raid Spins em poucos minutos."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Le Viking?"
+    },
+    {
+     "t": "p",
+     "x": "96,32% no jogo base. A compra do Berserk tem RTP informado de 96,29%."
+    },
+    {
+     "t": "h3",
+     "x": "Quantas vidas existem nos bônus?"
+    },
+    {
+     "t": "p",
+     "x": "3, recarregáveis. O Coração aumenta o máximo em 1, até 5."
+    },
+    {
+     "t": "h3",
+     "x": "O que diferencia o Journey to Valhalla?"
+    },
+    {
+     "t": "p",
+     "x": "Começa com 6 multiplicadores de casa em x10 e não tem moedas de bronze e prata."
+    },
+    {
+     "t": "h3",
+     "x": "Existe hora certa para cair bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Os resultados são aleatórios e independentes do horário."
+    }
+   ]
+  }
+ ]
+}

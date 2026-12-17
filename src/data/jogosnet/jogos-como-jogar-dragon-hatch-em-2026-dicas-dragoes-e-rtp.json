@@ -1,0 +1,158 @@
+{
+ "site": "jogos",
+ "id": "como-jogar-dragon-hatch-em-2026-dicas-dragoes-e-rtp",
+ "slug": "dragon-hatch-dicas-para-iniciantes",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Dragon Hatch: dicas para iniciantes",
+ "meta": {
+  "title": "Dragon Hatch: 7 Dicas para Quem Está Começando",
+  "description": "Começando no Dragon Hatch? Sete dicas simples: entender grupos e cascatas, acompanhar a barra dos dragões, apostar baixo, usar a demo e evitar mitos. 18+.",
+  "h1": "Dragon Hatch: 7 dicas para quem está começando"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Dragon Hatch é um slot da PG Soft com dragões bebês, ovos e uma caverna cheia de cristais. Ele não tem linhas de pagamento, o que confunde quem vem de jogos clássicos. Estas sete dicas ajudam a entender o jogo sem pressa."
+    }
+   ]
+  },
+  {
+   "h2": "1. Esqueça as linhas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Você ganha formando grupos de símbolos iguais encostados uns nos outros, na horizontal ou na vertical, numa grade de 5x5. Não importa se estão da esquerda para a direita."
+    }
+   ]
+  },
+  {
+   "h2": "2. Entenda a cascata",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando um grupo paga, os símbolos somem e outros caem no lugar. Se formarem um novo grupo, você ganha de novo no mesmo giro. É por isso que um giro pode render várias vitórias seguidas."
+    }
+   ]
+  },
+  {
+   "h2": "3. Olhe para a barra de cima",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada símbolo que some conta na barra acima da grade. Quando a contagem chega a certos números no mesmo giro, um dragão acorda:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Contagem",
+      "Dragão",
+      "O que faz"
+     ],
+     "rows": [
+      [
+       "10",
+       "Terra",
+       "Tira os símbolos mais baratos da tela"
+      ],
+      [
+       "30",
+       "Água",
+       "Coloca 4 curingas (Wilds)"
+      ],
+      [
+       "50",
+       "Fogo",
+       "Espalha um mesmo símbolo pela grade"
+      ],
+      [
+       "70",
+       "Rainha",
+       "Troca símbolos baratos por caros ou curingas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "4. Saiba o que os números dizem",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O RTP é de 96,83%: em média, o jogo devolve R$ 96,83 a cada R$ 100 apostados, ao longo de milhões de giros. A volatilidade é média, ou seja, prêmios com frequência razoável. Nenhum desses números prevê a sua sessão."
+    }
+   ]
+  },
+  {
+   "h2": "5. Comece na demo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A demo usa créditos fictícios. Jogue 10 a 15 minutos e veja com que frequência a barra chega aos dragões."
+    }
+   ]
+  },
+  {
+   "h2": "6. Aposte baixo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com R$ 30 de limite, uma aposta de cerca de R$ 0,20 por giro dá tempo de conhecer o jogo. Se o limite acabar, pare."
+    }
+   ]
+  },
+  {
+   "h2": "7. Não acredite em mitos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Não existe horário em que os dragões acordam mais.",
+      "A barra zera depois de cada giro; perder várias vezes não \"carrega\" o próximo.",
+      "Sinais e robôs não preveem o resultado."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O Dragon Hatch é bom para iniciantes?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, a volatilidade média e as regras visuais ajudam quem está começando."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "2.027 vezes a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "O que é a Rainha Dragão?"
+    },
+    {
+     "t": "p",
+     "x": "O efeito mais forte do jogo, ativado com 70 símbolos premiados no mesmo giro."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para jogar no celular?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, o jogo funciona em celulares e tablets."
+    }
+   ]
+  }
+ ]
+}

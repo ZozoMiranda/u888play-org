@@ -1,0 +1,197 @@
+{
+ "site": "guia",
+ "id": "apostas-online",
+ "slug": "apostas-online-passo-a-passo",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Apostas online passo a passo",
+ "meta": {
+  "title": "Apostas Online Passo a Passo: do Cadastro ao Saque",
+  "description": "Manual de apostas online no Brasil: checar autorização (Lei 14.790/2023), cadastro, depósito por PIX, odds, rollover, saque e regras de segurança. 18+.",
+  "h1": "Apostas online passo a passo: do cadastro ao saque, com segurança"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Este manual organiza tudo o que acontece numa primeira experiência com apostas online, na ordem real: checar a casa, criar a conta, depositar, apostar e sacar. Em cada etapa, o que conferir e onde costumam estar os erros."
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 1: checar se a casa é autorizada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No Brasil, as apostas de quota fixa são reguladas pela Lei 14.790/2023. Antes de criar conta, consulte a lista oficial de empresas autorizadas divulgada pelo Ministério da Fazenda."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verifique",
+      "Por quê"
+     ],
+     "rows": [
+      [
+       "Autorização do Ministério da Fazenda",
+       "Indica que a empresa pode operar no mercado regulado"
+      ],
+      [
+       "CNPJ e dados da empresa no site",
+       "Transparência sobre quem opera a plataforma"
+      ],
+      [
+       "Termos de uso e política de privacidade",
+       "Regras claras sobre dados, bônus e saques"
+      ],
+      [
+       "Canais de atendimento",
+       "Caminho para resolver problemas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 2: cadastro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O cadastro pede dados pessoais e credenciais de acesso. A verificação de identidade pode exigir documentos, e-mail, telefone ou reconhecimento facial. Use dados verdadeiros: divergências costumam travar o saque mais tarde."
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 3: depósito",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Use apenas contas no seu nome.",
+      "Comece com um valor pequeno, que você aceita gastar como lazer.",
+      "Confira o depósito mínimo na área de pagamentos.",
+      "O PIX costuma ser o método mais rápido."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 4: escolher o tipo de aposta",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "Como funciona",
+      "Ponto de atenção"
+     ],
+     "rows": [
+      [
+       "Slots",
+       "Giros com resultado aleatório",
+       "Confira RTP e volatilidade"
+      ],
+      [
+       "Apostas esportivas",
+       "Palpites sobre eventos",
+       "Odds indicam probabilidade, não certeza"
+      ],
+      [
+       "Crash games (Aviator)",
+       "Multiplicador sobe até cair",
+       "Decisões em segundos; use cash out automático"
+      ],
+      [
+       "Cassino ao vivo",
+       "Mesas transmitidas em tempo real",
+       "Regras e ritmo variam por mesa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 5: entender odds e rollover",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Odds: indicam o retorno potencial de uma aposta esportiva. Odd 2,00 com aposta de R$ 10 retorna R$ 20 se você acertar.",
+      "Rollover: quantas vezes o valor de um bônus precisa ser apostado antes de virar saldo sacável. Bônus de R$ 50 com rollover 10x exige R$ 500 em apostas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 6: apostar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O valor deve caber no orçamento separado antes, não no saldo da conta bancária. Uma referência prudente para slots é apostar por giro entre 1/120 e 1/200 do limite da sessão."
+    }
+   ]
+  },
+  {
+   "h2": "Etapa 7: sacar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Na área de saques, informe a conta de destino no seu nome. Prazos variam por método e plataforma. Se você aceitou bônus, confira se o rollover já foi cumprido."
+    }
+   ]
+  },
+  {
+   "h2": "Regras de segurança",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Limite de gasto e de tempo definidos antes.",
+      "Não aumentar apostas para recuperar perdas.",
+      "Ler as condições de qualquer bônus antes de aceitar.",
+      "Nunca compartilhar senha nem depositar em conta de terceiros."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Como saber se uma bet é legalizada?"
+    },
+    {
+     "t": "p",
+     "x": "Confira a lista oficial de autorizadas do Ministério da Fazenda e os dados da empresa no site."
+    },
+    {
+     "t": "h3",
+     "x": "O que é rollover?"
+    },
+    {
+     "t": "p",
+     "x": "O número de vezes que o valor do bônus precisa ser apostado antes de virar saldo sacável."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para ganhar dinheiro com apostas?"
+    },
+    {
+     "t": "p",
+     "x": "Apostas são entretenimento com risco de perda. Não são fonte de renda."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o valor mínimo para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Varia por plataforma. Confira o depósito mínimo e a aposta mínima antes."
+    }
+   ]
+  }
+ ]
+}

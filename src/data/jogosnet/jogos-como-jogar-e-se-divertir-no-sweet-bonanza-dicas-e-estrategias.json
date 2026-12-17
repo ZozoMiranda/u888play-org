@@ -1,0 +1,156 @@
+{
+ "site": "jogos",
+ "id": "como-jogar-e-se-divertir-no-sweet-bonanza-dicas-e-estrategias",
+ "slug": "sweet-bonanza-dicas-para-iniciantes",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Sweet Bonanza: dicas para iniciantes",
+ "meta": {
+  "title": "Sweet Bonanza: Dicas para Iniciantes Jogarem com Calma",
+  "description": "Primeira vez no Sweet Bonanza? Entenda como ganhar com 8 símbolos, o que são o pirulito e as bombas, por que evitar compra de bônus no começo e como usar a demo. 18+.",
+  "h1": "Sweet Bonanza: dicas para iniciantes jogarem com calma"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Sweet Bonanza é um dos slots mais conhecidos da Pragmatic Play, com doces e frutas coloridos. Ele parece agitado, mas a regra é simples. Veja o que um iniciante precisa saber antes de girar."
+    }
+   ]
+  },
+  {
+   "h2": "Como você ganha",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não há linhas. Você ganha quando aparecem 8 ou mais símbolos iguais em qualquer lugar da tela de 6x5. Depois, esses símbolos somem e outros caem: é a cascata, que pode dar mais de uma vitória no mesmo giro."
+    }
+   ]
+  },
+  {
+   "h2": "Os símbolos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Quais são",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Frutas",
+       "Banana, uva, melancia, ameixa e maçã",
+       "Menor"
+      ],
+      [
+       "Doces",
+       "Azul, verde, roxo e coração vermelho",
+       "Maior"
+      ],
+      [
+       "Pirulito",
+       "Scatter",
+       "Ativa as rodadas grátis com 4 ou mais"
+      ],
+      [
+       "Bomba colorida",
+       "Multiplicador",
+       "Só no bônus, de 2x a 100x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 4 ou mais pirulitos, você ganha 10 rodadas grátis. Nelas aparecem as bombas coloridas, que multiplicam os prêmios ao fim de cada cascata."
+    }
+   ]
+  },
+  {
+   "h2": "O que os números significam",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "RTP de cerca de 96,5%: em média, R$ 96,50 voltam a cada R$ 100, em milhões de giros.",
+      "Volatilidade média para alta: os prêmios podem demorar.",
+      "Ganho máximo: 21.100 vezes a aposta, algo raro."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Dicas para começar",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Jogue a demo grátis por alguns minutos.",
+      "Defina um limite, por exemplo R$ 30, e uma hora para parar.",
+      "Aposte baixo: com R$ 30, cerca de R$ 0,20 por giro.",
+      "Deixe o Ante Bet desligado no começo: ele deixa cada giro 25% mais caro.",
+      "Evite comprar o bônus: custa cerca de 100 vezes a aposta.",
+      "Se perder o limite, pare. Não aumente a aposta para recuperar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Jogos parecidos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Fruit Party: frutas e pagamento por grupos.",
+      "Gates of Olympus: mesma regra de 8 símbolos, com tema grego.",
+      "Starlight Princess: estilo anime e bônus parecido."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quantos símbolos preciso para ganhar?"
+    },
+    {
+     "t": "p",
+     "x": "8 ou mais iguais, em qualquer posição."
+    },
+    {
+     "t": "h3",
+     "x": "O que é o pirulito?"
+    },
+    {
+     "t": "p",
+     "x": "O Scatter, que ativa as rodadas grátis."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para jogar no celular?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, em iOS e Android."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, na demo oficial."
+    }
+   ]
+  }
+ ]
+}

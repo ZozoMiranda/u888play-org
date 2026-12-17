@@ -341,10 +341,6 @@
     {
      "t": "p",
      "x": "Sim, é possível jogar o jogo do coelho de graça através da versão demo."
-    },
-    {
-     "t": "p",
-     "x": "---------------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -451,5 +447,6 @@
    "story": true
   }
  ],
- "nome": "Fortune Rabbit"
+ "nome": "Fortune Rabbit",
+ "id": "fortune-rabbit"
 }

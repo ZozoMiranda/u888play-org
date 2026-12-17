@@ -1,0 +1,250 @@
+{
+ "site": "brasil",
+ "id": "reign-of-rome",
+ "slug": "reign-of-rome",
+ "tipo": "jogo",
+ "demo": "reign-of-rome",
+ "nome": "Reign of Rome",
+ "meta": {
+  "title": "Reign of Rome: RTP 96,27%, LootLines e Bônus em Resumo",
+  "description": "Reign of Rome em resumo: RTP 96,27%, volatilidade alta, 19 linhas, tributos de 1x a 500x e multiplicadores até x25, LootBar e 3 bônus. 18+.",
+  "h1": "Reign of Rome em resumo: tributos, LootBar e quanto arriscar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Reign of Rome, da Hacksaw Gaming (2024), é um slot de volatilidade alta com RTP de 96,27%, grade 5x5, 19 linhas e prêmio máximo de 15.000x. Os tributos formam LootLines que somam valores (até 500x) e multiplicam o total (até x25). Nos bônus, a LootBar guarda tributos de giros perdidos."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: um dos tetos mais altos do catálogo Hacksaw, com oscilação compatível. Orçamento pequeno e limites claros são essenciais."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5 colunas x 5 linhas"
+      ],
+      [
+       "Linhas",
+       "19"
+      ],
+      [
+       "RTP",
+       "96,27%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "15.000x"
+      ],
+      [
+       "Recurso central",
+       "Tributos e LootLines"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tabela dos tributos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tributo",
+      "Cor",
+      "Efeito",
+      "Faixa"
+     ],
+     "rows": [
+      [
+       "Adding",
+       "Azul",
+       "Soma",
+       "1x a 10x"
+      ],
+      [
+       "Revealing Adding",
+       "Azul com cruz",
+       "Revela soma",
+       "15x a 500x"
+      ],
+      [
+       "Multiplying",
+       "Laranja",
+       "Multiplica",
+       "x2 a x5"
+      ],
+      [
+       "Revealing Multiplying",
+       "Vermelho",
+       "Revela multiplicador",
+       "x6 a x25"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cálculo: da esquerda para a direita. Multiplicador na 1ª posição vale como soma. Exemplo: x3, 4x, 1x, x2 = (3+4+1) x 2 = 16x."
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Bônus",
+      "Giros",
+      "Diferença"
+     ],
+     "rows": [
+      [
+       "3 FS",
+       "Path to Power",
+       "10",
+       "Tributos de valor mais alto com mais frequência"
+      ],
+      [
+       "4 FS",
+       "This is Rome",
+       "10",
+       "LootBar de 5 casas guarda tributos de giros sem prêmio; paga ao completar"
+      ],
+      [
+       "5 FS",
+       "Fight for Glory",
+       "10",
+       "LootBar começa com 20x por casa e acumula até o fim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A compra do This is Rome tem RTP informado de 96,3%, praticamente igual ao do jogo base. Comprar não aumenta a expectativa de retorno; apenas troca muitas rodadas baratas por poucas rodadas caras. Faça a conta em reais antes: com aposta de R$ 1, uma compra de 100x custa R$ 100."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade alta, uma referência conservadora é aposta por giro igual ao limite da sessão dividido por 200. Com R$ 80 de limite, cerca de R$ 0,40 por giro."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Defina gasto, tempo e meta antes de começar.",
+      "Não aumente a aposta para recuperar perdas.",
+      "Pare ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Teto de 15.000x",
+       "Conta das LootLines exige atenção"
+      ],
+      [
+       "LootBar aproveita giros sem prêmio",
+       "Volatilidade alta, longos trechos secos"
+      ],
+      [
+       "Três bônus bem diferentes",
+       "Bônus mais forte é raro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem gosta de mecânicas com cálculo e aceita oscilação forte em troca de teto alto. Para sessões longas com pouco saldo, jogos de volatilidade média são mais adequados. Teste na demo para ver se a conta das LootLines fica natural para você."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Reign of Rome?"
+    },
+    {
+     "t": "p",
+     "x": "96,27% no jogo base. A compra do This is Rome tem RTP informado de 96,3%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o maior multiplicador de tributo?"
+    },
+    {
+     "t": "p",
+     "x": "x25, no tributo vermelho (Revealing Multiplying)."
+    },
+    {
+     "t": "h3",
+     "x": "O que acontece com a LootBar no Fight for Glory?"
+    },
+    {
+     "t": "p",
+     "x": "Ela começa com 20x em cada casa, acumula tributos durante todo o bônus e paga o total no final."
+    },
+    {
+     "t": "h3",
+     "x": "Existe estratégia que garanta LootLines?"
+    },
+    {
+     "t": "p",
+     "x": "Não. A posição dos tributos é aleatória. Nenhum horário ou padrão muda isso."
+    }
+   ]
+  }
+ ]
+}

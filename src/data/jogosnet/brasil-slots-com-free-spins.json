@@ -1,0 +1,228 @@
+{
+ "site": "brasil",
+ "id": "slots-com-free-spins",
+ "slug": "free-spins-comparativo",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Free spins em números",
+ "meta": {
+  "title": "Free Spins em Números: 10 Slots Comparados por Risco",
+  "description": "Rodadas grátis em resumo: 10 slots comparados por RTP, volatilidade e teto, agrupados por risco, com custo de compra de bônus e regras de orçamento. 18+.",
+  "h1": "Free spins em números: 10 slots comparados por risco e custo"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: rodadas grátis são bônus internos do slot, geralmente ativados por Scatters, em que os rolos giram sem descontar saldo. Elas concentram o potencial do jogo, mas não mudam o RTP nem garantem prêmio. A escolha mais útil é pelo nível de risco que você aceita."
+    }
+   ]
+  },
+  {
+   "h2": "Os 10 slots agrupados por risco",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Risco",
+      "Slot",
+      "RTP",
+      "Ganho máximo"
+     ],
+     "rows": [
+      [
+       "Médio",
+       "Wolf Gold",
+       "96,01%",
+       "5.000x"
+      ],
+      [
+       "Médio-alto",
+       "Big Bass Bonanza",
+       "96,71%",
+       "2.100x"
+      ],
+      [
+       "Médio-alto / Alto",
+       "Sweet Bonanza",
+       "96,48%",
+       "21.100x"
+      ],
+      [
+       "Alto",
+       "Gates of Olympus",
+       "96,50%",
+       "5.000x"
+      ],
+      [
+       "Alto",
+       "Starlight Princess",
+       "96,50%",
+       "5.000x"
+      ],
+      [
+       "Alto",
+       "Wanted Dead or a Wild",
+       "96,38%",
+       "12.500x"
+      ],
+      [
+       "Alto",
+       "Rise of Olympus",
+       "96,50%",
+       "5.000x"
+      ],
+      [
+       "Muito alto",
+       "The Dog House Megaways",
+       "96,55%",
+       "12.305x"
+      ],
+      [
+       "Muito alto",
+       "Chaos Crew",
+       "96,30%",
+       "10.000x"
+      ],
+      [
+       "Muito alto",
+       "Dead or Alive 2",
+       "96,82%",
+       "100.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Valores dos provedores; confirme no painel do jogo."
+    }
+   ]
+  },
+  {
+   "h2": "O que cada tipo de bônus significa para o bolso",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tipo de bônus",
+      "Efeito típico na sessão",
+      "Exemplos"
+     ],
+     "rows": [
+      [
+       "Símbolos gigantes",
+       "Prêmios mais frequentes, teto moderado",
+       "Wolf Gold"
+      ],
+      [
+       "Coleta (pescador)",
+       "Prêmios irregulares, dependem de coincidir peixe e pescador",
+       "Big Bass Bonanza"
+      ],
+      [
+       "Multiplicadores acumulativos",
+       "Bônus longos podem render muito; muitos rendem pouco",
+       "Gates of Olympus, Starlight Princess, Sweet Bonanza"
+      ],
+      [
+       "Sticky wilds",
+       "Oscilação muito alta",
+       "The Dog House Megaways, Dead or Alive 2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Quanto custa comprar o bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Muitos jogos permitem comprar as rodadas grátis por cerca de 100x a aposta. Com aposta de R$ 0,50, isso dá R$ 50 por compra; com R$ 1, R$ 100. O RTP das compras costuma ser praticamente igual ao do jogo base: comprar não melhora a expectativa, só concentra o gasto."
+    }
+   ]
+  },
+  {
+   "h2": "Regra simples de orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Risco do jogo",
+      "Aposta por giro sugerida"
+     ],
+     "rows": [
+      [
+       "Médio",
+       "Limite da sessão ÷ 120"
+      ],
+      [
+       "Médio-alto / Alto",
+       "Limite da sessão ÷ 150"
+      ],
+      [
+       "Muito alto",
+       "Limite da sessão ÷ 200 ou menos"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: com R$ 100 de limite num jogo de risco muito alto, cerca de R$ 0,50 por giro."
+    }
+   ]
+  },
+  {
+   "h2": "O que não muda",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "O RTP não aumenta durante o bônus.",
+      "Não existe horário em que as rodadas grátis aparecem mais.",
+      "Comprar bônus seguidos para recuperar perdas aumenta o prejuízo esperado."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual desses slots é o mais estável?"
+    },
+    {
+     "t": "p",
+     "x": "Wolf Gold, de volatilidade média, tende a oscilar menos entre os dez."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem o maior teto?"
+    },
+    {
+     "t": "p",
+     "x": "Dead or Alive 2, com 100.000x, mas com volatilidade muito alta."
+    },
+    {
+     "t": "h3",
+     "x": "Comprar bônus aumenta a chance de lucro?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O retorno esperado da compra é praticamente o mesmo do jogo base."
+    },
+    {
+     "t": "h3",
+     "x": "Rodadas grátis garantem prêmio?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Os resultados continuam aleatórios."
+    }
+   ]
+  }
+ ]
+}

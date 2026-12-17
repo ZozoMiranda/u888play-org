@@ -1,0 +1,202 @@
+{
+ "site": "guia",
+ "id": "o-que-sao-wilds-e-scatters-nos-slots-online-entenda-como-funcionam",
+ "slug": "wilds-e-scatters",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Wilds e Scatters",
+ "meta": {
+  "title": "Wilds e Scatters: Manual dos Símbolos Especiais dos Slots",
+  "description": "Manual de Wilds e Scatters: tipos de Wild (expansivo, fixo, multiplicador), o que o Scatter ativa, diferenças e onde ver as regras de cada jogo. Exemplos reais. 18+.",
+  "h1": "Wilds e Scatters: manual dos símbolos especiais dos slots"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quase todo slot moderno tem dois símbolos especiais: o Wild e o Scatter. Eles têm funções diferentes, e cada jogo dá um toque próprio a eles. Este manual explica as regras gerais e mostra onde conferir as regras do jogo que você está jogando."
+    }
+   ]
+  },
+  {
+   "h2": "Wild x Scatter",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Wild",
+      "Scatter"
+     ],
+     "rows": [
+      [
+       "Função",
+       "Substituir outros símbolos",
+       "Ativar recursos especiais"
+      ],
+      [
+       "Precisa estar em linha?",
+       "Sim, faz parte da combinação",
+       "Geralmente não; vale em qualquer posição"
+      ],
+      [
+       "O que libera",
+       "Combinações que não se completariam",
+       "Rodadas grátis, fases de bônus, multiplicadores"
+      ],
+      [
+       "Substitui o outro?",
+       "Normalmente não substitui o Scatter",
+       "Não substitui símbolos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tipos de Wild",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Como funciona",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Expansivo",
+       "Ocupa o rolo inteiro",
+       "Zeus vs Hades – Gods of War"
+      ],
+      [
+       "Fixo (sticky)",
+       "Fica parado por várias rodadas, em geral no bônus",
+       "The Dog House Megaways"
+      ],
+      [
+       "Com multiplicador",
+       "Multiplica o prêmio da combinação",
+       "5 Lions Megaways"
+      ],
+      [
+       "Coletor",
+       "Recolhe valores de outros símbolos",
+       "Big Bass Bonanza (pescador)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que o Scatter pode ativar",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Rodadas grátis: giros que não descontam saldo, o uso mais comum.",
+      "Fase de bônus: uma tela nova, às vezes de escolha.",
+      "Multiplicadores: aumento do valor dos prêmios no recurso."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Exemplos em jogos conhecidos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Jogo",
+      "Scatter",
+      "Wild"
+     ],
+     "rows": [
+      [
+       "Gates of Olympus",
+       "Zeus, ativa rodadas grátis com 4+",
+       "Não tem Wild; os destaques são os multiplicadores"
+      ],
+      [
+       "Sweet Bonanza",
+       "Pirulito, 4+ ativam o bônus",
+       "Não tem Wild tradicional"
+      ],
+      [
+       "Big Bass Bonanza",
+       "Peixe fisgado",
+       "Pescador, que coleta prêmios no bônus"
+      ],
+      [
+       "Starlight Princess",
+       "Princesa",
+       "Multiplicadores no bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Onde conferir as regras",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra o ícone \"i\" ou o menu do jogo.",
+      "Procure a seção de símbolos especiais.",
+      "Confira quantos Scatters ativam o bônus e o que o Wild substitui.",
+      "Teste na demo para ver os símbolos em ação."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que esses símbolos não fazem",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Wilds e Scatters não mudam o RTP do jogo nem aparecem mais em certos horários. A frequência deles é parte do sorteio de cada giro."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O Wild substitui o Scatter?"
+    },
+    {
+     "t": "p",
+     "x": "Na grande maioria dos jogos, não."
+    },
+    {
+     "t": "h3",
+     "x": "O Scatter precisa estar numa linha?"
+    },
+    {
+     "t": "p",
+     "x": "Normalmente não; basta um número mínimo em qualquer posição."
+    },
+    {
+     "t": "h3",
+     "x": "Quantos Scatters ativam o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Depende do jogo; costuma ser 3 ou 4."
+    },
+    {
+     "t": "h3",
+     "x": "Todo slot tem Wild?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Alguns, como Gates of Olympus, usam multiplicadores no lugar."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "site": "brasil",
+ "id": "zeus-vs-hades-qual-slot-escolher",
+ "slug": "zeus-vs-hades-modos-em-numeros",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Zeus vs Hades: modos em números",
+ "meta": {
+  "title": "Zeus vs Hades: Modos Olympus e Hades em Números",
+  "description": "Zeus vs Hades em tabelas: RTP por modo, volatilidade, custo de compra de bônus (75x, 150x, 300x) em reais, teto de 15.000x e aposta sugerida por modo. 18+.",
+  "h1": "Zeus vs Hades: os modos Olympus e Hades em números"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: os dois modos têm o mesmo teto (15.000x) e RTP quase igual (~96,05% Olympus, ~96,07% Hades). A diferença é a distribuição: Olympus dá bônus mais frequentes e menores; Hades, mais raros e maiores. O custo da compra de bônus também dobra no modo Hades."
+    }
+   ]
+  },
+  {
+   "h2": "Números por modo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Olympus",
+      "Hades"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "~96,05%",
+       "~96,07%"
+      ],
+      [
+       "Retorno teórico a cada R$ 100",
+       "R$ 96,05",
+       "R$ 96,07"
+      ],
+      [
+       "Volatilidade",
+       "Alta",
+       "Muito alta"
+      ],
+      [
+       "Frequência de bônus",
+       "Maior",
+       "Menor"
+      ],
+      [
+       "Ganho médio no bônus",
+       "Menor",
+       "Maior"
+      ],
+      [
+       "Ganho máximo",
+       "15.000x",
+       "15.000x"
+      ],
+      [
+       "Compra de bônus",
+       "75x",
+       "150x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus em reais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "Olympus (75x)",
+      "Hades (150x)",
+      "Super (300x)"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 15",
+       "R$ 30",
+       "R$ 60"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 37,50",
+       "R$ 75",
+       "R$ 150"
+      ],
+      [
+       "R$ 1,00",
+       "R$ 75",
+       "R$ 150",
+       "R$ 300"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Aposta sugerida por modo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Limite da sessão",
+      "Olympus (÷ 200)",
+      "Hades (÷ 250)"
+     ],
+     "rows": [
+      [
+       "R$ 40",
+       "R$ 0,20",
+       "R$ 0,16"
+      ],
+      [
+       "R$ 100",
+       "R$ 0,50",
+       "R$ 0,40"
+      ],
+      [
+       "R$ 250",
+       "R$ 1,25",
+       "R$ 1,00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Teto em reais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "15.000x"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 3.000"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 7.500"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Valor teórico, raro, igual nos dois modos."
+    }
+   ]
+  },
+  {
+   "h2": "Regras do jogo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Grade",
+       "5x5"
+      ],
+      [
+       "Linhas",
+       "10"
+      ],
+      [
+       "Scatters para o bônus",
+       "3 (rolos 1, 3 e 5)"
+      ],
+      [
+       "Rodadas grátis",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Leitura",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "A diferença de RTP entre os modos é de 0,02 ponto: irrelevante numa sessão.",
+      "Hades exige mais saldo para atravessar as sequências sem bônus.",
+      "Trocar de modo não altera a probabilidade do próximo giro."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual modo tem RTP maior?"
+    },
+    {
+     "t": "p",
+     "x": "Hades, por 0,02 ponto."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa comprar o bônus no modo Hades?"
+    },
+    {
+     "t": "p",
+     "x": "150x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "O teto muda entre os modos?"
+    },
+    {
+     "t": "p",
+     "x": "Não, é 15.000x nos dois."
+    },
+    {
+     "t": "h3",
+     "x": "Qual aposta usar no modo Hades com R$ 100?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de R$ 0,40."
+    }
+   ]
+  }
+ ]
+}

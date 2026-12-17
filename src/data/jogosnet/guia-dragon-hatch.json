@@ -1,0 +1,197 @@
+{
+ "site": "guia",
+ "id": "dragon-hatch",
+ "slug": "dragon-hatch",
+ "tipo": "jogo",
+ "demo": "dragon-hatch",
+ "nome": "Dragon Hatch",
+ "meta": {
+  "title": "Dragon Hatch: Regras, Barra de Coleta e Dragões na U888",
+  "description": "Manual do Dragon Hatch da PG Soft: grupos de 4+ símbolos, cascata, barra de coleta e os quatro dragões (10, 30, 50 e 70). RTP 96,83%, volatilidade média. 18+.",
+  "h1": "Dragon Hatch: manual da barra de coleta e dos quatro dragões"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dragon Hatch, da PG Soft, não paga por linhas: paga por grupos de símbolos que se tocam. E a cada vitória uma barra enche e acorda dragões que mudam a grade. Este manual explica as regras em ordem, com a tabela dos dragões e um checklist para a primeira sessão na U888."
+    }
+   ]
+  },
+  {
+   "h2": "Dados oficiais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x5"
+      ],
+      [
+       "Forma de pagar",
+       "Grupos (cluster) de 4+ símbolos iguais"
+      ],
+      [
+       "RTP",
+       "96,83%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.027x a aposta"
+      ],
+      [
+       "Recurso principal",
+       "Barra de coleta com quatro dragões"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 1: grupos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Um prêmio acontece quando 4 ou mais símbolos iguais se tocam na horizontal ou na vertical. Diagonal não conta. Naipes de baralho esculpidos em pedra (ouros, paus, copas e espadas) pagam menos; dragões bebês verde, azul e vermelho e o Olho da Rainha Dragão pagam mais."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 2: cascata",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os símbolos do grupo vencedor explodem, os de cima caem e novos entram. Se surgir outro grupo, ele paga e o ciclo continua até não haver mais vitória."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 3: barra de coleta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada símbolo que explode numa vitória enche a barra acima da grade. Ao atingir certas marcas, um dragão acorda e aplica um efeito na mesma rodada."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dragão",
+      "Símbolos coletados",
+      "Efeito"
+     ],
+     "rows": [
+      [
+       "Terra",
+       "10",
+       "Remove todos os naipes (baixo valor) da grade"
+      ],
+      [
+       "Água",
+       "30",
+       "Adiciona 4 Wilds em posições aleatórias"
+      ],
+      [
+       "Fogo",
+       "50",
+       "Insere um símbolo aleatório em padrão xadrez"
+      ],
+      [
+       "Rainha Dragão",
+       "70",
+       "Transforma símbolos de baixo valor em alto valor ou Wild"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Os efeitos se somam se a mesma rodada passar por várias marcas. A barra volta a zero no giro seguinte."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 4: o que o RTP e a volatilidade significam aqui",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O RTP de 96,83% é uma média de milhões de giros e não indica resultado de sessão. A volatilidade média equilibra frequência e tamanho de prêmios. O teto de 2.027x é menor que o de muitos slots modernos, o que combina com um jogo de oscilação moderada."
+    }
+   ]
+  },
+  {
+   "h2": "Checklist para a primeira sessão na U888",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Jogue 40 giros na demo desta página.",
+      "Confira que diagonal não forma grupo.",
+      "Acompanhe a barra: quantas vezes chegou a 10? E a 30?",
+      "Observe o que cada dragão fez na grade.",
+      "Antes de jogar com saldo, defina limite de gasto, de tempo e de ganho."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não funciona",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existe horário pagante. Cada giro é sorteado de forma independente e a barra zera a cada rodada; não há como \"guardar\" progresso para o próximo giro."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quantos símbolos formam um grupo?"
+    },
+    {
+     "t": "p",
+     "x": "4 ou mais símbolos iguais encostados na horizontal ou na vertical."
+    },
+    {
+     "t": "h3",
+     "x": "A barra de coleta passa para o próximo giro?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ela volta a zero a cada nova rodada."
+    },
+    {
+     "t": "h3",
+     "x": "Qual dragão é o mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "A Rainha Dragão, com 70 símbolos coletados, que transforma símbolos de baixo valor em alto valor ou Wild."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Dragon Hatch?"
+    },
+    {
+     "t": "p",
+     "x": "96,83%."
+    }
+   ]
+  }
+ ]
+}

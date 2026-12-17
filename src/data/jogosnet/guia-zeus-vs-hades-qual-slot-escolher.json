@@ -1,0 +1,195 @@
+{
+ "site": "guia",
+ "id": "zeus-vs-hades-qual-slot-escolher",
+ "slug": "zeus-vs-hades-modos-olympus-e-hades",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Zeus vs Hades: modos Olympus e Hades",
+ "meta": {
+  "title": "Zeus vs Hades: Guia dos Modos Olympus e Hades e da Compra de Bônus",
+  "description": "Manual do Zeus vs Hades – Gods of War: diferença entre os modos Olympus e Hades, Wilds expansivos, rodadas grátis, compra de bônus (75x, 150x, 300x) e RTP. 18+.",
+  "h1": "Zeus vs Hades: guia dos modos Olympus e Hades"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Zeus vs Hades – Gods of War é o slot da Pragmatic Play em que o jogador decide o nível de risco. Este manual explica o que muda ao trocar de modo, como os Wilds funcionam e quanto custa cada opção de compra."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha do jogo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Dado"
+     ],
+     "rows": [
+      [
+       "Grade",
+       "5x5, 10 linhas fixas"
+      ],
+      [
+       "RTP",
+       "~96,05% (Olympus) / ~96,07% (Hades)"
+      ],
+      [
+       "Volatilidade",
+       "Alta (Olympus) / Muito alta (Hades)"
+      ],
+      [
+       "Ganho máximo",
+       "15.000x nos dois modos"
+      ],
+      [
+       "Rodadas grátis",
+       "10, com 3 Scatters nos rolos 1, 3 e 5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Diferença entre os modos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Olympus (Zeus)",
+      "Hades (Underworld)"
+     ],
+     "rows": [
+      [
+       "Visual",
+       "Azul e branco, Monte Olimpo",
+       "Vermelho e laranja, submundo"
+      ],
+      [
+       "Frequência do bônus",
+       "Maior",
+       "Menor"
+      ],
+      [
+       "Ganho médio no bônus",
+       "Menor",
+       "Maior"
+      ],
+      [
+       "Perfil",
+       "Mais equilibrado",
+       "Mais arriscado"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A troca de modo pode ser feita a qualquer momento no jogo base."
+    }
+   ]
+  },
+  {
+   "h2": "Wilds expansivos",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "O Wild substitui todos os símbolos, exceto o Scatter.",
+      "Quando participa de uma vitória, ele se expande pelo rolo inteiro.",
+      "Ao expandir, recebe um multiplicador.",
+      "Nas rodadas grátis, os Wilds expandidos ficam fixos até o fim do bônus."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Custo",
+      "Com aposta de R$ 0,20"
+     ],
+     "rows": [
+      [
+       "Rodadas grátis (Olympus)",
+       "75x",
+       "R$ 15"
+      ],
+      [
+       "Rodadas grátis (Hades)",
+       "150x",
+       "R$ 30"
+      ],
+      [
+       "Super Rodadas Grátis",
+       "300x",
+       "R$ 60"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A compra não aumenta o retorno esperado. Concentra o gasto e pode terminar abaixo do valor pago."
+    }
+   ]
+  },
+  {
+   "h2": "Qual modo usar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Primeira sessão: Olympus, com aposta de cerca de 1/200 do limite.",
+      "Já conhece slots muito voláteis: Hades, com aposta ainda menor (cerca de 1/250 do limite).",
+      "Trocar de modo não \"esquenta\" o jogo: cada giro continua independente."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual modo paga mais?"
+    },
+    {
+     "t": "p",
+     "x": "O teto é igual (15.000x). Hades tem ganho médio maior no bônus, mas bônus mais raros."
+    },
+    {
+     "t": "h3",
+     "x": "Posso trocar de modo durante o jogo?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, no jogo base."
+    },
+    {
+     "t": "h3",
+     "x": "Quantas rodadas grátis o bônus dá?"
+    },
+    {
+     "t": "p",
+     "x": "10."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário pagante?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório."
+    }
+   ]
+  }
+ ]
+}

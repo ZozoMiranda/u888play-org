@@ -1,0 +1,211 @@
+{
+ "site": "guia",
+ "id": "wild-bandito",
+ "slug": "wild-bandito",
+ "tipo": "jogo",
+ "demo": "wild-bandito",
+ "nome": "Wild Bandito",
+ "meta": {
+  "title": "Wild Bandito: Regras, Multiplicador e Free Spins na U888",
+  "description": "Manual do Wild Bandito da PG Soft: 1.024 formas, molduras douradas que viram Wild, multiplicador por cascata, 12 rodadas grátis e RTP 96,73%. 18+.",
+  "h1": "Wild Bandito: manual de regras, multiplicador e rodadas grátis"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Wild Bandito é um slot da PG Soft com tema de festa mexicana e Dia de los Muertos. Este manual explica as regras na ordem em que elas acontecem na tela: como uma combinação é formada, o que a moldura dourada faz, como o multiplicador sobe e o que muda nas rodadas grátis. No fim, um checklist para a primeira sessão na U888."
+    }
+   ]
+  },
+  {
+   "h2": "Dados oficiais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5 rolos x 4 linhas"
+      ],
+      [
+       "Formas de ganhar",
+       "1.024"
+      ],
+      [
+       "RTP",
+       "96,73%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "25.000x a aposta"
+      ],
+      [
+       "Recursos",
+       "Cascatas, molduras douradas, Wild, Scatter, multiplicador, rodadas grátis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 1: como uma combinação paga",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existem linhas fixas. Um prêmio acontece quando 3 ou mais símbolos iguais aparecem em rolos vizinhos, começando pelo primeiro da esquerda, em qualquer posição de cada rolo. O valor depende do símbolo e de quantos rolos seguidos ele ocupa."
+    },
+    {
+     "t": "p",
+     "x": "Ordem de valor dos símbolos: letras A, K, Q, J e 10 pagam menos; guitarras, maracas e coquetéis ficam no meio; os personagens mascarados pagam mais."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 2: cascatas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depois de cada prêmio, os símbolos vencedores somem e os de cima caem para ocupar o espaço. Se a queda formar outra combinação, ela também paga e o processo se repete. A rodada termina quando nenhuma combinação nova aparece."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 3: moldura dourada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No jogo base, alguns símbolos dos rolos 2, 3 e 4 aparecem com borda dourada. Se um símbolo emoldurado fizer parte de uma combinação vencedora, a posição dele vira Wild na cascata seguinte. O Wild substitui todos os símbolos, exceto o Scatter."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 4: multiplicador",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Comportamento do multiplicador"
+     ],
+     "rows": [
+      [
+       "Início de cada giro no jogo base",
+       "Começa em x1"
+      ],
+      [
+       "Cada vitória em cascata",
+       "Sobe +1 (x2, x3, x4...)"
+      ],
+      [
+       "Novo giro no jogo base",
+       "Volta para x1"
+      ],
+      [
+       "Rodadas grátis",
+       "Acumula durante todo o bônus, sem zerar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: no jogo base, três vitórias em sequência pagam com x1, x2 e x3."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 5: rodadas grátis",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Ativação: 3 ou mais Scatters em qualquer posição.",
+      "Quantidade: 12 rodadas com 3 Scatters, mais 2 rodadas por Scatter extra.",
+      "Reativação: possível durante o bônus.",
+      "Diferenças: todos os símbolos dos rolos 2, 3 e 4 vêm emoldurados, e o multiplicador acumula de uma rodada para outra."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "É essa combinação, molduras em toda a área central e multiplicador acumulado, que explica o teto de 25.000x. É um limite teórico, não um resultado esperado."
+    }
+   ]
+  },
+  {
+   "h2": "Checklist para a primeira sessão na U888",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis desta página e jogue pelo menos 30 giros.",
+      "Observe uma moldura dourada virando Wild na cascata seguinte.",
+      "Confira o multiplicador voltando a x1 a cada giro no jogo base.",
+      "Abra a tabela de pagamentos no menu do jogo.",
+      "Antes de jogar com saldo na U888, defina limite de gasto, de tempo e de ganho.",
+      "Escolha uma aposta que aguente uma sequência longa sem prêmio."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não funciona",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Horário pagante, \"slot quente\" e sinais de grupos não têm relação com o resultado. Cada giro é sorteado por gerador de números aleatórios certificado, independente dos anteriores. O RTP de 96,73% é uma média de longo prazo, não uma devolução garantida na sessão."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Wild Bandito?"
+    },
+    {
+     "t": "p",
+     "x": "96,73%, segundo a PG Soft."
+    },
+    {
+     "t": "h3",
+     "x": "Quantas rodadas grátis o Wild Bandito dá?"
+    },
+    {
+     "t": "p",
+     "x": "12 rodadas com 3 Scatters, e 2 a mais para cada Scatter extra."
+    },
+    {
+     "t": "h3",
+     "x": "O multiplicador zera nas rodadas grátis?"
+    },
+    {
+     "t": "p",
+     "x": "Não. No bônus ele acumula durante todas as rodadas. No jogo base, volta a x1 a cada giro."
+    },
+    {
+     "t": "h3",
+     "x": "Quais rolos têm moldura dourada?"
+    },
+    {
+     "t": "p",
+     "x": "Os rolos 2, 3 e 4."
+    }
+   ]
+  }
+ ]
+}

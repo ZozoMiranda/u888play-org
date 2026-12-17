@@ -356,10 +356,6 @@
     {
      "t": "p",
      "x": "Jogar sem definir limites de dinheiro e de tempo."
-    },
-    {
-     "t": "p",
-     "x": "---------------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -446,5 +442,6 @@
    "story": true
   }
  ],
- "nome": "Apostas online passo a passo"
+ "nome": "Apostas online passo a passo",
+ "id": "apostas-online"
 }

@@ -1,0 +1,252 @@
+{
+ "site": "brasil",
+ "id": "cursed-crypt",
+ "slug": "cursed-crypt",
+ "tipo": "jogo",
+ "demo": "cursed-crypt",
+ "nome": "Cursed Crypt",
+ "meta": {
+  "title": "Cursed Crypt: RTP 96,22%, Bônus e Custos em Resumo",
+  "description": "Cursed Crypt em resumo: RTP 96,22%, volatilidade média-alta, 1.024 formas, Cursed Reels, os dois bônus e o preço de cada compra. Decida com números. 18+.",
+  "h1": "Cursed Crypt em resumo: o que saber antes de girar na tumba"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Cursed Crypt, da Hacksaw Gaming (2024), é um slot egípcio de volatilidade média-alta com RTP de 96,22%, grade 5x4, 1.024 formas de ganhar e prêmio máximo de 10.000x. A mecânica Cursed Reels transforma a coluna atingida pela caveira em símbolos iguais. Os dois modos de giros grátis concentram o potencial maior."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: é um meio-termo entre jogos calmos e jogos de alto risco. Ainda assim, pede limite de gasto e aposta compatível com o orçamento."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x4"
+      ],
+      [
+       "Formas de ganhar",
+       "1.024"
+      ],
+      [
+       "RTP",
+       "96,22%"
+      ],
+      [
+       "Volatilidade",
+       "Média-Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ],
+      [
+       "Recurso central",
+       "Cursed Reels"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cursed Reels em três linhas",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "A caveira da Maldição cai e espalha a maldição para cima, até o topo da coluna.",
+      "Todas as posições amaldiçoadas viram o mesmo símbolo, sorteado entre os pagantes e o Wild.",
+      "Colunas inteiras de símbolos iguais aumentam o número de combinações na rodada, mas o sorteio pode escolher um símbolo fraco."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os dois modos de giros grátis",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Modo",
+      "Giros",
+      "Diferença"
+     ],
+     "rows": [
+      [
+       "3 símbolos FS",
+       "Wrath of Sobek",
+       "10",
+       "Caveiras aparecem com mais frequência"
+      ],
+      [
+       "4 símbolos FS",
+       "Tomb of Tutankhamun",
+       "10",
+       "Casas amaldiçoadas viram só premium ou Wild"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Giros extras nos dois modos: 2 FS = +2 giros; 3 FS = +4 giros."
+    }
+   ]
+  },
+  {
+   "h2": "Preço das compras de bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Custo",
+      "RTP da opção"
+     ],
+     "rows": [
+      [
+       "BonusHunt FeatureSpins",
+       "3x a aposta",
+       "96,35%"
+      ],
+      [
+       "Curse of Three FeatureSpins (3+ caveiras)",
+       "40x a aposta",
+       "96,34%"
+      ],
+      [
+       "Curse of Five FeatureSpins (5 caveiras)",
+       "150x a aposta",
+       "96,34%"
+      ],
+      [
+       "Wrath of Sobek",
+       "100x a aposta",
+       "96,30%"
+      ],
+      [
+       "Tomb of Tutankhamun",
+       "200x a aposta",
+       "96,34%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Leitura prática: o RTP das compras é praticamente igual ao do jogo base. Comprar não aumenta a chance de lucro; só troca muitas rodadas baratas por poucas rodadas caras. Com aposta de R$ 0,50, a compra do Tomb of Tutankhamun custa R$ 100."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade média-alta, uma referência prudente é dividir o limite da sessão por 150 para chegar à aposta por giro. Com R$ 75 de limite, a aposta fica perto de R$ 0,50."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Antes de começar: limite de gasto, de tempo e de ganho.",
+      "Durante: não aumentar aposta para recuperar perdas.",
+      "Depois: encerrar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Regra central fácil de entender",
+       "Sorteio da coluna pode trazer símbolo fraco"
+      ],
+      [
+       "Volatilidade menor que a de outros Hacksaw",
+       "Prêmios grandes dependem dos bônus"
+      ],
+      [
+       "Dois bônus bem diferentes entre si",
+       "Compras de bônus caras"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem quer um Hacksaw com bônus fortes, mas um pouco menos de oscilação do que títulos de volatilidade alta. Quem procura pagamentos frequentes e pequenos pode preferir jogos de volatilidade média. Teste a demo antes: dez minutos mostram se o ritmo combina com você."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Cursed Crypt?"
+    },
+    {
+     "t": "p",
+     "x": "96,22% no jogo base. As compras de bônus ficam entre 96,30% e 96,35%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual a volatilidade?"
+    },
+    {
+     "t": "p",
+     "x": "Média-alta."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa o bônus mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "A compra do Tomb of Tutankhamun custa 200x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "Existe estratégia para ativar as caveiras?"
+    },
+    {
+     "t": "p",
+     "x": "Não. A posição das caveiras é aleatória. A única forma de aumentar a frequência é a compra de recursos, que também aumenta o custo por rodada."
+    }
+   ]
+  }
+ ]
+}

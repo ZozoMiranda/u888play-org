@@ -1,0 +1,245 @@
+{
+ "site": "brasil",
+ "id": "como-jogar-e-se-divertir-no-sweet-bonanza-dicas-e-estrategias",
+ "slug": "sweet-bonanza-custos-e-orcamento",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Sweet Bonanza: custos e orçamento",
+ "meta": {
+  "title": "Sweet Bonanza: Custos, Ante Bet e Orçamento em Tabelas",
+  "description": "Quanto custa jogar Sweet Bonanza? Tabelas com aposta por orçamento, custo do Ante Bet (+25%), compra de bônus (100x), teto de 21.100x e RTP em reais. 18+.",
+  "h1": "Sweet Bonanza: custos, Ante Bet e orçamento em tabelas"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: o Sweet Bonanza tem RTP de cerca de 96,5% e volatilidade média para alta. Ante Bet encarece o giro em 25% e a compra de bônus custa cerca de 100x a aposta; nenhum dos dois melhora o retorno esperado. O controle está no tamanho da aposta."
+    }
+   ]
+  },
+  {
+   "h2": "Dados do jogo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Provedor",
+       "Pragmatic Play"
+      ],
+      [
+       "RTP",
+       "~96,5%"
+      ],
+      [
+       "Volatilidade",
+       "Média para alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x"
+      ],
+      [
+       "Gatilho do bônus",
+       "4+ pirulitos"
+      ],
+      [
+       "Rodadas grátis iniciais",
+       "10"
+      ],
+      [
+       "Multiplicadores (bombas)",
+       "2x a 100x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Aposta por orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Limite da sessão",
+      "Aposta sugerida (÷ 150)",
+      "Giros aproximados"
+     ],
+     "rows": [
+      [
+       "R$ 30",
+       "R$ 0,20",
+       "150"
+      ],
+      [
+       "R$ 75",
+       "R$ 0,50",
+       "150"
+      ],
+      [
+       "R$ 150",
+       "R$ 1,00",
+       "150"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Custo do Ante Bet",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta base",
+      "Com Ante Bet",
+      "100 giros sem",
+      "100 giros com"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 0,25",
+       "R$ 20",
+       "R$ 25"
+      ],
+      [
+       "R$ 0,40",
+       "R$ 0,50",
+       "R$ 40",
+       "R$ 50"
+      ],
+      [
+       "R$ 0,80",
+       "R$ 1,00",
+       "R$ 80",
+       "R$ 100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Custo da compra de bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "Uma compra (~100x)"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 20"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 50"
+      ],
+      [
+       "R$ 1,00",
+       "R$ 100"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Com R$ 50 de limite e aposta de R$ 0,50, uma única compra consome a sessão inteira."
+    }
+   ]
+  },
+  {
+   "h2": "RTP em reais",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em média, a cada R$ 100 apostados, R$ 96,50 voltam ao longo de milhões de giros. A diferença teórica é de R$ 3,50, mas uma sessão curta varia muito mais que isso para cima ou para baixo."
+    }
+   ]
+  },
+  {
+   "h2": "Teto em reais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "21.100x"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 4.220"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 10.550"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "É um limite teórico, raro, e não expectativa."
+    }
+   ]
+  },
+  {
+   "h2": "Regras práticas",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Aposta pelo limite, não pelo saldo.",
+      "Ante Bet e compra só se couberem no limite.",
+      "Sem horário pagante e sem \"jogo quente\"."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quanto custa o Ante Bet?"
+    },
+    {
+     "t": "p",
+     "x": "25% a mais por giro."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa comprar o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de 100x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "Qual aposta usar com R$ 75?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de R$ 0,50."
+    },
+    {
+     "t": "h3",
+     "x": "O RTP muda com o Ante Bet?"
+    },
+    {
+     "t": "p",
+     "x": "O retorno esperado não melhora; você paga mais por giro."
+    }
+   ]
+  }
+ ]
+}

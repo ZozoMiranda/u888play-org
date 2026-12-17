@@ -1,0 +1,197 @@
+{
+ "site": "brasil",
+ "id": "sweet-bonanza",
+ "slug": "sweet-bonanza",
+ "tipo": "jogo",
+ "demo": "sweet-bonanza",
+ "nome": "Sweet Bonanza",
+ "meta": {
+  "title": "Sweet Bonanza: RTP 96,48%, Ante Bet e Custos em Resumo",
+  "description": "Sweet Bonanza em resumo: RTP 96,48%, volatilidade alta, 8+ símbolos para pagar, bombas de 2x a 100x, Ante Bet (+25%) e compra de 100x. Faça a conta. 18+.",
+  "h1": "Sweet Bonanza em resumo: números, Ante Bet e quanto custa o bônus"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Sweet Bonanza, da Pragmatic Play, tem RTP de 96,48%, volatilidade média-alta a alta, grade 6x5, pagamento com 8 ou mais símbolos iguais em qualquer lugar e prêmio máximo de 21.100x. As rodadas grátis (4+ pirulitos) trazem bombas de 2x a 100x. Ante Bet e compra de bônus aumentam o custo da sessão."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: o jogo é simples de entender, mas as opções de gasto extra estão sempre à vista. Decida antes se vai usá-las."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "6x5"
+      ],
+      [
+       "Forma de pagar",
+       "8+ símbolos iguais em qualquer lugar"
+      ],
+      [
+       "RTP",
+       "96,48%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta a alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x"
+      ],
+      [
+       "Rodadas grátis",
+       "10, com 4+ pirulitos"
+      ],
+      [
+       "Bombas",
+       "2x a 100x, só no bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Quanto custam as opções extras",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Com aposta de R$ 1",
+      "Com aposta de R$ 0,50"
+     ],
+     "rows": [
+      [
+       "Giro normal",
+       "R$ 1,00",
+       "R$ 0,50"
+      ],
+      [
+       "Giro com Ante Bet (+25%)",
+       "R$ 1,25",
+       "R$ 0,63"
+      ],
+      [
+       "Compra de bônus (100x)",
+       "R$ 100",
+       "R$ 50"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O Ante Bet dobra a chance natural de bônus, mas em 100 giros custa R$ 25 a mais com aposta de R$ 1. A compra de bônus pode devolver menos do que o valor pago. Nenhuma das opções garante prêmio."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade alta, uma referência é aposta por giro = limite da sessão ÷ 200. Com R$ 100 de limite, R$ 0,50 por giro, sem Ante Bet."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta definidos antes.",
+      "Não ligar Ante Bet nem comprar bônus para \"recuperar\".",
+      "Parar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Regra fácil: 8+ iguais em qualquer lugar",
+       "Volatilidade alta, longos trechos sem bônus"
+      ],
+      [
+       "Bombas de até 100x no bônus",
+       "Bombas só aparecem nas rodadas grátis"
+      ],
+      [
+       "Teto de 21.100x",
+       "Ante Bet e compra encarecem a sessão"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem quer um slot popular, de regras simples e bônus intenso, e aceita volatilidade alta. Quem prefere prêmios mais frequentes pode olhar jogos de volatilidade média. Teste a demo desta página antes e veja quanto tempo os créditos fictícios duram."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Sweet Bonanza?"
+    },
+    {
+     "t": "p",
+     "x": "96,48%."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa o Ante Bet?"
+    },
+    {
+     "t": "p",
+     "x": "Aumenta cada giro em 25%."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa comprar o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "100x a aposta. A disponibilidade depende da plataforma e do mercado."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário melhor para cair o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório e independente."
+    }
+   ]
+  }
+ ]
+}

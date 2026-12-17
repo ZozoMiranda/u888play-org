@@ -1,0 +1,204 @@
+{
+ "site": "brasil",
+ "id": "como-jogar-slots",
+ "slug": "slots-para-iniciantes",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Slots para iniciantes",
+ "meta": {
+  "title": "Slots para Iniciantes: Resumo em Números e Orçamento",
+  "description": "Slots em resumo para iniciantes: o que é RTP e volatilidade em números, como definir aposta pelo orçamento, tabela de jogos por perfil e regras de controle. 18+.",
+  "h1": "Slots para iniciantes: o resumo em números antes de começar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: slot é um jogo de resultado aleatório. O RTP mostra quanto o jogo devolve em média em milhões de giros, e a volatilidade mostra o ritmo dos prêmios. A decisão mais importante de quem começa é o tamanho da aposta em relação ao orçamento."
+    }
+   ]
+  },
+  {
+   "h2": "Três números que você precisa conhecer",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Número",
+      "Exemplo",
+      "Leitura prática"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "96%",
+       "Em média, R$ 96 voltam a cada R$ 100 apostados, ao longo de milhões de giros"
+      ],
+      [
+       "Volatilidade",
+       "Média ou alta",
+       "Média: prêmios mais frequentes. Alta: prêmios mais raros e maiores"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x",
+       "Teto teórico; não é expectativa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que o RTP significa em reais",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Se você apostar R$ 1 por giro em 100 giros, gira R$ 100. Com RTP de 96%, a média teórica de longo prazo seria R$ 96 de volta, mas uma sessão curta pode terminar com R$ 20 ou com R$ 300. O RTP compara jogos; não promete resultado."
+    }
+   ]
+  },
+  {
+   "h2": "Aposta pelo orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Volatilidade",
+      "Aposta por giro sugerida",
+      "Exemplo com R$ 60 de limite"
+     ],
+     "rows": [
+      [
+       "Média",
+       "Limite ÷ 120",
+       "R$ 0,50"
+      ],
+      [
+       "Média-alta",
+       "Limite ÷ 150",
+       "R$ 0,40"
+      ],
+      [
+       "Alta",
+       "Limite ÷ 200",
+       "R$ 0,30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Jogos por perfil",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Perfil",
+      "Exemplos",
+      "Por quê"
+     ],
+     "rows": [
+      [
+       "Começar com calma",
+       "Donny Dough, Wild Bandito, Dragon Hatch",
+       "Volatilidade média"
+      ],
+      [
+       "Meio-termo",
+       "Cursed Crypt, Marlin Masters",
+       "Volatilidade média-alta"
+      ],
+      [
+       "Mais risco",
+       "Sweet Bonanza, Le Viking, Reign of Rome",
+       "Volatilidade alta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regras de controle",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Limite de gasto, de tempo e meta de saída definidos antes.",
+      "Nada de aumentar a aposta para recuperar perdas.",
+      "Compra de bônus e Ante Bet só se couberem no limite.",
+      "Pausa a cada 15 a 20 minutos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Mitos que custam dinheiro",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Mito",
+      "Realidade"
+     ],
+     "rows": [
+      [
+       "Horário pagante",
+       "Cada giro é aleatório e independente do horário"
+      ],
+      [
+       "Jogo \"quente\" ou \"frio\"",
+       "Resultados anteriores não influenciam o próximo"
+      ],
+      [
+       "Sinais e robôs",
+       "Ninguém prevê o resultado do gerador de números aleatórios"
+      ],
+      [
+       "Comprar bônus melhora a chance",
+       "O retorno esperado da compra é praticamente igual ao do jogo base"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quanto devo apostar por giro?"
+    },
+    {
+     "t": "p",
+     "x": "Uma referência é dividir o limite da sessão por 120 a 200, conforme a volatilidade do jogo."
+    },
+    {
+     "t": "h3",
+     "x": "RTP alto garante ganho?"
+    },
+    {
+     "t": "p",
+     "x": "Não. É uma média de longo prazo."
+    },
+    {
+     "t": "h3",
+     "x": "Qual volatilidade é melhor para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Média, por oferecer prêmios mais frequentes."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para treinar sem gastar?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

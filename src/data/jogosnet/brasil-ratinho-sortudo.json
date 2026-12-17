@@ -1,0 +1,229 @@
+{
+ "site": "brasil",
+ "id": "ratinho-sortudo",
+ "slug": "ratinho-sortudo",
+ "tipo": "jogo",
+ "demo": "ratinho-sortudo",
+ "nome": "Ratinho Sortudo",
+ "meta": {
+  "title": "Ratinho Sortudo: RTP, Volatilidade e Orçamento em Resumo",
+  "description": "Ratinho Sortudo (Lucky Mouse) em resumo: RTP até 96,57%, volatilidade alta, 10 linhas, Wilds de 2x a 5x somados, até 10 Wilds e teto de 1.000x. 18+.",
+  "h1": "Ratinho Sortudo em resumo: números, Wilds e quanto arriscar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Ratinho Sortudo (Lucky Mouse), do estúdio Fat Panda com distribuição da Pragmatic Play, tem RTP de até 96,57%, volatilidade alta, grade 3x4, 10 linhas e prêmio máximo de 1.000x. Wilds com multiplicador de 2x a 5x se somam na mesma vitória, e um recurso aleatório lança até 10 Wilds. Não há rodadas grátis."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: volatilidade alta com teto baixo. É um jogo de ritmo rápido e prêmios irregulares."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Fat Panda / Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "3x4"
+      ],
+      [
+       "Linhas",
+       "10 fixas"
+      ],
+      [
+       "RTP",
+       "Até 96,57%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "1.000x"
+      ],
+      [
+       "Rodadas grátis",
+       "Não"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Recursos em uma tabela",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Funcionamento"
+     ],
+     "rows": [
+      [
+       "Wild",
+       "Substitui símbolos; multiplicador de 2x a 5x"
+      ],
+      [
+       "Vários Wilds",
+       "Multiplicadores somados na mesma vitória"
+      ],
+      [
+       "Recurso do ratinho",
+       "Aleatório; até 10 Wilds com multiplicador"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Ratinho Sortudo x Fortune Mouse",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ponto",
+      "Ratinho Sortudo",
+      "Fortune Mouse"
+     ],
+     "rows": [
+      [
+       "Provedor",
+       "Pragmatic Play (Fat Panda)",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "3x4, 10 linhas",
+       "3x3, 5 linhas"
+      ],
+      [
+       "RTP",
+       "Até 96,57%",
+       "96,96%"
+      ],
+      [
+       "Volatilidade",
+       "Alta",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "1.000x",
+       "1.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Os nomes são parecidos, mas os jogos são diferentes. Confira o provedor na tela."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade alta, uma referência é aposta por giro = limite da sessão ÷ 200. Com R$ 60 de limite, R$ 0,30 por giro. Como os giros são rápidos, defina também um limite de tempo."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta antes.",
+      "Não aumentar a aposta para recuperar perdas.",
+      "Pausas a cada 15 minutos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Regras simples",
+       "Volatilidade alta com teto de 1.000x"
+      ],
+      [
+       "Wilds que somam multiplicadores",
+       "Sem rodadas grátis"
+      ],
+      [
+       "Ótimo no celular",
+       "RTP pode ser menor em algumas versões"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem quer um jogo rápido de tela pequena e entende que os prêmios são irregulares. Quem procura teto alto ou sessões estáveis deve olhar outros slots. Teste a demo antes."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Ratinho Sortudo?"
+    },
+    {
+     "t": "p",
+     "x": "Até 96,57% na versão padrão; confira na tela de informações."
+    },
+    {
+     "t": "h3",
+     "x": "Qual a volatilidade?"
+    },
+    {
+     "t": "p",
+     "x": "Alta."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "1.000x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "Tem horário pagante?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório e independente."
+    }
+   ]
+  }
+ ]
+}

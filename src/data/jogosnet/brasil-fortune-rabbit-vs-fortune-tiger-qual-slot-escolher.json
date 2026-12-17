@@ -1,0 +1,236 @@
+{
+ "site": "brasil",
+ "id": "fortune-rabbit-vs-fortune-tiger-qual-slot-escolher",
+ "slug": "fortune-rabbit-x-fortune-tiger-numeros",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Fortune Rabbit x Fortune Tiger em números",
+ "meta": {
+  "title": "Fortune Rabbit x Fortune Tiger: Comparativo em Números",
+  "description": "Fortune Rabbit x Fortune Tiger em tabelas: RTP, volatilidade, linhas, teto em reais, valores de prêmio e aposta sugerida por orçamento. Resumo direto. 18+.",
+  "h1": "Fortune Rabbit x Fortune Tiger: comparativo em números"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: RTP praticamente igual (96,75% x 96,81%), mesma volatilidade média. O Fortune Rabbit tem o dobro de linhas e o dobro de teto (5.000x x 2.500x); o Fortune Tiger tem a regra mais simples."
+    }
+   ]
+  },
+  {
+   "h2": "Tabela principal",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Fortune Rabbit",
+      "Fortune Tiger"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "96,75%",
+       "96,81%"
+      ],
+      [
+       "Retorno teórico a cada R$ 100",
+       "R$ 96,75",
+       "R$ 96,81"
+      ],
+      [
+       "Volatilidade",
+       "Média",
+       "Média"
+      ],
+      [
+       "Grade",
+       "3-4-3",
+       "3x3"
+      ],
+      [
+       "Linhas",
+       "10",
+       "5"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x",
+       "2.500x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Recursos em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Fortune Rabbit",
+      "Fortune Tiger"
+     ],
+     "rows": [
+      [
+       "Gatilho",
+       "Recurso de rodadas grátis",
+       "Respin aleatório em qualquer giro"
+      ],
+      [
+       "Duração",
+       "8 rodadas",
+       "Enquanto o símbolo escolhido aparecer"
+      ],
+      [
+       "Valores",
+       "Símbolos de 0,5x a 500x",
+       "Multiplicador 10x com tela cheia"
+      ],
+      [
+       "Condição de pagamento",
+       "5+ símbolos de prêmio",
+       "Tela cheia ou combinações nas linhas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Teto em reais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "Fortune Rabbit (5.000x)",
+      "Fortune Tiger (2.500x)"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 1.000",
+       "R$ 500"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 2.500",
+       "R$ 1.250"
+      ],
+      [
+       "R$ 1,00",
+       "R$ 5.000",
+       "R$ 2.500"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Teto é limite teórico, raro."
+    }
+   ]
+  },
+  {
+   "h2": "Aposta por orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Limite da sessão",
+      "Aposta sugerida (volatilidade média, ÷ 120)"
+     ],
+     "rows": [
+      [
+       "R$ 30",
+       "R$ 0,25"
+      ],
+      [
+       "R$ 60",
+       "R$ 0,50"
+      ],
+      [
+       "R$ 120",
+       "R$ 1,00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Diferença de RTP na prática",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "São 0,06 ponto percentual: R$ 0,06 a cada R$ 100, em milhões de giros. Numa sessão de algumas centenas de giros, essa diferença some na variação normal."
+    }
+   ]
+  },
+  {
+   "h2": "Mitos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Mito",
+      "Realidade"
+     ],
+     "rows": [
+      [
+       "Horário pagante do tigrinho",
+       "Cada giro é aleatório"
+      ],
+      [
+       "Plataforma que \"paga mais\"",
+       "O RTP depende da versão do jogo; confira no painel de informações"
+      ],
+      [
+       "Sinais e robôs",
+       "Ninguém prevê o RNG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual tem maior teto?"
+    },
+    {
+     "t": "p",
+     "x": "Fortune Rabbit, 5.000x."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem maior RTP?"
+    },
+    {
+     "t": "p",
+     "x": "Fortune Tiger, 96,81%, diferença mínima."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem mais linhas?"
+    },
+    {
+     "t": "p",
+     "x": "Fortune Rabbit, 10."
+    },
+    {
+     "t": "h3",
+     "x": "Qual aposta usar com R$ 60?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de R$ 0,50."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "site": "guia",
+ "id": "como-jogar-e-se-divertir-no-sweet-bonanza-dicas-e-estrategias",
+ "slug": "sweet-bonanza-ante-bet-e-compra-de-bonus",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Sweet Bonanza: Ante Bet e compra de bônus",
+ "meta": {
+  "title": "Sweet Bonanza: Ante Bet, Compra de Bônus e Autoplay Explicados",
+  "description": "Manual dos controles do Sweet Bonanza: aposta, Ante Bet (+25%), compra de bônus (100x), autoplay com limites, rodadas grátis e bombas de 2x a 100x. 18+.",
+  "h1": "Sweet Bonanza: Ante Bet, compra de bônus e autoplay explicados"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Sweet Bonanza tem regras simples, mas a barra de controles traz opções que mudam bastante o custo da sessão. Este manual explica cada botão e quando faz sentido usar, ou não usar, cada um."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha do jogo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Dado"
+     ],
+     "rows": [
+      [
+       "Provedor",
+       "Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "6x5, pagamento em qualquer lugar"
+      ],
+      [
+       "Prêmio",
+       "8 ou mais símbolos iguais em qualquer posição"
+      ],
+      [
+       "Cascata",
+       "Sim (tumble)"
+      ],
+      [
+       "RTP",
+       "96,5% (aprox.)"
+      ],
+      [
+       "Volatilidade",
+       "Média para alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Aposta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os botões \"+\" e \"−\" ajustam o valor por giro. Defina a aposta pelo orçamento, não pelo saldo: com volatilidade média-alta, uma referência é o limite da sessão dividido por 150."
+    }
+   ]
+  },
+  {
+   "h2": "Ante Bet",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ligar o Ante Bet aumenta o custo de cada giro em 25%. Em troca, aumenta a chance de as rodadas grátis aparecerem naturalmente. O retorno esperado não melhora: você paga mais por giro para ver o bônus com mais frequência."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Aposta base",
+      "Custo com Ante Bet"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 0,25"
+      ],
+      [
+       "R$ 0,40",
+       "R$ 0,50"
+      ],
+      [
+       "R$ 0,80",
+       "R$ 1,00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O botão de compra leva direto às rodadas grátis por cerca de 100x a aposta. Com aposta de R$ 0,20, cada compra custa R$ 20. A compra concentra o gasto em poucas rodadas e pode terminar com prêmio menor que o valor pago."
+    }
+   ]
+  },
+  {
+   "h2": "Rodadas grátis",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Ativação: 4 ou mais pirulitos (Scatter) em qualquer posição.",
+      "Início: 10 rodadas grátis.",
+      "Bombas coloridas aparecem só no bônus, com valores de 2x a 100x.",
+      "No fim de cada cascata, os valores das bombas são somados e aplicados ao ganho."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Autoplay",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O giro automático é prático, mas deve vir com limite de perda e número de giros definidos. Sem limite, a sessão perde o controle rapidamente."
+    }
+   ]
+  },
+  {
+   "h2": "Ordem recomendada",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Jogue a demo e observe o ritmo.",
+      "Defina limite de gasto e tempo.",
+      "Jogue sem Ante Bet e sem compra nos primeiros giros.",
+      "Só considere essas opções se o custo couber no limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O Ante Bet vale a pena?"
+    },
+    {
+     "t": "p",
+     "x": "Ele aumenta a frequência do bônus, mas encarece cada giro em 25% e não melhora o retorno esperado."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa comprar o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de 100x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "Quantas rodadas grátis o bônus dá?"
+    },
+    {
+     "t": "p",
+     "x": "Começa com 10."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário pagante?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório."
+    }
+   ]
+  }
+ ]
+}

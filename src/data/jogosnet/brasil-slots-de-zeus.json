@@ -1,0 +1,222 @@
+{
+ "site": "brasil",
+ "id": "slots-de-zeus",
+ "slug": "slots-de-zeus-comparativo",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Slots de Zeus em números",
+ "meta": {
+  "title": "Slots de Zeus em Números: 5 Jogos Gregos Comparados",
+  "description": "Comparativo em números de 5 slots de mitologia grega: RTP, volatilidade, teto, custo por R$ 100 apostados e aposta sugerida por orçamento. Gates of Olympus e mais. 18+.",
+  "h1": "Slots de Zeus em números: 5 jogos de mitologia grega comparados"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: os cinco slots gregos mais citados têm RTP entre 95,02% e 96,50% e quase todos são de volatilidade alta. A diferença prática está no teto (de 5.000x a 15.000x) e na forma do bônus. Abaixo, os números lado a lado."
+    }
+   ]
+  },
+  {
+   "h2": "Tabela principal",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Slot",
+      "Provedor",
+      "RTP",
+      "Volatilidade",
+      "Ganho máximo"
+     ],
+     "rows": [
+      [
+       "Gates of Olympus",
+       "Pragmatic Play",
+       "96,50%",
+       "Alta",
+       "5.000x"
+      ],
+      [
+       "Gates of Olympus 1000",
+       "Pragmatic Play",
+       "96,50%",
+       "Alta",
+       "15.000x"
+      ],
+      [
+       "Zeus vs Hades – Gods of War",
+       "Pragmatic Play",
+       "96,07% / 96,05%",
+       "Alta (ajustável)",
+       "15.000x"
+      ],
+      [
+       "Rise of Olympus",
+       "Play'n GO",
+       "96,50%",
+       "Alta",
+       "5.000x"
+      ],
+      [
+       "Age of the Gods",
+       "Playtech",
+       "95,02%",
+       "Média a alta",
+       "Varia (jackpots)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Quanto o RTP representa",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Slot",
+      "Retorno teórico a cada R$ 100 apostados",
+      "Diferença teórica"
+     ],
+     "rows": [
+      [
+       "Gates of Olympus / 1000 / Rise of Olympus",
+       "R$ 96,50",
+       "R$ 3,50"
+      ],
+      [
+       "Zeus vs Hades",
+       "R$ 96,07",
+       "R$ 3,93"
+      ],
+      [
+       "Age of the Gods",
+       "R$ 95,02",
+       "R$ 4,98"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "São médias de longo prazo, em milhões de giros. Uma sessão curta pode terminar muito acima ou muito abaixo."
+    }
+   ]
+  },
+  {
+   "h2": "Aposta sugerida por orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Limite da sessão",
+      "Aposta por giro (volatilidade alta, ÷ 200)"
+     ],
+     "rows": [
+      [
+       "R$ 40",
+       "R$ 0,20"
+      ],
+      [
+       "R$ 100",
+       "R$ 0,50"
+      ],
+      [
+       "R$ 200",
+       "R$ 1,00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Custo de compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em Gates of Olympus, a compra das rodadas grátis custa cerca de 100x a aposta: R$ 20 com aposta de R$ 0,20 e R$ 50 com aposta de R$ 0,50. A compra não melhora o retorno esperado; só concentra o gasto."
+    }
+   ]
+  },
+  {
+   "h2": "Diferenças que importam",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Teto: 15.000x na versão 1000 e em Zeus vs Hades; 5.000x nos demais com teto fixo.",
+      "Controle de risco: só Zeus vs Hades permite escolher o modo de volatilidade.",
+      "Jackpots: Age of the Gods tem quatro progressivos, o que reduz o RTP base.",
+      "Simplicidade: Gates of Olympus tem a regra mais curta."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não muda",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Mito",
+      "Realidade"
+     ],
+     "rows": [
+      [
+       "Jogo de Zeus paga mais",
+       "O tema não altera o RTP"
+      ],
+      [
+       "Horário pagante",
+       "Cada giro é independente do horário"
+      ],
+      [
+       "Jogo \"quente\"",
+       "Resultados anteriores não influenciam o próximo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual tem o maior RTP?"
+    },
+    {
+     "t": "p",
+     "x": "Gates of Olympus, Gates of Olympus 1000 e Rise of Olympus, com 96,50%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem o maior teto?"
+    },
+    {
+     "t": "p",
+     "x": "Gates of Olympus 1000 e Zeus vs Hades, com 15.000x."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é o menos arriscado?"
+    },
+    {
+     "t": "p",
+     "x": "Zeus vs Hades no modo de menor volatilidade."
+    },
+    {
+     "t": "h3",
+     "x": "Vale comprar o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Só se couber no limite. Não aumenta o retorno esperado."
+    }
+   ]
+  }
+ ]
+}

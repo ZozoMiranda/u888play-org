@@ -1,0 +1,173 @@
+{
+ "site": "guia",
+ "id": "fortune-rabbit-vs-fortune-tiger-qual-slot-escolher",
+ "slug": "fortune-rabbit-ou-fortune-tiger",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Fortune Rabbit ou Fortune Tiger",
+ "meta": {
+  "title": "Fortune Rabbit ou Fortune Tiger: Comparativo Prático da PG Soft",
+  "description": "Comparativo prático Fortune Rabbit x Fortune Tiger: grade 3-4-3 x 3x3, linhas, RTP 96,75% x 96,81%, teto 5.000x x 2.500x, recursos e qual escolher. 18+.",
+  "h1": "Fortune Rabbit ou Fortune Tiger: comparativo prático dos dois slots da PG Soft"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os dois são da série Fortune da PG Soft, têm volatilidade média e RTP quase igual. A diferença está na grade e no recurso especial. Este comparativo mostra os dois lado a lado e ajuda a decidir qual testar primeiro."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha lado a lado",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Fortune Rabbit",
+      "Fortune Tiger"
+     ],
+     "rows": [
+      [
+       "Provedor",
+       "PG Soft",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "3-4-3",
+       "3x3"
+      ],
+      [
+       "Linhas",
+       "10",
+       "5"
+      ],
+      [
+       "RTP",
+       "96,75%",
+       "96,81%"
+      ],
+      [
+       "Volatilidade",
+       "Média",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x",
+       "2.500x"
+      ],
+      [
+       "Recurso principal",
+       "8 rodadas com símbolos de prêmio",
+       "Respins com símbolo fixo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como funciona o recurso do Fortune Rabbit",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "O recurso concede 8 rodadas grátis.",
+      "Nelas só aparecem símbolos de prêmio (de 0,5x a 500x a aposta) e espaços vazios.",
+      "Com 5 ou mais símbolos de prêmio na tela ao mesmo tempo, os valores são somados e pagos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como funciona o respin do Fortune Tiger",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "O recurso pode começar em qualquer giro, de forma aleatória.",
+      "Um símbolo é escolhido e os rolos giram de novo.",
+      "Cada vez que esse símbolo ou um Wild aparece, ele fica fixo e há novo respin.",
+      "Se a tela inteira for preenchida, o prêmio total é multiplicado por 10."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Qual escolher",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Quer a regra mais curta: Fortune Tiger. Grade 3x3, 5 linhas e um único objetivo, encher a tela.",
+      "Quer mais linhas e coleta de prêmios: Fortune Rabbit. Grade 3-4-3 e teto maior.",
+      "Quer comparar retorno: a diferença de RTP (0,06 ponto) não muda nada numa sessão curta."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que o teto maior significa",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Fortune Rabbit pode chegar a 5.000x e o Fortune Tiger a 2.500x. Teto maior não quer dizer prêmios mais frequentes: os dois têm volatilidade média e resultado aleatório."
+    }
+   ]
+  },
+  {
+   "h2": "Cuidados",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Teste os dois na demo antes de escolher.",
+      "Aposte pelo limite da sessão: cerca de 1/120 do valor por giro.",
+      "Não existe horário pagante. Confira no painel o RTP da versão oferecida pela plataforma."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual paga mais?"
+    },
+    {
+     "t": "p",
+     "x": "O teto do Fortune Rabbit é maior (5.000x contra 2.500x), mas a frequência é parecida."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é mais fácil?"
+    },
+    {
+     "t": "p",
+     "x": "Fortune Tiger, pela grade 3x3 e regra direta."
+    },
+    {
+     "t": "h3",
+     "x": "Os RTPs são parecidos?"
+    },
+    {
+     "t": "p",
+     "x": "Sim: 96,75% e 96,81%."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar os dois de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

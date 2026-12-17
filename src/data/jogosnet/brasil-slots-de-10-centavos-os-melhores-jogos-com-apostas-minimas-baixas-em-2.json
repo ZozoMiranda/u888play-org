@@ -1,0 +1,256 @@
+{
+ "site": "brasil",
+ "id": "slots-de-10-centavos-os-melhores-jogos-com-apostas-minimas-baixas-em-2",
+ "slug": "apostas-baixas-em-numeros",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Apostas baixas em números",
+ "meta": {
+  "title": "Apostas Baixas em Números: Quantos Giros Seu Orçamento Rende",
+  "description": "Tabelas de apostas baixas: quantos giros cada orçamento rende, prêmios em reais com aposta de R$ 0,10 e 8 slots comparados por RTP e volatilidade. 18+.",
+  "h1": "Apostas baixas em números: quantos giros seu orçamento rende"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: apostar R$ 0,10 por giro multiplica a duração da sessão sem mudar o RTP nem os recursos do jogo. Os prêmios ficam proporcionais: 1.000x com R$ 0,10 são R$ 100. Abaixo, as contas."
+    }
+   ]
+  },
+  {
+   "h2": "Quantos giros o orçamento rende",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Orçamento",
+      "R$ 0,10 por giro",
+      "R$ 0,20",
+      "R$ 0,50"
+     ],
+     "rows": [
+      [
+       "R$ 20",
+       "200",
+       "100",
+       "40"
+      ],
+      [
+       "R$ 50",
+       "500",
+       "250",
+       "100"
+      ],
+      [
+       "R$ 100",
+       "1.000",
+       "500",
+       "200"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Número de giros sem considerar prêmios; com prêmios, a sessão pode durar mais ou menos."
+    }
+   ]
+  },
+  {
+   "h2": "Prêmios em reais com R$ 0,10",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Multiplicador",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "50x",
+       "R$ 5"
+      ],
+      [
+       "500x",
+       "R$ 50"
+      ],
+      [
+       "2.100x",
+       "R$ 210"
+      ],
+      [
+       "5.000x",
+       "R$ 500"
+      ],
+      [
+       "10.000x",
+       "R$ 1.000"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Multiplicadores altos são raros."
+    }
+   ]
+  },
+  {
+   "h2": "8 jogos comparados",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Slot",
+      "Provedor",
+      "RTP",
+      "Volatilidade",
+      "Ganho máximo"
+     ],
+     "rows": [
+      [
+       "Big Bass Bonanza",
+       "Pragmatic Play",
+       "96,71%",
+       "Alta",
+       "2.100x"
+      ],
+      [
+       "Book of Dead",
+       "Play'n GO",
+       "96,21%",
+       "Alta",
+       "5.000x"
+      ],
+      [
+       "Starburst",
+       "NetEnt",
+       "96,09%",
+       "Baixa/Média",
+       "500x"
+      ],
+      [
+       "Money Train 3",
+       "Relax Gaming",
+       "96,20%",
+       "Alta",
+       "10.000x"
+      ],
+      [
+       "Blood Suckers",
+       "NetEnt",
+       "98,00%",
+       "Baixa",
+       "2.500x"
+      ],
+      [
+       "Gonzo's Quest",
+       "NetEnt",
+       "95,97%",
+       "Média",
+       "2.500x"
+      ],
+      [
+       "Fire Hopper",
+       "Hacksaw Gaming",
+       "96,41%",
+       "Alta",
+       "5.000x"
+      ],
+      [
+       "Dragon's Fire Megaways",
+       "Red Tiger",
+       "96,40%",
+       "Alta",
+       "5.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Custo esperado por hora (teórico)",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Giros por hora",
+      "Aposta",
+      "Total apostado",
+      "Diferença teórica com RTP de 96%"
+     ],
+     "rows": [
+      [
+       "400",
+       "R$ 0,10",
+       "R$ 40",
+       "R$ 1,60"
+      ],
+      [
+       "400",
+       "R$ 0,50",
+       "R$ 200",
+       "R$ 8,00"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "É média de longo prazo; numa hora real a variação é muito maior."
+    }
+   ]
+  },
+  {
+   "h2": "Regras práticas",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Aposta pelo orçamento: volatilidade baixa ÷ 100, média ÷ 120, alta ÷ 200.",
+      "Divida o mês em sessões.",
+      "Bônus de cassino: confira o rollover antes de aceitar.",
+      "Sem horário pagante."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual dos 8 tem maior RTP?"
+    },
+    {
+     "t": "p",
+     "x": "Blood Suckers, 98%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem maior teto?"
+    },
+    {
+     "t": "p",
+     "x": "Money Train 3, 10.000x."
+    },
+    {
+     "t": "h3",
+     "x": "O RTP muda com aposta baixa?"
+    },
+    {
+     "t": "p",
+     "x": "Não."
+    },
+    {
+     "t": "h3",
+     "x": "Quantos giros R$ 50 rendem a R$ 0,10?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de 500, sem contar prêmios."
+    }
+   ]
+  }
+ ]
+}

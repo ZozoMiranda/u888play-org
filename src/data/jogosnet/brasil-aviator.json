@@ -380,10 +380,6 @@
     {
      "t": "p",
      "x": "Sim, o jogo do aviãozinho está disponível no catálogo da U888 assim como muitos outros jogos online."
-    },
-    {
-     "t": "p",
-     "x": "---------------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -495,5 +491,6 @@
   }
  ],
  "og": "/img/og/og-aviator.webp",
- "nome": "Aviator"
+ "nome": "Aviator",
+ "id": "aviator"
 }

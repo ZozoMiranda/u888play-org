@@ -1,0 +1,223 @@
+{
+ "site": "brasil",
+ "id": "marlin-masters",
+ "slug": "marlin-masters",
+ "tipo": "jogo",
+ "demo": "marlin-masters",
+ "nome": "Marlin Masters",
+ "meta": {
+  "title": "Marlin Masters: RTP 96,24%, Pescador e Bônus em Resumo",
+  "description": "Marlin Masters em resumo: RTP 96,24%, volatilidade média-alta, marlins de 1x a 1.000x, pescador com até x20 e três bônus com barra de progresso. 18+.",
+  "h1": "Marlin Masters em resumo: valores, bônus e quanto arriscar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Marlin Masters, da Hacksaw Gaming (2025), é um slot de volatilidade média-alta com RTP de 96,24%, grade 5x4, 14 linhas e prêmio máximo de 7.500x. Marlins trazem valores de 1x a 1.000x; o pescador recolhe todos os da tela e pode multiplicar o total de x2 a x20. Os bônus têm barra de progresso que aumenta o multiplicador mínimo dos pescadores."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: teto menor que outros Hacksaw (7.500x), com oscilação um pouco menor. Boa opção intermediária."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2025"
+      ],
+      [
+       "Grade",
+       "5x4"
+      ],
+      [
+       "Linhas",
+       "14"
+      ],
+      [
+       "RTP",
+       "96,24%"
+      ],
+      [
+       "Volatilidade",
+       "Média-Alta"
+      ],
+      [
+       "Ganho máximo",
+       "7.500x"
+      ],
+      [
+       "Valores dos marlins",
+       "1x a 1.000x"
+      ],
+      [
+       "Multiplicador do pescador",
+       "x2 a x20"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Mecânica em três pontos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "3+ marlins numa linha pagam seus valores.",
+      "Pescador recolhe todos os marlins visíveis, sem depender de linha.",
+      "Multiplicador do pescador vale para o total recolhido por ele."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Bônus",
+      "Giros iniciais",
+      "Progressão (a cada 4 pescadores)"
+     ],
+     "rows": [
+      [
+       "3 Scatters",
+       "Reel It In",
+       "10",
+       "+10 giros; mínimo do pescador x2, x4, x10"
+      ],
+      [
+       "4 Scatters",
+       "Off The Hook",
+       "15",
+       "Começa em x2; +15 giros; mínimo x4, x10, x15"
+      ],
+      [
+       "5 Scatters",
+       "Plenty of Fish in the Sea",
+       "10",
+       "Marlim e pescador em todo giro; marlins valem 5x ou mais"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo vende a entrada nos bônus. Como nos demais títulos da Hacksaw, comprar não melhora a expectativa de retorno; só troca muitas rodadas baratas por poucas caras. Converta o preço em reais antes de clicar."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade média-alta, uma referência é aposta por giro = limite da sessão ÷ 150. Com R$ 75 de limite, R$ 0,50 por giro."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta antes.",
+      "Não aumentar a aposta para recuperar perdas.",
+      "Parar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Mecânica de coleta fácil de entender",
+       "Teto de 7.500x, menor que outros Hacksaw"
+      ],
+      [
+       "Barra de progresso dá objetivo nos bônus",
+       "Pescador sem marlins não paga"
+      ],
+      [
+       "Bônus de 5 Scatters muito generoso",
+       "Topo da barra é raro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem gosta de jogos de coleta e quer menos oscilação do que nos Hacksaw de volatilidade alta. Quem procura tetos acima de 10.000x vai preferir outros títulos. Teste a demo desta página para sentir o ritmo dos pescadores."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Marlin Masters?"
+    },
+    {
+     "t": "p",
+     "x": "96,24%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o multiplicador máximo do pescador?"
+    },
+    {
+     "t": "p",
+     "x": "x20 no jogo base. Nos bônus, a barra de progresso eleva o mínimo até x15 no Off The Hook."
+    },
+    {
+     "t": "h3",
+     "x": "O que tem de especial no bônus de 5 Scatters?"
+    },
+    {
+     "t": "p",
+     "x": "Todo giro traz pelo menos um marlim e um pescador, e os marlins valem no mínimo 5x."
+    },
+    {
+     "t": "h3",
+     "x": "Tem horário em que o pescador aparece mais?"
+    },
+    {
+     "t": "p",
+     "x": "Não. A aparição é aleatória e não depende de horário."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "site": "jogos",
+ "id": "donny-dough",
+ "slug": "donny-dough",
+ "tipo": "jogo",
+ "demo": "donny-dough",
+ "nome": "Donny Dough",
+ "meta": {
+  "title": "Donny Dough para Iniciantes: o Game Show das LootLines",
+  "description": "Comece por Donny Dough: volatilidade média, 14 linhas, símbolos Multi-Dough que somam e multiplicam, bônus Sticky Dough e Strike Gold. Demo grátis, 18+.",
+  "h1": "Donny Dough para iniciantes: um game show de volatilidade média"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Donny Dough é um slot da Hacksaw Gaming de 2024 com cara de programa de auditório retrô: luzes, palco, dinheiro voando e um apresentador sorridente, o Donny. Para quem está começando, ele tem uma vantagem: volatilidade média. Isso quer dizer prêmios pequenos com mais frequência do que nos jogos mais arriscados do estúdio."
+    },
+    {
+     "t": "p",
+     "x": "Este guia explica os símbolos com o rosto do Donny, como eles fazem conta nas linhas e o que muda nos dois bônus. Depois, a demo grátis ajuda a fixar tudo."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x4"
+      ],
+      [
+       "Linhas",
+       "14 fixas"
+      ],
+      [
+       "RTP",
+       "96,26%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Linhas comuns",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A grade tem 5 colunas e 4 linhas, com 14 linhas de pagamento fixas. Os símbolos normais pagam quando aparecem em sequência numa linha, a partir da primeira coluna da esquerda."
+    }
+   ]
+  },
+  {
+   "h2": "Os símbolos Multi-Dough",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O rosto do Donny aparece em quatro versões, e cada uma faz um tipo de conta:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Adding: soma de 1x a 10x.",
+      "Revealing Adding: revela uma soma maior, de 15x a 500x.",
+      "Multiplying: multiplica, de x2 a x5.",
+      "Revealing Multiplying: revela multiplicação de x6 a x25."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Quando uma linha vencedora é formada por esses símbolos, a conta é feita da esquerda para a direita. Exemplo: 2x, 3x e x4 na sequência dão (2 + 3) x 4 = 20x a aposta."
+    },
+    {
+     "t": "p",
+     "x": "Atenção a uma regra: se um Multiplying cair na primeira coluna, ele vale como soma, porque não há nada antes dele para multiplicar."
+    }
+   ]
+  },
+  {
+   "h2": "Os dois bônus",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "3 símbolos FS: Sticky Dough Bonus, com 10 giros grátis. Os Multi-Dough que caem ficam presos até fazerem parte de uma vitória. Depois de pagar, somem no giro seguinte.",
+      "4 símbolos FS: Strike Gold Bonus, com 10 giros. Cada Multi-Dough vencedor acende uma lâmpada acima da sua coluna, até 4 por coluna. Quando aparece o chapéu do Donny, acontece um giro extra em que caem tantos Multi-Dough quanto lâmpadas acesas. O último giro sempre traz um chapéu."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nos dois bônus, 2 FS dão mais 2 giros e 3 FS dão mais 4 giros."
+    }
+   ]
+  },
+  {
+   "h2": "Por que é bom para começar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com volatilidade média, o saldo costuma durar mais do que em jogos de volatilidade alta, o que ajuda a aprender a mecânica com calma. Isso não significa ganhar mais: o RTP de 96,26% é uma média teórica de longo prazo, e cada giro é independente. Nenhum horário muda esse resultado."
+    }
+   ]
+  },
+  {
+   "h2": "Passo a passo na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis nesta página.",
+      "Faça 30 giros e conte quantas vezes uma linha de Multi-Dough pagou.",
+      "Refaça a conta de uma LootLine: somas primeiro, multiplicador depois.",
+      "Abra o menu e veja o valor dos símbolos comuns.",
+      "Se cair um bônus, acompanhe as lâmpadas acendendo no Strike Gold."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Donny Dough tem opções de compra. A entrada no Strike Gold custa 200x a aposta, com RTP informado de 96,30%. É caro e não melhora suas chances. Para quem está começando, experimente só na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Esquecer a regra do Multiplying na primeira coluna.",
+      "Achar que volatilidade média significa ganho garantido.",
+      "Comprar bônus caro antes de conhecer o jogo.",
+      "Jogar sem limite de gasto e de tempo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Donny Dough é bom para iniciantes?"
+    },
+    {
+     "t": "p",
+     "x": "É um dos Hacksaw mais indicados para começar, por ter volatilidade média. Mesmo assim, use aposta baixa e limites."
+    },
+    {
+     "t": "h3",
+     "x": "Como funciona o Multiplying na primeira coluna?"
+    },
+    {
+     "t": "p",
+     "x": "Ele vira soma, porque não existe valor antes dele para multiplicar."
+    },
+    {
+     "t": "h3",
+     "x": "Qual a diferença entre os bônus?"
+    },
+    {
+     "t": "p",
+     "x": "O Sticky Dough prende os Multi-Dough até pagarem. O Strike Gold acende lâmpadas que viram novos Multi-Dough quando o chapéu aparece."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "10.000x a aposta."
+    }
+   ]
+  }
+ ]
+}

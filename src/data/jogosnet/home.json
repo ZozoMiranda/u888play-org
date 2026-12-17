@@ -50,24 +50,16 @@
       [
        "Wild",
        "Símbolo curinga: substitui outros para completar combinações"
+      ],
+      [
+       "Scatter",
+       "Símbolo que costuma ativar bônus ou rodadas grátis, em qualquer posição"
+      ],
+      [
+       "Rodadas grátis",
+       "Giros concedidos pelo jogo, normalmente com recursos extras"
       ]
      ]
-    },
-    {
-     "t": "p",
-     "x": "Scatter"
-    },
-    {
-     "t": "p",
-     "x": "Símbolo que costuma ativar bônus ou rodadas grátis, em qualquer posição"
-    },
-    {
-     "t": "p",
-     "x": "Rodadas grátis"
-    },
-    {
-     "t": "p",
-     "x": "Giros concedidos pelo jogo, normalmente com recursos extras"
     },
     {
      "t": "p",
@@ -87,44 +79,28 @@
      "x": "Na prática, cada rodada é independente da anterior. Perder várias vezes seguidas não \"acumula\" prêmio para a próxima, e ganhar não significa que o jogo \"esfriou\"."
     },
     {
-     "t": "p",
+     "t": "h3",
      "x": "RTP e volatilidade: os dois números que explicam o perfil de um slot"
     },
     {
-     "t": "p",
-     "x": "DEFINIÇÃO"
-    },
-    {
-     "t": "p",
-     "x": "EXEMPLO"
-    },
-    {
-     "t": "p",
-     "x": "RTP (Return to Player)"
-    },
-    {
-     "t": "p",
-     "x": "Percentual teórico do total apostado que retorna aos jogadores no longo prazo"
-    },
-    {
-     "t": "p",
-     "x": "RTP de 96% = R$ 96 devolvidos a cada R$ 100 apostados, em média, em milhões de rodadas"
-    },
-    {
-     "t": "p",
-     "x": "Volatilidade"
-    },
-    {
-     "t": "p",
-     "x": "Frequência e tamanho dos prêmios"
-    },
-    {
-     "t": "p",
-     "x": "Baixa: prêmios menores e mais frequentes."
-    },
-    {
-     "t": "p",
-     "x": "Alta: prêmios maiores e mais espaçados"
+     "t": "table",
+     "head": [
+      "Termo",
+      "Definição",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "RTP (Return to Player)",
+       "Percentual teórico do total apostado que retorna aos jogadores no longo prazo",
+       "RTP de 96% = R$ 96 devolvidos a cada R$ 100 apostados, em média, em milhões de rodadas"
+      ],
+      [
+       "Volatilidade",
+       "Frequência e tamanho dos prêmios",
+       "Baixa: prêmios menores e mais frequentes. Alta: prêmios maiores e mais espaçados"
+      ]
+     ]
     },
     {
      "t": "p",
@@ -307,10 +283,6 @@
     {
      "t": "p",
      "x": "A U888 é uma plataforma de slots. Confira diretamente nela quais jogos e ferramentas estão disponíveis."
-    },
-    {
-     "t": "p",
-     "x": "-----------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -396,5 +368,7 @@
     }
    ]
   }
- ]
+ ],
+ "id": "como-jogar-slots",
+ "site": "jogos"
 }

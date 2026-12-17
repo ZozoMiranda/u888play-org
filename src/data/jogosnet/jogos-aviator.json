@@ -1,0 +1,173 @@
+{
+ "site": "jogos",
+ "id": "aviator",
+ "slug": "aviator",
+ "tipo": "jogo",
+ "demo": null,
+ "nome": "Aviator",
+ "meta": {
+  "title": "Aviator para Iniciantes: Como Jogar o Aviãozinho",
+  "description": "Primeira vez no Aviator? Entenda o aviãozinho do zero: o multiplicador, quando fazer cash out, o automático, a aposta dupla e por que sinais não funcionam. 18+.",
+  "h1": "Aviator para iniciantes: como funciona o jogo do aviãozinho"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Aviator, da Spribe, é o famoso \"jogo do aviãozinho\". Ele é diferente de um caça-níquel: não tem rolos nem símbolos. Um avião decola, um número sobe e você decide quando sair. Se sair antes de o avião ir embora, ganha; se esperar demais, perde a aposta da rodada."
+    },
+    {
+     "t": "p",
+     "x": "Este guia explica o jogo do zero, com exemplos em reais."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Spribe"
+      ],
+      [
+       "Tipo",
+       "Crash game"
+      ],
+      [
+       "RTP",
+       "97%"
+      ],
+      [
+       "Resultado",
+       "Aleatório (RNG)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Uma rodada, passo a passo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Antes da decolagem, você escolhe quanto quer apostar.",
+      "O avião decola e o número começa em 1,00x.",
+      "O número cresce: 1,20x, 1,50x, 2,00x...",
+      "A qualquer momento, você aperta \"cash out\" e recebe a aposta multiplicada pelo número da tela.",
+      "Se o avião for embora antes do seu clique, você perde a aposta daquela rodada."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: você aposta R$ 5 e sai em 2,00x. Recebe R$ 10. Se o avião cair em 1,40x e você ainda não tiver saído, perde os R$ 5."
+    }
+   ]
+  },
+  {
+   "h2": "O cash out automático",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Você pode deixar programado: \"sair em 1,80x\", por exemplo. Quando o número chega lá, o jogo sai sozinho. Isso não aumenta a chance de ganhar, mas ajuda a não se deixar levar pela emoção."
+    }
+   ]
+  },
+  {
+   "h2": "A aposta dupla",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo tem dois painéis, e você pode fazer duas apostas na mesma rodada. Muita gente usa uma saída cedo e outra mais tarde. Cuidado com a conta: com R$ 5 em cada painel e saída em 1,50x no primeiro, você recebe R$ 7,50, que não cobre os R$ 10 gastos."
+    }
+   ]
+  },
+  {
+   "h2": "O avião pode cair a qualquer momento",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A queda pode acontecer em 1,01x ou muito acima. Não existe padrão: cada rodada é sorteada de forma independente. O RTP de 97% é uma média de muitas rodadas e não indica o que vai acontecer com você."
+    }
+   ]
+  },
+  {
+   "h2": "Golpes comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Grupos que vendem \"sinais\" com a próxima queda.",
+      "Aplicativos de \"hack\" ou robôs.",
+      "Pessoas que pedem sua senha ou depósito em conta de terceiros."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nada disso funciona. O resultado é gerado no servidor do jogo e verificado pelo sistema Provably Fair."
+    }
+   ]
+  },
+  {
+   "h2": "Regras de ouro para começar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Defina antes quanto pode perder e por quanto tempo vai jogar.",
+      "Use aposta pequena e cash out automático.",
+      "Faça pausas: as rodadas duram segundos.",
+      "Não aumente a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Aviator é caça-níquel?"
+    },
+    {
+     "t": "p",
+     "x": "Não. É um crash game: você decide quando sair antes de o avião cair."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Aviator?"
+    },
+    {
+     "t": "p",
+     "x": "97%, segundo a Spribe."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário melhor para jogar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada rodada é aleatória e independente do horário."
+    },
+    {
+     "t": "h3",
+     "x": "Sinais de Aviator funcionam?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ninguém consegue prever a próxima queda."
+    }
+   ]
+  }
+ ],
+ "og": "/img/og/og-aviator.webp"
+}

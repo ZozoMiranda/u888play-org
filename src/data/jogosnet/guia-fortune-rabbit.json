@@ -1,0 +1,193 @@
+{
+ "site": "guia",
+ "id": "fortune-rabbit",
+ "slug": "fortune-rabbit",
+ "tipo": "jogo",
+ "demo": "fortune-rabbit",
+ "nome": "Fortune Rabbit",
+ "meta": {
+  "title": "Fortune Rabbit: Regras, Símbolos de Prêmio e RTP na U888",
+  "description": "Manual do Fortune Rabbit da PG Soft: grade 3-4-3, 10 linhas, símbolos de prêmio de até 500x, 8 Fortune Spins aleatórios, RTP 96,75% e checklist para jogar. 18+.",
+  "h1": "Fortune Rabbit: manual do jogo do coelho, dos símbolos de prêmio às Fortune Spins"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Fortune Rabbit, o \"jogo do coelho\" da PG Soft, tem regras curtas, mas uma delas confunde muita gente: o recurso especial é aleatório e não depende de nada que o jogador faça. Este manual explica as regras em ordem e termina com um checklist para a primeira sessão na U888."
+    }
+   ]
+  },
+  {
+   "h2": "Dados oficiais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "3-4-3 (rolos laterais com 3 linhas, central com 4)"
+      ],
+      [
+       "Linhas",
+       "10 fixas"
+      ],
+      [
+       "RTP",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x a aposta"
+      ],
+      [
+       "Recurso",
+       "Fortune Spins (8 giros, ativação aleatória)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 1: linhas e Wild",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os prêmios comuns vêm de combinações nas 10 linhas fixas, a partir do primeiro rolo da esquerda. O Wild, o coelho, substitui os símbolos de pagamento para completar combinações."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 2: símbolos de prêmio",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Alguns símbolos trazem um valor impresso, de até 500x a aposta. Quando 5 ou mais aparecem ao mesmo tempo na tela, em qualquer posição, os valores são somados e pagos."
+    }
+   ]
+  },
+  {
+   "h2": "Regra 3: Fortune Spins",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em qualquer giro, o recurso Fortune Rabbit pode ser ativado de forma aleatória. Ele dá 8 Fortune Spins, giros em que os rolos mostram apenas símbolos de prêmio e espaços vazios. É onde está o maior potencial do jogo."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Como funciona"
+     ],
+     "rows": [
+      [
+       "Wild",
+       "Substitui símbolos de pagamento"
+      ],
+      [
+       "Símbolo de prêmio",
+       "Até 500x; paga com 5 ou mais na tela"
+      ],
+      [
+       "Fortune Spins",
+       "8 giros só com símbolos de prêmio"
+      ],
+      [
+       "Ativação",
+       "Aleatória, em qualquer giro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Regra 4: o que o RTP significa",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "RTP de 96,75% quer dizer que, ao longo de milhões de giros, o jogo devolve em média cerca de R$ 96,75 para cada R$ 100 apostados. Numa sessão, o resultado pode ficar muito acima ou muito abaixo disso. Confira o valor na tela de informações, porque ele pode variar por plataforma."
+    }
+   ]
+  },
+  {
+   "h2": "Checklist para a primeira sessão na U888",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Jogue 50 giros na demo desta página.",
+      "Conte quantas vezes apareceram 5 ou mais símbolos de prêmio.",
+      "Se o recurso vier, observe os 8 Fortune Spins.",
+      "Leia a tela de informações e confirme o RTP.",
+      "Defina limite de gasto, de tempo e de ganho antes de jogar com saldo.",
+      "Nunca aumente a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que não funciona",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Horário pagante\", \"carta do coelho\" ou sinais de grupos não controlam nada. A ativação do recurso é aleatória e cada giro é independente. Nenhuma estratégia garante ganho; o que existe é gestão de orçamento."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Fortune Rabbit paga mesmo?"
+    },
+    {
+     "t": "p",
+     "x": "Paga conforme as regras e o sorteio de cada giro. Isso não significa ganho garantido numa sessão."
+    },
+    {
+     "t": "h3",
+     "x": "Quantos Fortune Spins o recurso dá?"
+    },
+    {
+     "t": "p",
+     "x": "8 giros, só com símbolos de prêmio nos rolos."
+    },
+    {
+     "t": "h3",
+     "x": "Quando os símbolos de prêmio pagam?"
+    },
+    {
+     "t": "p",
+     "x": "Quando 5 ou mais aparecem na tela ao mesmo tempo."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "5.000x a aposta."
+    }
+   ]
+  }
+ ]
+}

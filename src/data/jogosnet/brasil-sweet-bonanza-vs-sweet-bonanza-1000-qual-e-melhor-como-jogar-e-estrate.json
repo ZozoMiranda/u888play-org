@@ -1,0 +1,236 @@
+{
+ "site": "brasil",
+ "id": "sweet-bonanza-vs-sweet-bonanza-1000-qual-e-melhor-como-jogar-e-estrate",
+ "slug": "sweet-bonanza-x-1000-numeros",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Sweet Bonanza x 1000 em números",
+ "meta": {
+  "title": "Sweet Bonanza x Sweet Bonanza 1000: Comparativo em Números",
+  "description": "Sweet Bonanza x Sweet Bonanza 1000 em tabelas: RTP, volatilidade, bombas, teto em reais, custo de compra (100x e 500x) e aposta por orçamento. 18+.",
+  "h1": "Sweet Bonanza x Sweet Bonanza 1000: comparativo em números"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: RTP quase igual (96,48% x até 96,55%). A versão 1000 troca frequência por tamanho: bombas de até 1.000x, teto de 25.000x e volatilidade muito alta. Ela também tem uma compra de 500x."
+    }
+   ]
+  },
+  {
+   "h2": "Tabela principal",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Sweet Bonanza",
+      "Sweet Bonanza 1000"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "96,48%",
+       "96,50% a 96,55%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta",
+       "Muito alta"
+      ],
+      [
+       "Bombas multiplicadoras",
+       "Até 100x",
+       "Até 1.000x"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x",
+       "25.000x"
+      ],
+      [
+       "Frequência do bônus",
+       "Maior",
+       "Menor"
+      ],
+      [
+       "Compra de bônus",
+       "100x",
+       "100x; Super Free Spins por 500x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Teto em reais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "Original (21.100x)",
+      "1000 (25.000x)"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 4.220",
+       "R$ 5.000"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 10.550",
+       "R$ 12.500"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Valores teóricos e raros."
+    }
+   ]
+  },
+  {
+   "h2": "Custo das compras",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta",
+      "Compra (100x)",
+      "Super Free Spins (500x, só no 1000)"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 20",
+       "R$ 100"
+      ],
+      [
+       "R$ 0,50",
+       "R$ 50",
+       "R$ 250"
+      ],
+      [
+       "R$ 1,00",
+       "R$ 100",
+       "R$ 500"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Ante Bet",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Aposta base",
+      "Com Ante Bet (+25%)",
+      "200 giros sem",
+      "200 giros com"
+     ],
+     "rows": [
+      [
+       "R$ 0,20",
+       "R$ 0,25",
+       "R$ 40",
+       "R$ 50"
+      ],
+      [
+       "R$ 0,40",
+       "R$ 0,50",
+       "R$ 80",
+       "R$ 100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Aposta por orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Limite",
+      "Original (÷ 150)",
+      "1000 (÷ 250)"
+     ],
+     "rows": [
+      [
+       "R$ 30",
+       "R$ 0,20",
+       "R$ 0,12"
+      ],
+      [
+       "R$ 75",
+       "R$ 0,50",
+       "R$ 0,30"
+      ],
+      [
+       "R$ 150",
+       "R$ 1,00",
+       "R$ 0,60"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Leitura",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "A diferença de RTP é menor que 0,1 ponto.",
+      "No 1000, o saldo precisa atravessar sequências maiores sem bônus.",
+      "Nenhuma compra melhora o retorno esperado."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual tem maior RTP?"
+    },
+    {
+     "t": "p",
+     "x": "O 1000, por margem mínima."
+    },
+    {
+     "t": "h3",
+     "x": "Qual tem maior teto?"
+    },
+    {
+     "t": "p",
+     "x": "O 1000, 25.000x."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custam as Super Free Spins com R$ 0,20?"
+    },
+    {
+     "t": "p",
+     "x": "R$ 100."
+    },
+    {
+     "t": "h3",
+     "x": "Qual aposta usar no 1000 com R$ 75?"
+    },
+    {
+     "t": "p",
+     "x": "Cerca de R$ 0,30."
+    }
+   ]
+  }
+ ]
+}

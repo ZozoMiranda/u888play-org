@@ -1,0 +1,264 @@
+{
+ "site": "brasil",
+ "id": "donny-dough",
+ "slug": "donny-dough",
+ "tipo": "jogo",
+ "demo": "donny-dough",
+ "nome": "Donny Dough",
+ "meta": {
+  "title": "Donny Dough: RTP 96,26%, Volatilidade Média em Resumo",
+  "description": "Donny Dough em resumo: RTP 96,26%, volatilidade média, 14 linhas, Multi-Dough de 1x a 500x e até x25, bônus Sticky Dough e Strike Gold e custos. 18+.",
+  "h1": "Donny Dough em resumo: o Hacksaw de volatilidade média"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Donny Dough, da Hacksaw Gaming (2024), é um slot de volatilidade média com RTP de 96,26%, grade 5x4, 14 linhas fixas e prêmio máximo de 10.000x. Os símbolos Multi-Dough formam LootLines que somam (até 500x) e multiplicam (até x25). Dois bônus: Sticky Dough e Strike Gold."
+    },
+    {
+     "t": "p",
+     "x": "Ponto de decisão: é a opção mais estável entre os Hacksaw do catálogo. Indicado para quem quer sessões mais longas com o mesmo orçamento."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x4"
+      ],
+      [
+       "Linhas",
+       "14 fixas"
+      ],
+      [
+       "RTP",
+       "96,26%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os quatro Multi-Dough",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Efeito",
+      "Valores"
+     ],
+     "rows": [
+      [
+       "Adding",
+       "Soma",
+       "1x a 10x"
+      ],
+      [
+       "Revealing Adding",
+       "Revela soma",
+       "15x a 500x"
+      ],
+      [
+       "Multiplying",
+       "Multiplica",
+       "x2 a x5"
+      ],
+      [
+       "Revealing Multiplying",
+       "Revela multiplicação",
+       "x6 a x25"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Regra: conta da esquerda para a direita; Multiplying na 1ª coluna vale como soma."
+    }
+   ]
+  },
+  {
+   "h2": "Os bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Bônus",
+      "Giros",
+      "Como funciona"
+     ],
+     "rows": [
+      [
+       "3 FS",
+       "Sticky Dough",
+       "10",
+       "Multi-Dough ficam presos até pagar; somem no giro seguinte"
+      ],
+      [
+       "4 FS",
+       "Strike Gold",
+       "10",
+       "Lâmpadas acesas por coluna (até 4) viram Multi-Dough quando o chapéu cai; chapéu garantido no último giro"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Giros extras: 2 FS = +2; 3 FS = +4."
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "RTP"
+     ],
+     "rows": [
+      [
+       "BonusHunt FeatureSpins",
+       "96,31%"
+      ],
+      [
+       "Ka-Ching FeatureSpins",
+       "96,36%"
+      ],
+      [
+       "Sticky Dough Bonus",
+       "96,33%"
+      ],
+      [
+       "Strike Gold Bonus",
+       "96,30%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O Strike Gold custa 200x a aposta. Como o RTP das compras é praticamente o mesmo do jogo base, comprar não melhora a expectativa: só concentra o gasto. Com aposta de R$ 0,50, são R$ 100 numa única tentativa."
+    }
+   ]
+  },
+  {
+   "h2": "Orçamento sugerido",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para volatilidade média, uma referência é aposta por giro = limite da sessão ÷ 120. Com R$ 60 de limite, R$ 0,50 por giro."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limites de gasto, tempo e meta antes de começar.",
+      "Sem aumentar a aposta para recuperar perdas.",
+      "Encerrar ao atingir qualquer limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pontos fortes e pontos fracos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Pontos fortes",
+      "Pontos fracos"
+     ],
+     "rows": [
+      [
+       "Volatilidade média, saldo dura mais",
+       "Teto menor que outros Hacksaw"
+      ],
+      [
+       "LootLines fáceis de calcular",
+       "Strike Gold é caro de comprar"
+      ],
+      [
+       "Chapéu garantido no último giro do Strike Gold",
+       "Prêmios grandes ainda dependem de bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem quer conhecer as LootLines da Hacksaw com menos oscilação. Quem busca o máximo de potencial em um único bônus pode preferir títulos de volatilidade alta, com mais risco. Teste a demo desta página antes de decidir."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Donny Dough?"
+    },
+    {
+     "t": "p",
+     "x": "96,26% no jogo base. As compras ficam entre 96,30% e 96,36%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual a volatilidade?"
+    },
+    {
+     "t": "p",
+     "x": "Média, a menor entre os Hacksaw do catálogo."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto custa o Strike Gold?"
+    },
+    {
+     "t": "p",
+     "x": "200x a aposta."
+    },
+    {
+     "t": "h3",
+     "x": "Tem estratégia para acertar o chapéu?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O chapéu é aleatório; no Strike Gold, ele só é garantido no último giro."
+    }
+   ]
+  }
+ ]
+}

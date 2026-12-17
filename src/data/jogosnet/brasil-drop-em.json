@@ -1,0 +1,232 @@
+{
+ "site": "brasil",
+ "id": "drop-em",
+ "slug": "drop-em",
+ "tipo": "jogo",
+ "demo": "drop-em",
+ "nome": "Drop'em",
+ "meta": {
+  "title": "Drop'em: RTP, Bônus e Custo da Compra em Resumo",
+  "description": "Drop'em da Hacksaw em resumo: RTP 96,21%, volatilidade alta, 3 níveis de giros grátis, preço de cada compra de bônus e quanto orçamento separar. 18+.",
+  "h1": "Drop'em em resumo: números, bônus e quanto custa cada opção"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: Drop'em é um slot de volatilidade alta da Hacksaw Gaming, com RTP de 96,21%, grade 5x6 e prêmio máximo de 10.000x. O diferencial é a seta Drop, que abre espaço na coluna e o preenche com um único símbolo sorteado. Os prêmios grandes dependem quase sempre dos giros grátis."
+    },
+    {
+     "t": "p",
+     "x": "Se você só tem um minuto, guarde isto: é um jogo de picos, não de ritmo constante. Funciona melhor com aposta baixa, limite de gasto definido e teste prévio na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Números principais",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Ano",
+       "2023"
+      ],
+      [
+       "Grade",
+       "5 colunas x 6 linhas"
+      ],
+      [
+       "Formas de ganhar",
+       "Até 7.776"
+      ],
+      [
+       "RTP",
+       "96,21%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ],
+      [
+       "Recursos",
+       "Seta Drop, 3 modos de giros grátis, compra de bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como o jogo paga",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Prêmios por formas: símbolos iguais em colunas vizinhas, da esquerda para a direita.",
+      "Seta Drop: depois do pagamento normal, a seta remove os símbolos abaixo dela; o topo da coluna recebe um símbolo sorteado, que pode formar novo prêmio.",
+      "Wild: substitui os símbolos pagantes e participa do sorteio da seta."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os três modos de giros grátis",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Ativação",
+      "Modo",
+      "Giros",
+      "O que muda no sorteio da seta"
+     ],
+     "rows": [
+      [
+       "3 símbolos FS",
+       "Drop Spins",
+       "10",
+       "Qualquer símbolo pagante ou Wild"
+      ],
+      [
+       "4 símbolos FS",
+       "High Drop Spins",
+       "10",
+       "Só símbolos premium e Wild"
+      ],
+      [
+       "5 símbolos FS",
+       "Wild Drop Spins",
+       "10",
+       "Sempre Wild"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nos dois primeiros modos, o símbolo Upgrade retira opções fracas do sorteio. Em Drop Spins ele pode tirar de 1 a 10 símbolos de baixo valor; em High Drop Spins, de 1 a 5 premium, afunilando para o símbolo mais valioso. O modo de 5 FS não pode ser comprado."
+    }
+   ]
+  },
+  {
+   "h2": "Quanto custa comprar bônus",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Custo",
+      "RTP da opção"
+     ],
+     "rows": [
+      [
+       "BonusHunt FeatureSpins",
+       "3x a aposta",
+       "96,32%"
+      ],
+      [
+       "Big Drop FeatureSpins",
+       "40x a aposta",
+       "96,16%"
+      ],
+      [
+       "Mega Drop FeatureSpins",
+       "150x a aposta",
+       "96,34%"
+      ],
+      [
+       "Drop Spins",
+       "100x a aposta",
+       "96,23%"
+      ],
+      [
+       "High Drop Spins",
+       "200x a aposta",
+       "96,29%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Leitura prática: com aposta de R$ 1, uma compra de High Drop Spins custa R$ 200 e pode terminar abaixo do valor pago. Compra de bônus não melhora o RTP de forma relevante; ela só concentra o risco em menos rodadas."
+    }
+   ]
+  },
+  {
+   "h2": "Quanto orçamento separar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existe valor certo, mas existe uma conta simples: decida quanto aceita perder na sessão e divida por 200. O resultado é um teto razoável de aposta por giro para um jogo de volatilidade alta. Com R$ 100 de limite, isso dá cerca de R$ 0,50 por rodada."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Defina antes o limite de gasto, de tempo e de ganho.",
+      "Se o limite for atingido, a sessão termina.",
+      "Não aumente a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Vale a pena?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vale para quem gosta de jogos com virada no fim da rodada e aceita longos trechos sem prêmio. Não é a melhor escolha para quem quer sessões longas com saldo pequeno ou prefere pagamentos frequentes. Antes de decidir, jogue a demo e veja se o ritmo combina com você."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o RTP do Drop'em?"
+    },
+    {
+     "t": "p",
+     "x": "96,21% no jogo base. As opções de compra de bônus variam de 96,16% a 96,34%."
+    },
+    {
+     "t": "h3",
+     "x": "Qual a volatilidade?"
+    },
+    {
+     "t": "p",
+     "x": "Alta. Os prêmios são menos frequentes e se concentram nos giros grátis."
+    },
+    {
+     "t": "h3",
+     "x": "O modo Wild Drop Spins pode ser comprado?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ele só é ativado com 5 símbolos FS no jogo base."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário melhor para jogar Drop'em?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O resultado de cada giro é definido por gerador de números aleatórios certificado e não depende de horário ou de rodadas anteriores."
+    }
+   ]
+  }
+ ]
+}

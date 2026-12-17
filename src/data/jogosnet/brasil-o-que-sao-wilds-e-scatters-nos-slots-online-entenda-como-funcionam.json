@@ -1,0 +1,236 @@
+{
+ "site": "brasil",
+ "id": "o-que-sao-wilds-e-scatters-nos-slots-online-entenda-como-funcionam",
+ "slug": "wilds-e-scatters-em-tabelas",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Wilds e Scatters em tabelas",
+ "meta": {
+  "title": "Wilds e Scatters em Tabelas: Tipos, Funções e Exemplos",
+  "description": "Wilds e Scatters resumidos em tabelas: funções, 4 tipos de Wild, gatilhos de Scatter em jogos conhecidos e o que eles mudam (e não mudam) no orçamento. 18+.",
+  "h1": "Wilds e Scatters em tabelas: tipos, funções e exemplos"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Resumo: o Wild substitui símbolos para completar combinações; o Scatter abre recursos como rodadas grátis e vale em qualquer posição. Nenhum dos dois altera o RTP do jogo."
+    }
+   ]
+  },
+  {
+   "h2": "Funções",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Símbolo",
+      "Função",
+      "Posição",
+      "Substitui o outro?"
+     ],
+     "rows": [
+      [
+       "Wild",
+       "Completar combinações",
+       "Dentro da combinação",
+       "Em geral não substitui o Scatter"
+      ],
+      [
+       "Scatter",
+       "Ativar recursos",
+       "Qualquer posição",
+       "Não"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tipos de Wild",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Efeito",
+      "Exemplo"
+     ],
+     "rows": [
+      [
+       "Expansivo",
+       "Ocupa o rolo inteiro",
+       "Zeus vs Hades"
+      ],
+      [
+       "Fixo",
+       "Permanece por várias rodadas",
+       "The Dog House Megaways"
+      ],
+      [
+       "Multiplicador",
+       "Multiplica o prêmio da combinação",
+       "5 Lions Megaways (1x a 40x)"
+      ],
+      [
+       "Coletor",
+       "Recolhe valores de outros símbolos",
+       "Big Bass Bonanza"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Gatilhos de Scatter em jogos conhecidos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Jogo",
+      "Scatters para o bônus",
+      "Rodadas grátis iniciais"
+     ],
+     "rows": [
+      [
+       "Sweet Bonanza",
+       "4+",
+       "10"
+      ],
+      [
+       "Gates of Olympus",
+       "4+",
+       "15"
+      ],
+      [
+       "Zeus vs Hades",
+       "3 (rolos 1, 3 e 5)",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que o Scatter costuma ativar",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Descrição"
+     ],
+     "rows": [
+      [
+       "Rodadas grátis",
+       "Giros sem desconto de saldo"
+      ],
+      [
+       "Fase de bônus",
+       "Tela própria, às vezes de escolha"
+      ],
+      [
+       "Multiplicadores",
+       "Aumentam prêmios no recurso"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Impacto no orçamento",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "O que acontece"
+     ],
+     "rows": [
+      [
+       "Bônus ativado por Scatter",
+       "Rodadas grátis não descontam saldo"
+      ],
+      [
+       "Compra de bônus",
+       "Paga-se ~75x a ~300x a aposta para ir direto ao recurso"
+      ],
+      [
+       "Ante Bet",
+       "Encarece o giro (ex.: +25%) para ver Scatters com mais frequência"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nem a compra nem o Ante Bet melhoram o retorno esperado."
+    }
+   ]
+  },
+  {
+   "h2": "Mitos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Mito",
+      "Realidade"
+     ],
+     "rows": [
+      [
+       "Dois Scatters anunciam o terceiro",
+       "Cada giro é independente"
+      ],
+      [
+       "Wild aparece mais em certos horários",
+       "Não existe horário pagante"
+      ],
+      [
+       "Jogo com mais Wilds paga mais",
+       "O retorno depende do RTP e da volatilidade"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O Wild substitui o Scatter?"
+    },
+    {
+     "t": "p",
+     "x": "Quase nunca."
+    },
+    {
+     "t": "h3",
+     "x": "Quantos Scatters costumam ativar o bônus?"
+    },
+    {
+     "t": "p",
+     "x": "3 ou 4, conforme o jogo."
+    },
+    {
+     "t": "h3",
+     "x": "O Scatter precisa estar numa linha?"
+    },
+    {
+     "t": "p",
+     "x": "Não."
+    },
+    {
+     "t": "h3",
+     "x": "Comprar bônus vale mais que esperar o Scatter?"
+    },
+    {
+     "t": "p",
+     "x": "Não aumenta o retorno esperado; só concentra o gasto."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "site": "jogos",
+ "id": "apostas-online",
+ "slug": "primeira-aposta-online",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Primeira aposta online",
+ "meta": {
+  "title": "Primeira Aposta Online: Guia para Quem Nunca Apostou",
+  "description": "Nunca apostou? Entenda do zero como funciona uma bet, como checar se é autorizada, criar conta, depositar pouco, o que são odds e rollover e como parar. 18+.",
+  "h1": "Primeira aposta online: o guia para quem nunca apostou"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Se você nunca apostou online, é normal ter dúvidas sobre tudo: onde se cadastrar, quanto depositar, o que são odds. Este guia explica cada passo com calma e com exemplos em reais."
+    }
+   ]
+  },
+  {
+   "h2": "O que é uma bet",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Bet\" é o nome popular das casas de apostas online. Nelas você usa dinheiro real em jogos como slots, apostas em esportes, crash games e cassino ao vivo. Não existe garantia de retorno: é entretenimento pago."
+    }
+   ]
+  },
+  {
+   "h2": "Passo 1: veja se a casa é autorizada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No Brasil, as apostas de quota fixa seguem a Lei 14.790/2023. As empresas autorizadas aparecem numa lista oficial divulgada pelo Ministério da Fazenda. Antes de criar conta, procure o nome da casa nessa lista e confira se o site mostra CNPJ e termos de uso."
+    }
+   ]
+  },
+  {
+   "h2": "Passo 2: crie a conta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Você vai informar nome, CPF, data de nascimento e criar uma senha. Depois, a casa pede para confirmar sua identidade, às vezes com foto do documento ou do rosto. Isso é normal e serve para proteger a conta."
+    }
+   ]
+  },
+  {
+   "h2": "Passo 3: deposite pouco",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O PIX é o jeito mais rápido. Comece com um valor pequeno, como R$ 20 ou R$ 30, que você aceite perder. Use sempre conta no seu nome."
+    }
+   ]
+  },
+  {
+   "h2": "Passo 4: escolha o que jogar",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Opção",
+      "Como funciona",
+      "Dica para iniciante"
+     ],
+     "rows": [
+      [
+       "Slots",
+       "Você gira e o resultado é sorteado",
+       "Comece por volatilidade média"
+      ],
+      [
+       "Esportes",
+       "Você aposta no resultado de um jogo",
+       "Entenda as odds antes"
+      ],
+      [
+       "Aviator",
+       "Você sai antes de o avião cair",
+       "Use o cash out automático"
+      ],
+      [
+       "Cassino ao vivo",
+       "Mesa com crupiê em vídeo",
+       "Observe uma rodada antes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que são odds",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Odds mostram quanto você recebe se acertar. Exemplo: aposta de R$ 10 com odd 2,00 devolve R$ 20 se você acertar. Odd alta significa que o evento é considerado menos provável."
+    }
+   ]
+  },
+  {
+   "h2": "O que é rollover",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando a casa oferece bônus, ele vem com rollover: quantas vezes você precisa apostar o valor antes de poder sacar. Bônus de R$ 50 com rollover 10x exige R$ 500 em apostas. Leia antes de aceitar."
+    }
+   ]
+  },
+  {
+   "h2": "Passo 5: saber parar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Antes de começar, decida quanto pode perder e por quanto tempo vai jogar.",
+      "Se perder o valor combinado, pare.",
+      "Nunca aposte mais para recuperar.",
+      "Se ganhar, você pode sacar na área de saques, para uma conta no seu nome."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Erros de quem está começando",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Apostar alto logo de cara.",
+      "Jogar sem entender as regras.",
+      "Acreditar em sinais, robôs ou horários pagantes.",
+      "Tratar aposta como forma de ganhar dinheiro."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Preciso de muito dinheiro para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Comece com pouco e só com o que você aceita gastar como lazer."
+    },
+    {
+     "t": "h3",
+     "x": "Como saber se a bet é segura?"
+    },
+    {
+     "t": "p",
+     "x": "Confira se ela está na lista de autorizadas do Ministério da Fazenda e se mostra CNPJ e termos."
+    },
+    {
+     "t": "h3",
+     "x": "O que é odd?"
+    },
+    {
+     "t": "p",
+     "x": "O número que indica quanto uma aposta esportiva paga se você acertar."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para viver de apostas?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Apostas são entretenimento com risco de perda."
+    }
+   ]
+  }
+ ]
+}

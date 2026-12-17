@@ -1,0 +1,210 @@
+{
+ "site": "jogos",
+ "id": "booze-bash",
+ "slug": "booze-bash",
+ "tipo": "jogo",
+ "demo": "booze-bash",
+ "nome": "Booze Bash",
+ "meta": {
+  "title": "Booze Bash para Iniciantes: Match-2-Win sem Mistério",
+  "description": "Primeira vez no Booze Bash? Veja como as metades de símbolos formam pares, como funcionam os multiplicadores, a Bash Bar e a demo grátis. 18+.",
+  "h1": "Booze Bash para iniciantes: como funcionam as metades e os pares"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Booze Bash é um slot da Hacksaw Gaming lançado em 2024 com clima de bar clandestino dos anos 1930: jazz, neon e coquetéis. Ele assusta um pouco na primeira vez porque não paga do jeito tradicional. Aqui os símbolos aparecem cortados ao meio, e o prêmio só vem quando as duas metades se encontram."
+    },
+    {
+     "t": "p",
+     "x": "Se você nunca jogou, este guia explica a regra das metades, os multiplicadores e os três bônus com exemplos simples. Depois de ler, a demo grátis desta página vai fazer muito mais sentido."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "6x4"
+      ],
+      [
+       "Forma de pagar",
+       "Match-2-Win, 12 pares possíveis"
+      ],
+      [
+       "RTP",
+       "96,31%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "12.500x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A regra das metades",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "As 6 colunas funcionam em duplas: 1 com 2, 3 com 4 e 5 com 6. Cada símbolo aparece partido, com a metade esquerda numa coluna e a metade direita na outra. Você ganha quando a metade esquerda e a metade direita do mesmo símbolo ficam lado a lado, na mesma linha, dentro de uma dupla."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: na linha 2, a coluna 3 mostra a metade esquerda de um copo de martíni e a coluna 4 mostra a metade direita do mesmo copo. Isso forma um par e paga o valor desse símbolo. Com 3 duplas e 4 linhas, existem 12 lugares onde um par pode se formar."
+    }
+   ]
+  },
+  {
+   "h2": "Multiplicadores que se multiplicam",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Alguns pares não são de bebidas, e sim de multiplicadores: uma metade com o \"x\" e a outra com o número, de x2 a x20. Quando esse par se fecha, ele multiplica todos os outros prêmios do mesmo giro."
+    },
+    {
+     "t": "p",
+     "x": "O detalhe que surpreende iniciantes: se dois pares de multiplicador se formam juntos, os valores se multiplicam entre si. Dois x10 viram x100, não x20. É raro, mas é daí que vêm os prêmios mais altos."
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O símbolo de bônus é um diabinho, e ele também precisa formar par:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "1 par de diabinhos: Guilty as Gin, com 10 giros grátis e mais chance de símbolos valiosos, Wilds e multiplicadores.",
+      "2 pares: Top-Shelf Trouble, com 10 giros e uma linha extra no topo da grade, a Bash Bar.",
+      "3 pares: Hell's Happy Hour, com 10 giros e uma Bash Bar que também pode trazer Wilds, multiplicadores e diabinhos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A Bash Bar, em palavras simples",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pense na Bash Bar como um \"ajudante\" em cima de cada coluna. A cada giro do bônus ela mostra metades de símbolos. Se a metade mostrada lá em cima combina com uma metade da coluna embaixo, ela completa o par. É uma segunda chance de ganhar em cada coluna."
+    }
+   ]
+  },
+  {
+   "h2": "O que esperar da volatilidade alta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Booze Bash pode passar várias rodadas sem formar par nenhum. Isso é normal num jogo de volatilidade alta: os prêmios maiores aparecem menos e costumam depender de multiplicadores e bônus. Para quem está começando, aposta baixa e limite de gasto são obrigatórios."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de 96,31% é uma média calculada em milhões de giros. Não é promessa para uma sessão e não muda com horário."
+    }
+   ]
+  },
+  {
+   "h2": "Primeira sessão na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo nesta página. Ela usa créditos fictícios.",
+      "Nos primeiros 20 giros, só tente reconhecer quando duas metades formam um par.",
+      "Depois, preste atenção nos pares de multiplicador.",
+      "Abra a tabela de pagamentos e veja quais bebidas valem mais.",
+      "Se o bônus aparecer, observe como a Bash Bar completa os pares."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo permite comprar a entrada nos bônus. É uma forma cara de jogar, porque concentra muito dinheiro em poucas rodadas. Para iniciantes, o melhor uso dessa função é na demo, só para conhecer os bônus sem gastar."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Procurar linhas tradicionais e não perceber os pares nas duplas de colunas.",
+      "Achar que multiplicador sozinho paga. Ele só multiplica outros prêmios do giro.",
+      "Comprar bônus caro antes de entender o jogo.",
+      "Aumentar a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Como eu ganho no Booze Bash?"
+    },
+    {
+     "t": "p",
+     "x": "Juntando a metade esquerda e a metade direita do mesmo símbolo, lado a lado, na mesma linha, dentro de uma dupla de colunas (1-2, 3-4 ou 5-6)."
+    },
+    {
+     "t": "h3",
+     "x": "O que é a Bash Bar?"
+    },
+    {
+     "t": "p",
+     "x": "Uma linha extra que aparece nos bônus Top-Shelf Trouble e Hell's Happy Hour. Ela mostra metades de símbolos que podem completar pares nas colunas abaixo."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "12.500x a aposta, segundo a Hacksaw Gaming."
+    },
+    {
+     "t": "h3",
+     "x": "Existe melhor hora para jogar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O resultado de cada giro é aleatório e não depende de horário."
+    }
+   ]
+  }
+ ]
+}
