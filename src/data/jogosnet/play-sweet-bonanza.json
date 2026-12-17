@@ -1,0 +1,139 @@
+{
+ "site": "play",
+ "id": "sweet-bonanza",
+ "slug": "sweet-bonanza",
+ "tipo": "jogo",
+ "demo": "sweet-bonanza",
+ "nome": "Sweet Bonanza",
+ "meta": {
+  "title": "Sweet Bonanza: Viagem ao Reino dos Doces da Pragmatic",
+  "description": "Montanhas de açúcar, rios de calda e bombas de arco-íris: a história de Sweet Bonanza, o slot de doces da Pragmatic Play, com cascatas, bônus e demo. 18+.",
+  "h1": "Sweet Bonanza: uma viagem ao reino onde chovem doces"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Do outro lado das nuvens de algodão-doce existe um reino onde as montanhas são de açúcar, os rios são de calda e as frutas crescem do tamanho de casas. Sweet Bonanza, da Pragmatic Play, convida o jogador a passear por esse lugar onde, de vez em quando, chovem doces do céu. E às vezes, bombas coloridas."
+    },
+    {
+     "t": "p",
+     "x": "Por trás da fantasia existe um slot de volatilidade média-alta a alta com RTP de 96,48%, grade 6x5 e prêmio máximo de 21.100x. A seguir, a viagem em etapas."
+    }
+   ]
+  },
+  {
+   "h2": "Os habitantes do reino",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No pé das montanhas vivem as frutas: bananas, uvas, melancias, ameixas e maçãs, os moradores mais comuns e de menor valor. Mais acima, nas encostas brilhantes, estão as balas de gelatina azul, verde e roxa. No topo, guardado como um tesouro, o coração vermelho, o doce mais valioso entre os comuns. E há o pirulito listrado, a chave para as partes secretas do reino."
+    }
+   ]
+  },
+  {
+   "h2": "A chuva de doces",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Neste reino, não existem caminhos fixos. Basta que oito ou mais doces iguais apareçam juntos, em qualquer lugar da grade, para que o reino recompense o visitante. Os vencedores estouram como bolhas de açúcar e novos doces caem do céu no lugar. Se a chuva formar outro grupo, a recompensa se repete. É a cascata, o vento que mantém o reino em movimento."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "6x5, pagamento em qualquer lugar"
+      ],
+      [
+       "RTP",
+       "96,48%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta a alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A tempestade de arco-íris",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando quatro ou mais pirulitos aparecem ao mesmo tempo, os portões do céu se abrem: são 10 rodadas grátis numa versão mais agitada do reino. Durante essa tempestade surgem bombas de arco-íris com números de 2x a 100x. Elas esperam até o fim de cada sequência de cascatas e então explodem juntas, somando seus valores e multiplicando o prêmio daquela sequência."
+    }
+   ]
+  },
+  {
+   "h2": "Atalhos para o céu",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O reino oferece dois atalhos. O primeiro, o Ante Bet, cobra 25% a mais por giro e, em troca, dobra a chance de os pirulitos abrirem os portões. O segundo é a compra direta da tempestade, por 100x a aposta. Nenhum dos dois garante doce no fim da viagem, e os dois deixam o passeio bem mais caro."
+    }
+   ]
+  },
+  {
+   "h2": "Passeio com hora marcada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade alta faz o reino alternar dias nublados e tempestades generosas. Antes de entrar, defina aposta baixa, limite de gasto e hora para voltar. Não existe horário em que chovem mais doces: cada giro é aleatório. A demo desta página é a forma mais doce de conhecer o reino sem gastar nada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Sweet Bonanza?"
+    },
+    {
+     "t": "p",
+     "x": "Um mundo de fantasia feito de doces e frutas, com montanhas de açúcar e nuvens de algodão-doce."
+    },
+    {
+     "t": "h3",
+     "x": "Como se ganha em Sweet Bonanza?"
+    },
+    {
+     "t": "p",
+     "x": "Com 8 ou mais símbolos iguais em qualquer lugar da grade."
+    },
+    {
+     "t": "h3",
+     "x": "O que são as bombas de arco-íris?"
+    },
+    {
+     "t": "p",
+     "x": "Multiplicadores de 2x a 100x que aparecem só nas rodadas grátis e são somados no fim de cada sequência de cascatas."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

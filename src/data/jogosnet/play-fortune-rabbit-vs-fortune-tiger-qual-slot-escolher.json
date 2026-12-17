@@ -1,0 +1,150 @@
+{
+ "site": "play",
+ "id": "fortune-rabbit-vs-fortune-tiger-qual-slot-escolher",
+ "slug": "o-tigre-e-o-coelho",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "O tigre e o coelho",
+ "meta": {
+  "title": "O Tigre e o Coelho: a Fábula dos Dois Slots da Sorte da PG Soft",
+  "description": "Uma fábula sobre Fortune Tiger e Fortune Rabbit: o tigre que prende símbolos até encher a tela e o coelho que coleta prêmios em 8 rodadas, com RTP e limites. 18+.",
+  "h1": "O tigre e o coelho: a fábula dos dois slots da sorte"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Conta uma fábula que, num templo dourado, viviam dois guardiões da sorte: um tigre de olhar firme e um coelho de orelhas inquietas. Os dois serviam ao mesmo mestre, a PG Soft, mas cada um tinha seu jeito de distribuir prêmios."
+    }
+   ]
+  },
+  {
+   "h2": "O tigre paciente",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O tigre guardava um quadrado pequeno, de 3 por 3, com 5 caminhos de pagamento. Ele não tinha pressa. De vez em quando, sem aviso, escolhia um símbolo e mandava os rolos girarem de novo. Cada vez que o símbolo escolhido ou um curinga aparecia, o tigre o segurava com a pata. Se conseguisse cobrir o quadrado inteiro, rugia, e o prêmio era multiplicado por 10."
+    }
+   ]
+  },
+  {
+   "h2": "O coelho apressado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O coelho cuidava de um campo de formato estranho, com 3 fileiras nas pontas e 4 no meio, e 10 caminhos. Seu truque era diferente: ele abria 8 rodadas especiais em que só caíam moedas com valores, de 0,5 a 500 vezes a aposta, e buracos vazios. Quando 5 ou mais moedas apareciam juntas, o coelho recolhia todas de uma vez."
+    }
+   ]
+  },
+  {
+   "h2": "A disputa",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "",
+      "O tigre",
+      "O coelho"
+     ],
+     "rows": [
+      [
+       "Campo",
+       "3x3",
+       "3-4-3"
+      ],
+      [
+       "Caminhos",
+       "5",
+       "10"
+      ],
+      [
+       "Truque",
+       "Prende símbolos até encher a tela",
+       "Coleta moedas em 8 rodadas"
+      ],
+      [
+       "RTP",
+       "96,81%",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média",
+       "Média"
+      ],
+      [
+       "Maior prêmio",
+       "2.500x",
+       "5.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Os aldeões discutiam quem era mais generoso. Mas quem olhava os números via que os dois devolviam quase o mesmo ao longo do tempo. O coelho podia entregar um prêmio maior; o tigre era mais fácil de entender."
+    }
+   ]
+  },
+  {
+   "h2": "A moral da fábula",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nenhum dos guardiões tinha hora certa para ser generoso. O templo era regido por um sorteio invisível, o gerador de números aleatórios, que decidia cada giro sem olhar o relógio nem o giro anterior. Quem dizia conhecer o \"horário do tigre\" só estava contando outra fábula."
+    }
+   ]
+  },
+  {
+   "h2": "Para visitar o templo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Conheça os dois guardiões nas demos oficiais.",
+      "Escolha o que você entende melhor.",
+      "Leve um valor definido e saia na hora combinada."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quem paga mais, o tigre ou o coelho?"
+    },
+    {
+     "t": "p",
+     "x": "O coelho tem teto maior (5.000x), mas a frequência é parecida."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é mais simples?"
+    },
+    {
+     "t": "p",
+     "x": "O tigre, com campo 3x3."
+    },
+    {
+     "t": "h3",
+     "x": "Existe hora do tigre?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para conhecer os dois de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "site": "jogos",
+ "id": "drop-em",
+ "slug": "drop-em",
+ "tipo": "jogo",
+ "demo": "drop-em",
+ "nome": "Drop'em",
+ "meta": {
+  "title": "Drop'em para Iniciantes: Como Funciona o Slot da Seta",
+  "description": "Primeira vez no Drop'em? Entenda a seta Drop, os três bônus, o RTP de 96,21% e como testar a demo grátis antes de jogar. Guia simples, 18+.",
+  "h1": "Drop'em para iniciantes: entenda o slot da seta que derruba símbolos"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drop'em é um slot da Hacksaw Gaming lançado em 2023 com cara de desenho animado antigo. A lata Canny the Can e a ratinha Mona the Mouse aparecem numa floresta colorida, mas o que importa para quem está começando é outra coisa: uma seta que derruba símbolos e pode mudar a grade inteira de uma vez."
+    },
+    {
+     "t": "p",
+     "x": "Este guia explica o jogo do zero, sem termos complicados. No fim, você vai saber o que cada símbolo faz, como os bônus são ativados e por que vale passar alguns minutos na demo antes de qualquer aposta."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "5x6"
+      ],
+      [
+       "Formas de ganhar",
+       "Até 7.776"
+      ],
+      [
+       "RTP",
+       "96,21%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que é a seta Drop, em palavras simples",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Imagine que cada coluna é uma pilha de cartas. Quando aparece o símbolo Drop, a seta apontando para baixo, ele \"cai\" para fora da tela e leva junto tudo o que estava embaixo dele. As cartas de cima escorregam para o fundo da pilha e sobra um espaço vazio no topo."
+    },
+    {
+     "t": "p",
+     "x": "Esse espaço é preenchido com um único símbolo, sorteado na hora. Se o sorteio formar uma combinação nova, você recebe o prêmio dela. É por isso que uma rodada aparentemente fraca pode virar no último segundo: a seta abre espaço e o sorteio decide o resto."
+    },
+    {
+     "t": "p",
+     "x": "Um detalhe que confunde muita gente: o Drop só acontece depois que os prêmios normais da rodada são pagos. Primeiro o jogo paga o que já estava na tela, depois a seta age."
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus, do mais comum ao mais raro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os bônus de Drop'em dependem do símbolo FS, um bloquinho amarelo com a ratinha. Quanto mais FS aparecem juntos, melhor o bônus:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "3 FS: Drop Spins, com 10 giros grátis. O sorteio do espaço vazio pode escolher qualquer símbolo pagante ou o Wild.",
+      "4 FS: High Drop Spins, também com 10 giros. Aqui o sorteio só escolhe entre símbolos de valor alto e o Wild.",
+      "5 FS: Wild Drop Spins, com 10 giros em que o espaço aberto pela seta é sempre preenchido com Wild."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nos dois primeiros bônus pode aparecer o símbolo Upgrade. Ele tira símbolos de pouco valor da lista do sorteio, então cada Upgrade deixa os próximos sorteios um pouco melhores. O Wild nunca sai da lista."
+    }
+   ]
+  },
+  {
+   "h2": "Por que o jogo parece \"parado\" às vezes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drop'em tem volatilidade alta. Na prática, isso quer dizer que muitas rodadas pagam pouco ou nada e que os prêmios maiores costumam se concentrar nos bônus. Para quem está começando, a sensação pode ser de que o jogo \"não paga\", mas é só o jeito como ele foi desenhado."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de 96,21% é uma média calculada em milhões de giros. Ele não promete devolução para você em uma sessão curta. Cada giro é independente, e não existe horário, sequência ou truque que mude isso."
+    }
+   ]
+  },
+  {
+   "h2": "Passo a passo para a primeira sessão",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis nesta página. Ela usa créditos fictícios e não precisa de cadastro.",
+      "Deixe a aposta no valor mínimo e jogue uns 50 giros só observando a seta Drop.",
+      "Repare quantas vezes o espaço vazio formou prêmio e quantas vezes não deu em nada.",
+      "Abra o painel de informações, no ícone \"i\", e confira a tabela de pagamentos.",
+      "Só depois disso pense em jogar com saldo, já com um limite de gasto definido."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus: o que um iniciante precisa saber",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo tem opções de compra, como o BonusHunt FeatureSpins por 3x a aposta e a compra direta do Drop Spins por 100x. Comprar bônus encarece muito cada rodada. Para quem está aprendendo, a recomendação é não usar esse recurso com dinheiro real: experimente na demo, entenda o custo e veja quantas compras um orçamento pequeno aguenta."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns de quem está começando",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Aumentar a aposta depois de várias rodadas sem prêmio, tentando \"recuperar\".",
+      "Achar que a seta Drop sempre gera prêmio. Muitas vezes o sorteio não forma combinação.",
+      "Comprar bônus caro logo nas primeiras rodadas.",
+      "Jogar sem limite de tempo. Defina quando parar antes de começar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Drop'em é um bom jogo para iniciantes?"
+    },
+    {
+     "t": "p",
+     "x": "É um bom jogo para aprender na demo, porque a seta Drop mostra na prática como um recurso muda a grade. Com dinheiro real, a volatilidade alta pede orçamento pequeno e limite de gasto definido."
+    },
+    {
+     "t": "h3",
+     "x": "O que acontece quando a seta Drop aparece?"
+    },
+    {
+     "t": "p",
+     "x": "Ela remove os símbolos abaixo dela, os de cima descem e o espaço vazio no topo recebe um único símbolo sorteado. Se isso formar combinação, o prêmio é pago."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto dá para ganhar no máximo?"
+    },
+    {
+     "t": "p",
+     "x": "O ganho máximo informado pela Hacksaw Gaming é de 10.000x a aposta. É um teto raro, não uma expectativa."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar Drop'em de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim. A demo oficial abre nesta página com créditos fictícios. O resultado na demo não indica o que vai acontecer com dinheiro real."
+    }
+   ]
+  }
+ ]
+}

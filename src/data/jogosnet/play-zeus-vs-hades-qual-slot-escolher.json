@@ -1,0 +1,159 @@
+{
+ "site": "play",
+ "id": "zeus-vs-hades-qual-slot-escolher",
+ "slug": "a-guerra-dos-irmaos",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "A guerra dos irmãos",
+ "meta": {
+  "title": "Zeus vs Hades: a Guerra dos Irmãos pelo Trono dos Deuses",
+  "description": "A disputa entre Zeus e Hades contada como mito: o céu azul de Olympus, o fogo do Underworld, os curingas que se erguem e os números do slot Gods of War. 18+.",
+  "h1": "Zeus vs Hades: a guerra dos irmãos pelo trono dos deuses"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depois de vencerem os titãs, três irmãos dividiram o mundo. Zeus ficou com o céu, Poseidon com os mares e Hades com o submundo. Mas, no slot Gods of War da Pragmatic Play, o céu e o submundo voltam a se enfrentar, e quem decide o campo de batalha é o jogador."
+    }
+   ]
+  },
+  {
+   "h2": "O campo de batalha",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A guerra acontece numa grade de 5 por 5, cruzada por 10 caminhos de pagamento. De um lado, Zeus; do outro, Hades. A qualquer momento do jogo normal, o jogador pode atravessar a fronteira e mudar de lado."
+    }
+   ]
+  },
+  {
+   "h2": "O exército do céu",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Do lado de Zeus, a tela se cobre de azul e branco, com o Monte Olimpo ao fundo. Os reforços, as rodadas grátis, chegam com mais frequência. As vitórias no bônus costumam ser menores, mas o ritmo é mais constante. É o lado de quem prefere uma batalha equilibrada."
+    }
+   ]
+  },
+  {
+   "h2": "O exército do submundo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Do lado de Hades, o céu se apaga e as chamas tomam conta. A trilha fica mais pesada. Os reforços demoram a vir, e há longos trechos de silêncio. Mas, quando o bônus chega, a média das vitórias é maior. É o lado de quem aceita esperar."
+    }
+   ]
+  },
+  {
+   "h2": "Os curingas que se erguem",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nos dois lados, os curingas são soldados especiais. Quando ajudam a vencer, se erguem e ocupam a coluna inteira, carregando um multiplicador. Com 3 Scatters nas colunas 1, 3 e 5 começam 10 rodadas grátis, e nelas os curingas erguidos ficam de pé até o fim."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Céu (Zeus)",
+      "Submundo (Hades)"
+     ],
+     "rows": [
+      [
+       "Paleta",
+       "Azul e branco",
+       "Vermelho e laranja"
+      ],
+      [
+       "Bônus",
+       "Mais frequente",
+       "Mais raro"
+      ],
+      [
+       "Vitória média no bônus",
+       "Menor",
+       "Maior"
+      ],
+      [
+       "Risco",
+       "Alto",
+       "Muito alto"
+      ],
+      [
+       "RTP",
+       "~96,05%",
+       "~96,07%"
+      ],
+      [
+       "Maior prêmio",
+       "15.000x",
+       "15.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Quem vence a guerra",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nenhum dos irmãos. A guerra é decidida por um árbitro que não toma partido: o gerador de números aleatórios. Ele sorteia cada giro sem olhar o lado escolhido, o horário ou o giro anterior. Mudar de lado altera o ritmo das batalhas, não a sorte da próxima."
+    }
+   ]
+  },
+  {
+   "h2": "Antes de escolher um lado",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Conheça os dois exércitos na demo oficial.",
+      "Comece pelo lado do céu.",
+      "Leve um valor definido e saia na hora combinada."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual lado é mais arriscado?"
+    },
+    {
+     "t": "p",
+     "x": "O de Hades, de volatilidade muito alta."
+    },
+    {
+     "t": "h3",
+     "x": "O maior prêmio muda?"
+    },
+    {
+     "t": "p",
+     "x": "Não, é 15.000x nos dois lados."
+    },
+    {
+     "t": "h3",
+     "x": "Posso mudar de lado?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, no jogo normal."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para conhecer a guerra de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, na demo oficial."
+    }
+   ]
+  }
+ ]
+}

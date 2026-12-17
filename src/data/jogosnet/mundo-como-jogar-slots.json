@@ -1,0 +1,163 @@
+{
+ "site": "mundo",
+ "id": "como-jogar-slots",
+ "slug": "como-ler-a-tela-de-um-slot",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Como ler a tela de um slot",
+ "meta": {
+  "title": "Como Ler a Tela de um Slot: Guia Visual para Iniciantes",
+  "description": "Aprenda a ler a tela de um slot pelo design: onde ficam saldo, aposta, painel de informações, símbolos de valor, Wild, Scatter e animações de bônus. 18+.",
+  "h1": "Como ler a tela de um slot: um guia visual para quem está começando"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A primeira vez diante de um slot pode parecer uma explosão de cor, som e números. Mas quase todo jogo segue a mesma organização visual. Quem aprende a ler essa tela entende qualquer slot em poucos minutos. Este guia percorre a interface parte por parte."
+    }
+   ]
+  },
+  {
+   "h2": "A grade: o centro da atenção",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A grade de rolos ocupa o meio da tela. Ela pode ter formatos diferentes: 5x3 nos jogos clássicos, 6x5 em jogos de pagamento em qualquer lugar, 3-4-3 em títulos compactos. O formato já diz muito: grades grandes costumam pagar por grupos ou em qualquer lugar; grades pequenas, por linhas."
+    }
+   ]
+  },
+  {
+   "h2": "A barra de baixo: dinheiro e controles",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Na parte inferior ficam o saldo, o valor da aposta e o botão de girar, quase sempre o maior elemento da interface. Ao lado aparecem autoplay e modo turbo. Antes de qualquer giro, olhe duas coisas: o saldo e a aposta atual."
+    }
+   ]
+  },
+  {
+   "h2": "O ícone \"i\": a aula escondida",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O botão de informações, um \"i\" ou três linhas, abre a tabela de pagamentos e as regras. É ali que estão o RTP, a volatilidade e a explicação dos bônus. Muitos iniciantes nunca abrem essa tela, e ela é a melhor aula sobre o jogo."
+    }
+   ]
+  },
+  {
+   "h2": "Hierarquia dos símbolos",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Elemento visual",
+      "O que costuma indicar"
+     ],
+     "rows": [
+      [
+       "Letras e naipes (A, K, Q, J, 10)",
+       "Símbolos de menor valor"
+      ],
+      [
+       "Objetos e frutas do tema",
+       "Valor intermediário"
+      ],
+      [
+       "Personagens principais",
+       "Maior valor"
+      ],
+      [
+       "Símbolo com \"WILD\" ou brilho próprio",
+       "Curinga"
+      ],
+      [
+       "Símbolo diferente de tudo (pirulito, livro, moeda)",
+       "Scatter, que ativa o bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Animações que comunicam",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Brilho e explosão: símbolos que formaram prêmio.",
+      "Queda de novos símbolos: cascata.",
+      "Número crescendo no topo: multiplicador.",
+      "Tela escurecendo e música mudando: início das rodadas grátis."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os números que importam",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O RTP indica quanto o jogo devolve em média ao longo de milhões de giros (96% significa R$ 96 a cada R$ 100, em média). A volatilidade indica o ritmo: baixa para prêmios pequenos e frequentes, alta para prêmios raros e maiores. Nenhum dos dois prevê uma sessão; cada giro é decidido pelo gerador de números aleatórios."
+    }
+   ]
+  },
+  {
+   "h2": "Um exercício na demo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Abra a demo de um jogo e, antes de girar, encontre: o saldo, a aposta, o botão \"i\", o Wild e o Scatter. Depois gire dez vezes observando só as animações. Em poucos minutos, a tela que parecia confusa passa a fazer sentido."
+    }
+   ]
+  },
+  {
+   "h2": "Cuidados que a tela não mostra",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Botões de compra de bônus e aposta extra costumam ficar bem visíveis, porque o design facilita gastar mais. Defina limites de gasto e tempo antes de começar e não use esses botões para recuperar perdas."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Onde vejo o RTP de um slot?"
+    },
+    {
+     "t": "p",
+     "x": "No painel de informações, aberto pelo ícone \"i\" ou pelo menu."
+    },
+    {
+     "t": "h3",
+     "x": "Como reconhecer o Scatter?"
+    },
+    {
+     "t": "p",
+     "x": "Normalmente é o símbolo mais diferente dos outros, com desenho próprio e brilho."
+    },
+    {
+     "t": "h3",
+     "x": "O que significa quando a música muda?"
+    },
+    {
+     "t": "p",
+     "x": "Em geral, que o jogo entrou nas rodadas grátis ou num recurso especial."
+    },
+    {
+     "t": "h3",
+     "x": "A animação indica que o prêmio está perto?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O resultado é aleatório e já está definido no momento do giro."
+    }
+   ]
+  }
+ ]
+}

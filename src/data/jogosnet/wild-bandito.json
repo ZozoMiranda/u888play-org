@@ -292,19 +292,13 @@
     {
      "t": "p",
      "x": "Sim. O Wild Bandito foi desenvolvido pela PG Soft, provedora de slots online."
-    },
-    {
-     "t": "p",
-     "x": "-----------------------------------------------------------------------------------------------------------"
-    },
-    {
-     "t": "p",
-     "x": "STORYTELLER"
-    },
-    {
-     "t": "p",
-     "x": "Fui perseguido por um bandido mexicano por causa de uma guitarra."
-    },
+    }
+   ]
+  },
+  {
+   "h2": "Crônica: Fui perseguido por um bandido mexicano por causa de uma guitarra",
+   "story": true,
+   "blocks": [
     {
      "t": "p",
      "x": "Eu só queria jogar algumas rodadas tranquilamente. Um pouco de música mexicana, umas caveiras coloridas e talvez uma combinação interessante. Nada que exigisse um plano de fuga."
@@ -451,5 +445,7 @@
     }
    ]
   }
- ]
+ ],
+ "id": "wild-bandito",
+ "site": "jogos"
 }

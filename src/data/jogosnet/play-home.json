@@ -65,7 +65,7 @@
      "head": [
       "Slot",
       "Provedor",
-      "Rtp",
+      "RTP",
       "Volatilidade",
       "Ganho Máximo",
       "Destaque"
@@ -243,10 +243,6 @@
     {
      "t": "p",
      "x": "Muitas plataformas oferecem demo. Confira a disponibilidade na plataforma que você usa."
-    },
-    {
-     "t": "p",
-     "x": "---------------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -317,5 +313,6 @@
    "story": true
   }
  ],
- "nome": "Slots de Zeus"
+ "nome": "Slots de Zeus",
+ "id": "slots-de-zeus"
 }

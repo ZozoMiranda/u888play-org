@@ -297,10 +297,6 @@
     {
      "t": "p",
      "x": "Não. São jogos distintos, de provedores diferentes, mas com propostas parecidas."
-    },
-    {
-     "t": "p",
-     "x": "---------------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -399,5 +395,6 @@
    "story": true
   }
  ],
- "nome": "Ratinho Sortudo"
+ "nome": "Ratinho Sortudo",
+ "id": "ratinho-sortudo"
 }

@@ -1,0 +1,186 @@
+{
+ "site": "mundo",
+ "id": "dragon-hatch",
+ "slug": "dragon-hatch",
+ "tipo": "jogo",
+ "demo": "dragon-hatch",
+ "nome": "Dragon Hatch",
+ "meta": {
+  "title": "Dragon Hatch: o Design da Caverna e dos Dragões Bebês",
+  "description": "Dragon Hatch pelo design: caverna de pedra, ovos que racham, dragões bebês e uma barra de coleta que vira progressão visual. Arte, som e animação. 18+.",
+  "h1": "Dragon Hatch pelo design: a caverna onde a barra de coleta conta a história"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dragon Hatch, da PG Soft, é um bom exemplo de como a arte pode explicar uma mecânica. O cenário é uma caverna com ovos prestes a chocar, e a progressão do jogo, uma barra que acorda dragões, é contada visualmente, sem precisar ler regras. Esta análise começa pela tela e termina nos números."
+    }
+   ]
+  },
+  {
+   "h2": "Cenário e paleta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A caverna usa tons de pedra, musgo e âmbar, iluminada por cristais. A grade 5x5 parece esculpida na rocha, e os símbolos de valor menor reforçam isso: naipes de baralho talhados em pedra. Os de valor maior trazem cor viva, dragões bebês verde, azul e vermelho e o Olho da Rainha Dragão, criando uma separação clara entre \"pedra\" e \"vida\"."
+    }
+   ]
+  },
+  {
+   "h2": "Personagens",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os dragões bebês são redondos, de olhos grandes e expressão curiosa, no estilo fofo que a PG Soft usa com frequência. Acima da grade, quatro dragões adultos dormem: Terra, Água, Fogo e a Rainha. Eles são os protagonistas do jogo e ficam visíveis o tempo todo, o que cria expectativa a cada giro."
+    }
+   ]
+  },
+  {
+   "h2": "A barra como narrativa",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada símbolo que explode numa vitória voa até a barra acima da grade. Quando a barra atinge 10, 30, 50 e 70 símbolos, um dragão acorda com animação própria:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dragão",
+      "Marca",
+      "O que acontece na tela"
+     ],
+     "rows": [
+      [
+       "Terra",
+       "10",
+       "Os naipes de pedra desmoronam e saem da grade"
+      ],
+      [
+       "Água",
+       "30",
+       "Quatro Wilds caem como gotas em posições aleatórias"
+      ],
+      [
+       "Fogo",
+       "50",
+       "Um símbolo se espalha em padrão xadrez"
+      ],
+      [
+       "Rainha",
+       "70",
+       "Símbolos fracos viram fortes ou Wild"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "É progressão de videogame dentro de um único giro. A barra zera na rodada seguinte, então cada giro é uma pequena história nova."
+    }
+   ]
+  },
+  {
+   "h2": "Animação e ritmo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os grupos vencedores (4 ou mais símbolos iguais que se tocam na horizontal ou vertical) explodem com estilhaços de pedra, e os novos símbolos caem em cascata. O despertar de cada dragão interrompe brevemente o ritmo, com câmera tremendo e rugido, o que deixa claro que algo importante aconteceu."
+    }
+   ]
+  },
+  {
+   "h2": "Som",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A trilha é de aventura oriental, com flautas e tambores. Cada dragão tem um rugido diferente, e o da Rainha é o mais grave e longo. Mesmo sem olhar a barra, o jogador percebe pelo som em que nível a rodada chegou."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x5, grupos de 4+"
+      ],
+      [
+       "RTP",
+       "96,83%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.027x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que observar na demo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "A diferença entre naipes de pedra e dragões bebês é clara?",
+      "Você acompanha a barra enchendo sem perder a grade de vista?",
+      "A animação de cada dragão é curta o bastante para não cansar?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A demo desta página tem créditos fictícios e é o melhor lugar para avaliar esses pontos."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Dragon Hatch?"
+    },
+    {
+     "t": "p",
+     "x": "Uma caverna com ovos de dragão chocando, dragões bebês e quatro dragões adultos que acordam durante o giro."
+    },
+    {
+     "t": "h3",
+     "x": "Por que os símbolos de menor valor parecem de pedra?"
+    },
+    {
+     "t": "p",
+     "x": "É uma escolha de design para separar visualmente os naipes, de valor menor, dos dragões coloridos, de valor maior."
+    },
+    {
+     "t": "h3",
+     "x": "O que a Rainha Dragão faz?"
+    },
+    {
+     "t": "p",
+     "x": "Com 70 símbolos coletados, transforma símbolos de baixo valor em alto valor ou Wild."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "96,83%, com volatilidade média."
+    }
+   ]
+  }
+ ]
+}

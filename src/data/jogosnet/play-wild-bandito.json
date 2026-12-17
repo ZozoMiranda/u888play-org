@@ -1,0 +1,152 @@
+{
+ "site": "play",
+ "id": "wild-bandito",
+ "slug": "wild-bandito",
+ "tipo": "jogo",
+ "demo": "wild-bandito",
+ "nome": "Wild Bandito",
+ "meta": {
+  "title": "Wild Bandito: a Festa dos Bandidos do Dia de los Muertos",
+  "description": "Mariachis mascarados, caveiras pintadas e ouro que vira Wild: a história de Wild Bandito, slot da PG Soft, com cascatas, multiplicador e rodadas grátis. 18+.",
+  "h1": "Wild Bandito: a noite em que os bandidos invadiram a festa dos mortos"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "É noite de Día de los Muertos numa pequena praça mexicana. Bandeirolas coloridas cruzam o céu, velas iluminam as calaveras de açúcar e uma banda de mariachis toca sem parar. Até que os músicos tiram o chapéu e mostram as máscaras: não são artistas, são bandidos. Wild Bandito, da PG Soft, conta essa invasão em forma de slot, com caveiras, guitarras e um tesouro dourado que muda de forma."
+    },
+    {
+     "t": "p",
+     "x": "Por trás da festa existe um slot de volatilidade média com RTP de 96,73%, grade 5x4, 1.024 formas de ganhar e prêmio máximo de 25.000x. A seguir, a noite contada em atos."
+    }
+   ]
+  },
+  {
+   "h2": "O bando e a praça",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os bandidos são os símbolos de maior valor, cada um com máscara, bigode e instrumento próprio. Guitarras, maracas e coquetéis completam o cenário da festa, e as letras A, K, Q, J e 10 aparecem pintadas como enfeites. O som é de mariachi festivo, com trompetes que ganham força quando a confusão começa."
+    }
+   ]
+  },
+  {
+   "h2": "Primeiro ato: a dança das cascatas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando três ou mais símbolos iguais se alinham em rolos vizinhos, a partir da esquerda, a banda comemora: os vencedores explodem e novos símbolos despencam no lugar. Se a queda formar outra combinação, a festa continua. Uma única rodada pode virar uma sequência de prêmios."
+    }
+   ]
+  },
+  {
+   "h2": "Segundo ato: o ouro dos bandidos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nos rolos do meio, o 2, o 3 e o 4, alguns símbolos chegam com moldura dourada, como se tivessem sido roubados de um altar. Se um deles participa de uma vitória, o ouro se transforma: na cascata seguinte, aquele lugar vira Wild, o curinga que completa combinações."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x4, 1.024 formas"
+      ],
+      [
+       "RTP",
+       "96,73%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "25.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Terceiro ato: o multiplicador da banda",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A cada vitória em sequência, a banda toca mais alto: o multiplicador começa em x1 e sobe um ponto por cascata. Na próxima música, isto é, no próximo giro, ele volta a x1."
+    }
+   ]
+  },
+  {
+   "h2": "O grande assalto: as rodadas grátis",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Três ou mais Scatters dão o sinal do assalto principal. São 12 rodadas grátis, mais duas para cada Scatter além do terceiro, e a praça muda de clima. Todos os símbolos dos rolos do meio chegam dourados, prontos para virar Wild, e o multiplicador deixa de zerar: ele acumula de uma rodada para a outra até o fim do bônus. Novos Scatters podem prolongar a noite."
+    },
+    {
+     "t": "p",
+     "x": "É nesse momento que o teto de 25.000x se torna possível em teoria, mas ele é raro e não deve ser tratado como expectativa."
+    }
+   ]
+  },
+  {
+   "h2": "A festa tem hora para acabar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Volatilidade média deixa a noite mais constante do que em jogos de alto risco, mas cada giro continua aleatório. Não existe horário pagante nem sinal que antecipe o bônus. Entre na festa com aposta baixa, limite de gasto e hora de ir embora. A demo desta página deixa você acompanhar os bandidos sem gastar nada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é a história de Wild Bandito?"
+    },
+    {
+     "t": "p",
+     "x": "Bandidos disfarçados de mariachis invadem uma festa do Dia de los Muertos numa praça mexicana."
+    },
+    {
+     "t": "h3",
+     "x": "O que acontece com os símbolos dourados?"
+    },
+    {
+     "t": "p",
+     "x": "Se fizerem parte de uma vitória, viram Wild na cascata seguinte. Eles aparecem nos rolos 2, 3 e 4."
+    },
+    {
+     "t": "h3",
+     "x": "O multiplicador acumula?"
+    },
+    {
+     "t": "p",
+     "x": "Só nas rodadas grátis. No jogo base ele volta a x1 a cada giro."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "site": "play",
+ "id": "reign-of-rome",
+ "slug": "reign-of-rome",
+ "tipo": "jogo",
+ "demo": "reign-of-rome",
+ "nome": "Reign of Rome",
+ "meta": {
+  "title": "Reign of Rome: Legiões, Tributos e a Glória do Império",
+  "description": "Marche com as legiões de Reign of Rome: tributos que viram LootLines, a LootBar do Coliseu e o bônus Fight for Glory. História, regras e demo. 18+.",
+  "h1": "Reign of Rome: a campanha das legiões pelos tributos do império"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Clarins soam sobre as colinas. Estandartes com a águia dourada avançam, escudos se fecham em formação e, ao fundo, o Coliseu espera os vencedores. Reign of Rome, lançado pela Hacksaw Gaming em 2024, coloca o jogador no comando de uma campanha romana em que o saque de guerra chega em forma de tributos, moedas que somam e multiplicam riquezas a cada linha conquistada."
+    },
+    {
+     "t": "p",
+     "x": "Por trás da marcha existe um slot de volatilidade alta, com RTP de 96,27%, grade 5x5, 19 linhas e prêmio máximo de 15.000x. A seguir, a campanha contada pelos seus símbolos e pelas regras do império."
+    }
+   ]
+  },
+  {
+   "h2": "O exército e o cenário",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A arte mistura pedra, bronze e vermelho imperial. Os símbolos de valor alto são figuras da legião: centuriões, gladiadores e o próprio comandante. Os de valor menor são armas e insígnias. A música é marcial, com tambores que aceleram quando uma linha vencedora se forma."
+    },
+    {
+     "t": "p",
+     "x": "Mas o verdadeiro tesouro da campanha não está nos soldados, e sim nas moedas de tributo que aparecem entre eles."
+    }
+   ]
+  },
+  {
+   "h2": "Tributos: o saque das conquistas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada tributo tem uma cor e um papel na contabilidade do império:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Moedas azuis somam de 1x a 10x ao saque.",
+      "Moedas azuis com cruz revelam somas maiores, de 15x a 500x.",
+      "Moedas laranja multiplicam o saque acumulado, de x2 a x5.",
+      "Moedas vermelhas revelam multiplicadores de x6 a x25."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Quando uma linha vencedora é formada por tributos, ela vira uma LootLine, e os escribas fazem a conta da esquerda para a direita. Um multiplicador que abre a linha, sem nada antes dele, entra como soma. Assim, x3, 4x, 1x e x2 rendem (3 + 4 + 1) x 2 = 16x."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x5, 19 linhas"
+      ],
+      [
+       "RTP",
+       "96,27%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "15.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Primeira campanha: Path to Power",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Três símbolos FS dão início à ascensão. São 10 giros grátis em que os tributos aparecem com valores mais altos, como se as províncias conquistadas pagassem mais ao império."
+    }
+   ]
+  },
+  {
+   "h2": "Segunda campanha: This is Rome",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quatro símbolos FS levam a batalha para dentro das muralhas. Os 10 giros trazem uma LootBar, um cofre de cinco compartimentos sob a grade. Tributos que surgem em giros sem vitória não se perdem: são guardados no compartimento da sua coluna. Com os cinco cheios, o cofre é pago como uma LootLine e esvaziado para a próxima coleta."
+    }
+   ]
+  },
+  {
+   "h2": "A campanha final: Fight for Glory",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cinco símbolos FS abrem o capítulo mais raro. Os 10 giros começam com cada compartimento do cofre já valendo 20x, e nada é pago durante a batalha. Tudo se acumula, e o tesouro inteiro é entregue de uma vez quando a campanha termina."
+    }
+   ]
+  },
+  {
+   "h2": "Atalhos para o Senado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Generais impacientes podem comprar a entrada nas campanhas. A compra do This is Rome tem RTP informado de 96,3%, quase igual ao do jogo base: o atalho não melhora o resultado esperado, só concentra o custo. Teste essa opção na demo antes."
+    }
+   ]
+  },
+  {
+   "h2": "Disciplina de legionário",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Toda campanha tem limites. Com volatilidade alta, o jogo alterna longas marchas sem saque e conquistas repentinas. Entre com aposta baixa, limite de gasto e hora de recuar. Não há horário ou sinal que mude o resultado, que é aleatório. A demo desta página é o campo de treino ideal."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Reign of Rome?"
+    },
+    {
+     "t": "p",
+     "x": "O Império Romano: legiões, gladiadores, o Coliseu e tributos de guerra."
+    },
+    {
+     "t": "h3",
+     "x": "Como os tributos formam o prêmio?"
+    },
+    {
+     "t": "p",
+     "x": "Numa LootLine, os valores são somados e multiplicados da esquerda para a direita. Um multiplicador na primeira posição entra como soma."
+    },
+    {
+     "t": "h3",
+     "x": "O que acontece no Fight for Glory?"
+    },
+    {
+     "t": "p",
+     "x": "A LootBar começa com 20x por compartimento, acumula tributos durante os 10 giros e paga o total no final."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar sem gastar?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "site": "play",
+ "id": "pray-for-three",
+ "slug": "pray-for-three",
+ "tipo": "jogo",
+ "demo": "pray-for-three",
+ "nome": "Pray for Three",
+ "meta": {
+  "title": "Pray for Three: as Irmãs Caídas e a Roda do Pecado",
+  "description": "Scary Mary e Morbid Magda, expulsas do céu, giram a Roda do Pecado em Pray for Three, slot gótico da Hacksaw em estilo anos 30. História, regras e demo. 18+.",
+  "h1": "Pray for Three: o culto das irmãs caídas e a Roda do Pecado"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Elas já foram anjos. Pelos seus pecados, Scary Mary e Morbid Magda foram expulsas do céu, e no inferno descobriram que rezar ainda tinha poder, só que agora para outro lado. Pray for Three, lançado pela Hacksaw Gaming em 2024, conta essa história em preto e branco, com traço de desenho animado dos anos 1930 e um humor sombrio que lembra os curtas antigos de terror."
+    },
+    {
+     "t": "p",
+     "x": "Por trás do culto existe um slot de volatilidade alta, com RTP de 96,33%, grade 5x5, 3.125 formas com cascatas e prêmio máximo de 13.333x. A seguir, a liturgia do jogo."
+    }
+   ]
+  },
+  {
+   "h2": "O culto e suas sacerdotisas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quase não há cor na tela. Contraste forte, chamas desenhadas à mão e personagens de olhos grandes criam uma atmosfera estranha e divertida ao mesmo tempo. As irmãs são os símbolos de valor alto; relíquias e objetos de culto completam a tabela. A trilha imita orquestras de cinema mudo, com órgão e coro."
+    }
+   ]
+  },
+  {
+   "h2": "Oferendas que caem em cascata",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada giro é uma cerimônia. Quando símbolos formam combinação, o prêmio é recolhido e eles desaparecem, abrindo espaço para novas peças. Enquanto houver combinações, a cerimônia continua. Tudo o que é recolhido vai para a Total Win Bar, a oferenda acumulada do ritual."
+    }
+   ]
+  },
+  {
+   "h2": "Mãos em prece e a Roda do Pecado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mãos unidas em oração podem surgir na grade. A Prayer Hand comum traz um número de 1 a 3 e acende essa quantidade de partes da Roda do Pecado. A Divine Prayer Hand acende as três. No fim do ritual, a roda gira: cada parte acesa revela uma soma, como +100x, ou uma multiplicação, como x5, e os valores são aplicados à oferenda acumulada, da esquerda para a direita."
+    },
+    {
+     "t": "p",
+     "x": "Sem oferenda na barra, porém, a roda não tem o que multiplicar."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x5, 3.125 formas com cascata"
+      ],
+      [
+       "RTP",
+       "96,33%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "13.333x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A descida ao inferno, em três níveis",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Wicked Ways, com 3 Scatters: 10 giros em que as mãos em prece e os Wilds aparecem com mais frequência.",
+      "Living on a Prayer, com 4 Scatters: 10 giros em que só a Divine Prayer Hand desce à grade, e a roda, quando acionada, gira sempre completa.",
+      "Flames of Fortune, com 5 Scatters: o círculo mais profundo. A Divine Prayer Hand aparece em todos os 10 giros e os Wilds ficam ainda mais frequentes."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Pactos com atalho",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo vende atalhos para os níveis do inferno. A compra do Living on a Prayer tem RTP informado de 96,35%, quase igual ao do jogo base: o pacto não melhora o resultado esperado, só encarece cada tentativa. Experimente na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Rezar com moderação",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade alta faz o culto alternar longos silêncios e rituais intensos. Entre com aposta baixa, limite de gasto e hora para sair. Nenhum horário, sinal ou sequência muda o resultado, que é aleatório. A demo desta página é a forma mais segura de assistir à cerimônia."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quem são as personagens de Pray for Three?"
+    },
+    {
+     "t": "p",
+     "x": "Scary Mary e Morbid Magda, irmãs expulsas do céu que agora comandam um culto no inferno."
+    },
+    {
+     "t": "h3",
+     "x": "O que é a Roda do Pecado?"
+    },
+    {
+     "t": "p",
+     "x": "Uma roda de 3 partes, acesa pelas mãos em prece, que soma e multiplica o prêmio acumulado no giro."
+    },
+    {
+     "t": "h3",
+     "x": "Por que o jogo é em preto e branco?"
+    },
+    {
+     "t": "p",
+     "x": "É a direção de arte: imita os desenhos animados de terror dos anos 1930."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

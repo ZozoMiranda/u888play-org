@@ -1,0 +1,152 @@
+{
+ "site": "mundo",
+ "id": "ratinho-sortudo",
+ "slug": "ratinho-sortudo",
+ "tipo": "jogo",
+ "demo": "ratinho-sortudo",
+ "nome": "Ratinho Sortudo",
+ "meta": {
+  "title": "Ratinho Sortudo (Lucky Mouse): Arte e Design do Slot",
+  "description": "Ratinho Sortudo pelo design: o mascote do zodíaco chinês, a grade compacta para celular, ouro, lanternas e a animação dos Wilds que caem do topo. 18+.",
+  "h1": "Ratinho Sortudo pelo design: um slot pequeno feito para a tela do celular"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ratinho Sortudo, o Lucky Mouse do estúdio Fat Panda distribuído pela Pragmatic Play, é um exemplo de slot pensado para o celular. Tudo cabe numa tela vertical: grade pequena, mascote grande e animações curtas. Esta análise olha para essas escolhas de design antes dos números."
+    }
+   ]
+  },
+  {
+   "h2": "Tema e paleta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O tema vem do zodíaco chinês, em que o rato é o primeiro animal do ciclo e símbolo de esperteza e prosperidade. A paleta mistura vermelho, dourado e tons quentes de madeira, com lanternas e moedas da sorte. O resultado é uma tela festiva, mas organizada."
+    }
+   ]
+  },
+  {
+   "h2": "O mascote",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O ratinho fica no topo da grade, sempre visível. Ele tem traço redondo, olhos grandes e um saco de ouro, no mesmo estilo dos mascotes de slots asiáticos populares. Ele não é só decoração: é dele que vem o principal recurso do jogo."
+    }
+   ]
+  },
+  {
+   "h2": "Grade compacta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "São apenas 3 rolos com 4 linhas e 10 linhas de pagamento fixas. A grade pequena deixa os símbolos grandes, fáceis de ler, e permite giros rápidos. Para o design, isso significa menos informação na tela e mais foco no mascote e nos Wilds."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Fat Panda / Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "3x4, 10 linhas"
+      ],
+      [
+       "RTP",
+       "Até 96,57%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "1.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os Wilds como espetáculo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Wild traz o ratinho com um número, de 2x a 5x. Quando dois ou mais participam da mesma vitória, os números se somam e a animação mostra os valores se juntando. O momento mais marcante é o recurso aleatório: o mascote se agita no topo e despeja até 10 Wilds nos rolos, como moedas caindo de um saco. Como não há rodadas grátis, essa cena substitui o \"bônus\" tradicional."
+    }
+   ]
+  },
+  {
+   "h2": "Som",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A trilha usa cordas e percussão orientais em ritmo rápido. Cada Wild tem um efeito próprio e o recurso do ratinho ganha um som de moedas em cascata. O áudio reforça a sensação de jogo veloz."
+    }
+   ]
+  },
+  {
+   "h2": "Pontos de design a observar na demo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Os números dos Wilds são legíveis em tela pequena?",
+      "A ativação do recurso é clara mesmo sem som?",
+      "O ritmo rápido cansa depois de alguns minutos?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A demo desta página tem créditos fictícios e serve para avaliar esses detalhes."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema do Ratinho Sortudo?"
+    },
+    {
+     "t": "p",
+     "x": "O zodíaco chinês, com o rato como mascote da prosperidade, em cenário vermelho e dourado."
+    },
+    {
+     "t": "h3",
+     "x": "Por que a grade é tão pequena?"
+    },
+    {
+     "t": "p",
+     "x": "Para funcionar bem no celular: símbolos grandes, leitura rápida e giros curtos."
+    },
+    {
+     "t": "h3",
+     "x": "O jogo tem rodadas grátis?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O destaque é o recurso aleatório em que o ratinho lança até 10 Wilds."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "Até 96,57%, podendo variar por versão."
+    }
+   ]
+  }
+ ]
+}

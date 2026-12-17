@@ -1,0 +1,224 @@
+{
+ "site": "jogos",
+ "id": "le-viking",
+ "slug": "le-viking",
+ "tipo": "jogo",
+ "demo": "le-viking",
+ "nome": "Le Viking",
+ "meta": {
+  "title": "Le Viking para Iniciantes: Moedas, Vidas e Caldeirão",
+  "description": "Entenda Le Viking do zero: como funcionam as moedas pegajosas, as 3 vidas, o Raid Spins, o caldeirão mágico e os quatro bônus. Demo grátis, 18+.",
+  "h1": "Le Viking para iniciantes: moedas que grudam e vidas que recarregam"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Le Viking é um slot da Hacksaw Gaming de 2024 em que o guaxinim Smokey, o mesmo de outros jogos do estúdio, viaja no tempo até a era dos vikings. A aparência é divertida, mas o jogo tem bastante coisa acontecendo: moedas que ficam presas na tela, vidas que recarregam e um caldeirão que recolhe valores."
+    },
+    {
+     "t": "p",
+     "x": "Se você nunca jogou um slot desse tipo, conhecido como \"hold and win\", este guia explica a ideia básica com calma. Depois, vale testar tudo na demo grátis desta página."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "6x5"
+      ],
+      [
+       "Formas de ganhar",
+       "15.625"
+      ],
+      [
+       "RTP",
+       "96,32%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Jogo normal",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No jogo base, Le Viking paga por formas: símbolos iguais em colunas vizinhas, a partir da esquerda, em qualquer linha. Com 6 colunas e 5 linhas, são 15.625 combinações possíveis. Além dos símbolos comuns, aparecem moedas, e são elas que abrem a parte mais interessante do jogo."
+    }
+   ]
+  },
+  {
+   "h2": "O que é hold and win, em palavras simples",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Imagine que cada moeda que cai fica grudada na tela. Você ganha algumas \"vidas\", normalmente 3. A cada novo giro sem moeda nova, perde uma vida. Se cair moeda nova, as vidas voltam para 3. Quando as vidas acabam, o jogo soma o valor de todas as moedas presas."
+    }
+   ]
+  },
+  {
+   "h2": "Raid Spins: o primeiro contato",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 6 ou mais moedas no jogo base começa o Raid Spins. A grade passa a ter só moedas, diamantes, trevos e espaços vazios. Moedas, diamantes e trevos ficam grudados. No final:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Moedas e diamantes mostram valores em dinheiro.",
+      "Trevo verde multiplica os valores vizinhos.",
+      "Trevo dourado multiplica todos os valores da tela."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os quatro bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Todos seguem a ideia de hold and win com 3 vidas, e ganham força conforme a quantidade de símbolos FS:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "3 FS, Berserk: as casas onde caíram os FS recebem multiplicador x2. Aparece o Caldeirão Mágico, que recolhe todos os valores da tela.",
+      "4 FS, Valkyrie: começa com 4 multiplicadores de casa, cada um em x3.",
+      "5 FS, Ragnarök: começa com 5 multiplicadores de casa em x5.",
+      "6 FS, Journey to Valhalla: 6 multiplicadores em x10 e sem moedas de bronze e prata, só as de valor maior."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Em todos os bônus pode cair o Coração, que aumenta o número máximo de vidas em 1, até chegar a 5."
+    }
+   ]
+  },
+  {
+   "h2": "O caldeirão, explicado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Caldeirão Mágico é um coletor. Quando aparece, ele junta os valores de todas as moedas, diamantes e até outros caldeirões da tela. Se ele estiver em cima de uma casa com multiplicador ou perto de trevos, o valor recolhido é multiplicado. Por isso a posição dele importa tanto."
+    }
+   ]
+  },
+  {
+   "h2": "Volatilidade alta: o que esperar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo base pode ficar muito tempo sem chegar a 6 moedas, e os bônus mais fortes são raros. É assim que um slot de volatilidade alta funciona. Para iniciantes, a regra é apostar pouco e definir quanto pode gastar antes de começar."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de 96,32% é uma média de longo prazo. Não indica quanto você recebe numa sessão, e nenhum horário muda esse número."
+    }
+   ]
+  },
+  {
+   "h2": "Roteiro para a demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis nesta página.",
+      "Jogue até conseguir um Raid Spins e acompanhe as vidas voltando a 3.",
+      "Observe como trevos verdes e dourados mudam os valores no fim.",
+      "Abra o menu e confira os valores das moedas na tabela.",
+      "Se cair um bônus, preste atenção em onde o caldeirão aparece."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Le Viking permite comprar os bônus. A compra do Berserk tem RTP informado de 96,29%, praticamente igual ao do jogo base: não melhora o resultado esperado. Para quem está começando, teste essa função apenas na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Achar que toda moeda vale muito. Muitas têm valor baixo.",
+      "Esquecer que trevos só multiplicam valores que estão na tela.",
+      "Subir aposta tentando forçar um bônus.",
+      "Jogar sem limite de tempo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Como começa o Raid Spins?"
+    },
+    {
+     "t": "p",
+     "x": "Com 6 ou mais moedas de qualquer tipo no jogo base."
+    },
+    {
+     "t": "h3",
+     "x": "Para que serve o coração?"
+    },
+    {
+     "t": "p",
+     "x": "Ele aumenta o número máximo de vidas em 1, até um total de 5, nos bônus."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é o bônus mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "Journey to Valhalla, com 6 FS: começa com 6 multiplicadores de x10 e sem moedas de bronze e prata."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "10.000x a aposta."
+    }
+   ]
+  }
+ ]
+}

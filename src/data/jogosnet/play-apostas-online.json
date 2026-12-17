@@ -1,0 +1,162 @@
+{
+ "site": "play",
+ "id": "apostas-online",
+ "slug": "diario-da-primeira-aposta",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Diário da primeira aposta",
+ "meta": {
+  "title": "Diário da Primeira Aposta: o Caminho do Cadastro ao Saque",
+  "description": "Acompanhe o diário de Rafael na primeira aposta online: como ele checou a bet, criou conta, depositou pouco, entendeu odds e rollover e soube a hora de parar. 18+.",
+  "h1": "Diário da primeira aposta: o caminho de Rafael do cadastro ao saque"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Rafael tem 27 anos e decidiu, num sábado, experimentar apostas online pela primeira vez. Ele anotou cada passo num caderno. Este é o diário dele, e cada página traz uma lição que vale para qualquer iniciante."
+    }
+   ]
+  },
+  {
+   "h2": "Página 1: antes de tudo, quem é essa casa?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Um amigo me mandou o link de uma bet. Antes de clicar em cadastrar, fui atrás de saber se era autorizada. Descobri que as apostas no Brasil seguem a Lei 14.790/2023 e que o Ministério da Fazenda divulga a lista de empresas autorizadas. Procurei o nome, conferi o CNPJ no rodapé do site e li os termos de uso. Só então segui.\""
+    }
+   ]
+  },
+  {
+   "h2": "Página 2: o cadastro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Pediram nome, CPF, data de nascimento e uma selfie com o documento. Achei estranho no começo, mas entendi que é para proteger a conta e cumprir as regras. Usei meus dados verdadeiros: li que divergência trava o saque depois.\""
+    }
+   ]
+  },
+  {
+   "h2": "Página 3: o depósito",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Separei R$ 50 para o mês inteiro de diversão. Depositei R$ 25 por PIX, de uma conta no meu nome. Decidi que o resto ficaria para outro dia.\""
+    }
+   ]
+  },
+  {
+   "h2": "Página 4: escolhendo o jogo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Vi slots, esportes, o tal do aviãozinho e mesas ao vivo. Para começar, fui de slot de volatilidade média e testei antes na demo grátis. Também olhei o jogo do meu time, mas antes precisei entender as odds: com aposta de R$ 10 e odd 2,00, eu receberia R$ 20 se acertasse.\""
+    },
+    {
+     "t": "table",
+     "head": [
+      "O que Rafael aprendeu",
+      "Em uma frase"
+     ],
+     "rows": [
+      [
+       "Autorização",
+       "Confira a lista do Ministério da Fazenda"
+      ],
+      [
+       "Cadastro",
+       "Use dados verdadeiros"
+      ],
+      [
+       "Depósito",
+       "Pouco, por PIX, em conta própria"
+      ],
+      [
+       "Odds",
+       "Mostram quanto a aposta paga se acertar"
+      ],
+      [
+       "Rollover",
+       "Quantas vezes o bônus precisa ser apostado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Página 5: a armadilha do bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Apareceu uma oferta de bônus de R$ 50. Antes de aceitar, li os termos: rollover de 10x, ou seja, eu teria que apostar R$ 500 antes de sacar qualquer coisa. Recusei.\""
+    }
+   ]
+  },
+  {
+   "h2": "Página 6: a hora de parar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Depois de uma hora, estava com R$ 12. Deu vontade de depositar mais para recuperar. Lembrei do que tinha combinado comigo mesmo e fechei o site. No domingo, fui ao cinema.\""
+    }
+   ]
+  },
+  {
+   "h2": "Página 7: o saque",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "\"Na semana seguinte, numa sessão boa, cheguei a R$ 40 e resolvi sacar. Fui na área de saques, informei a minha chave PIX e o dinheiro caiu no prazo informado.\""
+    }
+   ]
+  },
+  {
+   "h2": "O que fica do diário",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Apostar online é entretenimento com risco de perda, não uma forma de ganhar dinheiro. Rafael checou a casa, começou pequeno, entendeu as regras e definiu limites. E desconfiou de qualquer promessa de sinal, robô ou horário pagante."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o primeiro passo antes de apostar?"
+    },
+    {
+     "t": "p",
+     "x": "Conferir se a casa é autorizada pelo Ministério da Fazenda."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto depositar na primeira vez?"
+    },
+    {
+     "t": "p",
+     "x": "Pouco, e só o que você aceita gastar como lazer."
+    },
+    {
+     "t": "h3",
+     "x": "Vale aceitar qualquer bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Só depois de ler o rollover nos termos."
+    },
+    {
+     "t": "h3",
+     "x": "Como saber a hora de parar?"
+    },
+    {
+     "t": "p",
+     "x": "Definindo antes limites de gasto e de tempo e respeitando-os."
+    }
+   ]
+  }
+ ]
+}

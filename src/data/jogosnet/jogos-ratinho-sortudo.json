@@ -1,0 +1,176 @@
+{
+ "site": "jogos",
+ "id": "ratinho-sortudo",
+ "slug": "ratinho-sortudo",
+ "tipo": "jogo",
+ "demo": "ratinho-sortudo",
+ "nome": "Ratinho Sortudo",
+ "meta": {
+  "title": "Ratinho Sortudo para Iniciantes: como Jogar Lucky Mouse",
+  "description": "Comece pelo Ratinho Sortudo (Lucky Mouse): 10 linhas, Wilds de 2x a 5x que se somam e o ratinho que lança até 10 Wilds. Sem rodadas grátis. Demo grátis, 18+.",
+  "h1": "Ratinho Sortudo para iniciantes: um slot pequeno com Wilds que somam"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ratinho Sortudo é o nome brasileiro do Lucky Mouse, slot do estúdio Fat Panda distribuído pela Pragmatic Play. A tela é pequena, as regras são poucas e os giros são rápidos. Isso atrai iniciantes, mas o jogo tem volatilidade alta, e é importante saber disso antes de começar."
+    },
+    {
+     "t": "p",
+     "x": "Este guia explica o jogo do zero e mostra o que observar na demo grátis desta página."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Fat Panda / Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "3 rolos x 4 linhas"
+      ],
+      [
+       "Linhas",
+       "10 fixas"
+      ],
+      [
+       "RTP",
+       "Até 96,57%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "1.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como ganhar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os prêmios vêm de combinações nas 10 linhas fixas. Os símbolos comuns são moedas da sorte, lanternas e caracteres chineses."
+    }
+   ]
+  },
+  {
+   "h2": "O Wild do ratinho",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O ratinho aparece como Wild: ele substitui qualquer símbolo comum e pode trazer um multiplicador de 2x, 3x, 4x ou 5x. Se dois Wilds participam da mesma linha vencedora, os multiplicadores se somam."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: um Wild 2x e um Wild 4x na mesma vitória dão multiplicador 6x."
+    }
+   ]
+  },
+  {
+   "h2": "O recurso surpresa",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Não existem rodadas grátis nem símbolo Scatter. No lugar disso, o ratinho no topo da tela pode, a qualquer giro e sem aviso, jogar até 10 Wilds com multiplicador nos rolos. É o momento de maior potencial do jogo. Como é aleatório, ninguém consegue prever."
+    }
+   ]
+  },
+  {
+   "h2": "Volatilidade alta: o que esperar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mesmo com a tela pequena, o jogo pode passar várias rodadas sem prêmio relevante. Os prêmios maiores dependem dos Wilds multiplicadores e do recurso do ratinho. Para iniciantes, isso pede aposta baixa e limite de gasto."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de até 96,57% é uma média teórica. Algumas versões têm valor menor; confira na tela de informações."
+    }
+   ]
+  },
+  {
+   "h2": "Passo a passo na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis desta página.",
+      "Faça 50 giros e observe quando um Wild aparece com número.",
+      "Repare como dois Wilds na mesma linha somam os multiplicadores.",
+      "Se o ratinho ativar o recurso, conte os Wilds que caíram.",
+      "Decida sua aposta só depois de ver o ritmo do jogo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Confundir Ratinho Sortudo com Fortune Mouse, que é outro jogo, da PG Soft.",
+      "Procurar rodadas grátis, que não existem neste slot.",
+      "Acreditar em horário pagante. O recurso é aleatório.",
+      "Girar rápido demais sem acompanhar o saldo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O Ratinho Sortudo é bom para iniciantes?"
+    },
+    {
+     "t": "p",
+     "x": "É fácil de entender, mas tem volatilidade alta. Bom para aprender na demo; com dinheiro real, use aposta baixa."
+    },
+    {
+     "t": "h3",
+     "x": "Tem rodadas grátis?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O destaque é o recurso aleatório do ratinho."
+    },
+    {
+     "t": "h3",
+     "x": "Os multiplicadores dos Wilds se somam?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, quando estão na mesma vitória."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "1.000x a aposta."
+    }
+   ]
+  }
+ ]
+}

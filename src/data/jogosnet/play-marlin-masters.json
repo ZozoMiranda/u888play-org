@@ -1,0 +1,170 @@
+{
+ "site": "play",
+ "id": "marlin-masters",
+ "slug": "marlin-masters",
+ "tipo": "jogo",
+ "demo": "marlin-masters",
+ "nome": "Marlin Masters",
+ "meta": {
+  "title": "Marlin Masters: uma Pescaria em Alto-Mar com a Hacksaw",
+  "description": "Sol, ondas e marlins gigantes: Marlin Masters é a pescaria ensolarada da Hacksaw, com pescadores que recolhem tudo e uma barra de níveis. Demo grátis. 18+.",
+  "h1": "Marlin Masters: a pescaria ensolarada que fugiu do estilo sombrio da Hacksaw"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O barco balança, a linha estica e um marlim azul salta da água com o sol de fim de tarde atrás. Marlin Masters, lançado pela Hacksaw Gaming em 2025, é uma surpresa no catálogo de um estúdio conhecido por temas sombrios: aqui tudo é cor, mar aberto e a emoção de uma pescaria esportiva."
+    },
+    {
+     "t": "p",
+     "x": "Debaixo d'água existe um slot de volatilidade média-alta com RTP de 96,24%, grade 5x4, 14 linhas e prêmio máximo de 7.500x. A seguir, a pescaria contada do convés."
+    }
+   ]
+  },
+  {
+   "h2": "O barco e o mar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A arte troca as sombras de outros jogos da Hacksaw por azul-turquesa, branco e amarelo. Os símbolos de valor menor são iscas e equipamentos; os marlins aparecem grandes, com o valor que carregam escrito no corpo. A trilha tem clima de férias, com ritmo tranquilo que acelera quando o pescador entra em cena."
+    }
+   ]
+  },
+  {
+   "h2": "Peixes com preço na etiqueta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada marlim chega com um valor, de 1x a 1.000x a aposta. Três ou mais numa linha já pagam. Mas a pescaria de verdade começa com o pescador."
+    }
+   ]
+  },
+  {
+   "h2": "O pescador entra em cena",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando o pescador aparece, ele puxa todos os marlins da tela de uma vez, não importa a linha. Alguns pescadores chegam com um multiplicador na camisa, de x2 a x20, e multiplicam todo o pescado. Sem peixe na água, porém, ele volta de mãos vazias."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2025"
+      ],
+      [
+       "Grade",
+       "5x4, 14 linhas"
+      ],
+      [
+       "RTP",
+       "96,24%"
+      ],
+      [
+       "Volatilidade",
+       "Média-Alta"
+      ],
+      [
+       "Ganho máximo",
+       "7.500x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Reel It In: a primeira saída",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Três Scatters levam o barco para mar aberto: 10 giros grátis e uma barra de progresso no convés. Cada pescador conta um ponto. A cada quatro, a tripulação sobe de nível, ganha mais 10 giros e os pescadores seguintes passam a ter multiplicador mínimo de x2, depois x4 e, no último nível, x10."
+    }
+   ]
+  },
+  {
+   "h2": "Off The Hook: o mar fica bravo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com quatro Scatters, a viagem é mais longa: 15 giros, pescadores que já saem com x2 e níveis mais generosos, que somam 15 giros cada e elevam o mínimo para x4, x10 e x15."
+    }
+   ]
+  },
+  {
+   "h2": "Plenty of Fish in the Sea: o cardume",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cinco Scatters encontram o cardume dos sonhos. Durante 10 giros, todo lançamento traz pelo menos um marlim e um pescador, e nenhum marlim vale menos de 5x."
+    }
+   ]
+  },
+  {
+   "h2": "Contratar o barco",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quem não quer esperar a maré pode comprar a entrada nos bônus. É uma viagem cara que não melhora a pescaria esperada. Experimente essa opção na demo antes."
+    }
+   ]
+  },
+  {
+   "h2": "Pescaria com limite",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Volatilidade média-alta significa saídas sem peixe intercaladas com redes cheias. Antes de zarpar, defina aposta baixa, limite de gasto e hora de voltar ao porto. Nenhum horário ou sinal muda o resultado, que é aleatório. A demo desta página é o passeio de teste."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Marlin Masters?"
+    },
+    {
+     "t": "p",
+     "x": "Pescaria esportiva em alto-mar, com marlins, barco e clima ensolarado."
+    },
+    {
+     "t": "h3",
+     "x": "O que o pescador faz?"
+    },
+    {
+     "t": "p",
+     "x": "Recolhe todos os marlins da tela e pode multiplicar o total de x2 a x20."
+    },
+    {
+     "t": "h3",
+     "x": "Como funciona a barra de progresso?"
+    },
+    {
+     "t": "p",
+     "x": "A cada quatro pescadores nos bônus, você sobe de nível, ganha giros e os pescadores seguintes ficam com multiplicador mínimo maior."
+    },
+    {
+     "t": "h3",
+     "x": "Posso pescar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

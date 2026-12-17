@@ -1,0 +1,202 @@
+{
+ "site": "jogos",
+ "id": "marlin-masters",
+ "slug": "marlin-masters",
+ "tipo": "jogo",
+ "demo": "marlin-masters",
+ "nome": "Marlin Masters",
+ "meta": {
+  "title": "Marlin Masters para Iniciantes: Peixes, Pescador e Bônus",
+  "description": "Entenda Marlin Masters do zero: marlins com valor, o pescador que coleta tudo, a barra de progresso dos bônus e o RTP de 96,24%. Demo grátis, 18+.",
+  "h1": "Marlin Masters para iniciantes: como o pescador recolhe os peixes"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Marlin Masters é um slot da Hacksaw Gaming de 2025 com tema de pescaria em alto-mar: sol, barco, ondas e peixes enormes. Quem já conhece jogos de \"peixe com valor e pescador que coleta\" vai reconhecer a ideia na hora. Quem nunca jogou vai entender rápido com este guia."
+    },
+    {
+     "t": "p",
+     "x": "A seguir, o que cada símbolo faz, como o pescador funciona e como a barra de progresso melhora os bônus. Depois, teste tudo na demo grátis."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2025"
+      ],
+      [
+       "Grade",
+       "5x4"
+      ],
+      [
+       "Linhas",
+       "14"
+      ],
+      [
+       "RTP",
+       "96,24%"
+      ],
+      [
+       "Volatilidade",
+       "Média-Alta"
+      ],
+      [
+       "Ganho máximo",
+       "7.500x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os peixes têm preço",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os símbolos de marlim aparecem com um valor escrito, de 1x a 1.000x a aposta. Se 3 ou mais marlins formarem uma combinação numa das 14 linhas, esses valores são pagos. Mas o jeito mais comum de recolher peixes é outro: o pescador."
+    }
+   ]
+  },
+  {
+   "h2": "O pescador, explicado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando o pescador cai na grade, ele recolhe o valor de todos os marlins visíveis, estejam onde estiverem, sem depender de linha. Às vezes ele vem com um multiplicador próprio, de x2 a x20, que multiplica tudo o que ele recolheu."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: três marlins de 2x, 5x e 3x na tela e um pescador com x2. Ele recolhe 2 + 5 + 3 = 10x e multiplica por 2, pagando 20x a aposta. Sem marlins na tela, o pescador não recolhe nada."
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "3 Scatters, Reel It In: 10 giros grátis com uma barra de progresso. A cada 4 pescadores, você sobe de nível e ganha 10 giros a mais. Os pescadores seguintes passam a ter multiplicador mínimo de x2, depois x4 e, no último nível, x10.",
+      "4 Scatters, Off The Hook: 15 giros. Os pescadores já começam com x2 no mínimo, e cada nível dá 15 giros a mais, subindo o mínimo para x4, x10 e x15.",
+      "5 Scatters, Plenty of Fish in the Sea: 10 giros em que todo giro traz pelo menos um marlim e um pescador, e os marlins valem no mínimo 5x."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A barra de progresso sem mistério",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pense na barra como uma escada de 3 degraus. Cada pescador que aparece é um passo. A cada 4 passos você sobe um degrau, ganha mais giros e os próximos pescadores ficam mais fortes. Chegar ao topo é raro, mas é onde o bônus rende mais."
+    }
+   ]
+  },
+  {
+   "h2": "Volatilidade média-alta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo alterna giros vazios com coletas. Os valores maiores costumam aparecer nos bônus, com pescadores multiplicados. Para iniciantes: aposta baixa e limite de gasto definido."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de 96,24% é uma média de longo prazo. Não indica o que acontece na sua sessão, e não há horário que mude o resultado."
+    }
+   ]
+  },
+  {
+   "h2": "Primeira pescaria na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis nesta página.",
+      "Observe quanto valem os marlins que aparecem.",
+      "Quando cair um pescador, some os valores na tela e confira o pagamento.",
+      "Se vier o bônus, conte os pescadores e acompanhe a barra subindo.",
+      "Leia a tabela no menu do jogo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo permite comprar a entrada nos bônus. É uma forma cara de jogar que não melhora suas chances. Para quem está aprendendo, use essa função apenas na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Esperar prêmio de pescador sem marlins na tela.",
+      "Esquecer que o multiplicador do pescador vale só para o que ele recolhe.",
+      "Comprar bônus antes de entender a barra de progresso.",
+      "Aumentar a aposta para recuperar perdas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O que o pescador faz?"
+    },
+    {
+     "t": "p",
+     "x": "Recolhe o valor de todos os marlins da tela, sem depender de linha, e pode multiplicar o total de x2 a x20."
+    },
+    {
+     "t": "h3",
+     "x": "Quanto vale um marlim?"
+    },
+    {
+     "t": "p",
+     "x": "De 1x a 1.000x a aposta, conforme o valor que aparece no símbolo."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o bônus mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "Plenty of Fish in the Sea, com 5 Scatters: todo giro traz marlim e pescador, e os marlins valem no mínimo 5x."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "7.500x a aposta."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "site": "play",
+ "id": "dragon-hatch",
+ "slug": "dragon-hatch",
+ "tipo": "jogo",
+ "demo": "dragon-hatch",
+ "nome": "Dragon Hatch",
+ "meta": {
+  "title": "Dragon Hatch: a Caverna dos Ovos e o Despertar dos Dragões",
+  "description": "Numa caverna de cristais, ovos racham e quatro dragões acordam: a lenda de Dragon Hatch, slot da PG Soft com grupos, cascatas e a Rainha Dragão. Demo. 18+.",
+  "h1": "Dragon Hatch: a lenda dos quatro dragões que dormem sobre os ovos"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diz a lenda que, no fundo de uma montanha, existe uma caverna iluminada por cristais onde dragões guardam seus ovos. Quatro deles dormem sobre o ninho: o da Terra, o da Água, o do Fogo e a Rainha. Basta barulho suficiente para que acordem, um por um. Dragon Hatch, da PG Soft, transforma essa lenda num slot em que cada vitória faz a caverna tremer um pouco mais."
+    },
+    {
+     "t": "p",
+     "x": "Por trás da lenda existe um slot de volatilidade média com RTP de 96,83%, grade 5x5 e prêmio máximo de 2.027x. A seguir, a história contada pela caverna."
+    }
+   ]
+  },
+  {
+   "h2": "Os moradores da caverna",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nas paredes de pedra, naipes de baralho esculpidos lembram antigos visitantes que tentaram a sorte por ali; são os símbolos de menor valor. Entre eles, os dragões bebês verde, azul e vermelho e o Olho da Rainha, os habitantes que realmente importam. Acima de tudo, os quatro dragões adultos dormem, visíveis a cada giro."
+    }
+   ]
+  },
+  {
+   "h2": "O barulho que acorda dragões",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando quatro ou mais símbolos iguais se encostam, na horizontal ou na vertical, eles explodem com estrondo, e novos caem do teto da caverna. Cada pedaço que explode alimenta uma barra de ruído acima da grade. Quanto mais barulho no mesmo giro, mais dragões despertam."
+    }
+   ]
+  },
+  {
+   "h2": "O despertar, um a um",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Com 10 símbolos coletados, o Dragão da Terra abre os olhos e faz os naipes de pedra desmoronarem.",
+      "Com 30, o Dragão da Água sopra e quatro Wilds caem pela caverna.",
+      "Com 50, o Dragão do Fogo espalha um símbolo em padrão xadrez sobre a grade.",
+      "Com 70, a Rainha Dragão desperta e transforma símbolos fracos em fortes ou em Wild."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Grade",
+       "5x5, grupos de 4+"
+      ],
+      [
+       "RTP",
+       "96,83%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.027x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cada noite recomeça",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A caverna esquece o barulho de uma rodada para outra: a barra volta a zero a cada giro, e os dragões dormem de novo. Cada rodada é uma nova tentativa de acordar o ninho inteiro, e chegar à Rainha é raro."
+    }
+   ]
+  },
+  {
+   "h2": "Visitar a caverna com cuidado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade média torna a visita mais tranquila que em jogos de alto risco, e o teto de 2.027x mostra que este não é um tesouro gigante, mas uma aventura constante. Nenhum horário faz os dragões acordarem mais cedo: o resultado é aleatório. Entre com aposta baixa, limite de gasto e hora de sair. A demo desta página permite explorar a caverna sem gastar nada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é a história de Dragon Hatch?"
+    },
+    {
+     "t": "p",
+     "x": "Quatro dragões dormem sobre ovos numa caverna de cristais e acordam conforme as vitórias fazem barulho."
+    },
+    {
+     "t": "h3",
+     "x": "Como os dragões acordam?"
+    },
+    {
+     "t": "p",
+     "x": "Pela barra de coleta: 10, 30, 50 e 70 símbolos vencedores no mesmo giro."
+    },
+    {
+     "t": "h3",
+     "x": "A Rainha Dragão aparece sempre?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Ela exige 70 símbolos coletados num único giro, o que é raro."
+    },
+    {
+     "t": "h3",
+     "x": "Posso visitar a caverna de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

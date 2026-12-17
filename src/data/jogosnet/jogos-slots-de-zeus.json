@@ -1,0 +1,197 @@
+{
+ "site": "jogos",
+ "id": "slots-de-zeus",
+ "slug": "jogos-de-zeus",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Jogos de Zeus para iniciantes",
+ "meta": {
+  "title": "Jogos de Zeus: 5 Slots Gregos Explicados para Iniciantes",
+  "description": "O que são os \"jogos do Zeus\"? Entenda 5 slots de mitologia grega para iniciantes: Gates of Olympus, versão 1000, Zeus vs Hades, Rise of Olympus e Age of the Gods. 18+.",
+  "h1": "Jogos de Zeus: 5 slots de mitologia grega explicados para iniciantes"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Muita gente chama de \"jogo do Zeus\" qualquer slot com o deus grego na tela. Mas existem vários jogos diferentes com esse tema. Aqui você entende, de forma simples, o que cada um tem de especial e por onde começar."
+    }
+   ]
+  },
+  {
+   "h2": "O que é um slot de mitologia grega",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "É um caça-níquel com tema do Olimpo: deuses, templos, raios e mares. O tema é só o visual; quem decide o resultado é o gerador de números aleatórios (RNG), que sorteia cada giro de forma independente."
+    }
+   ]
+  },
+  {
+   "h2": "Os 5 jogos em uma tabela",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Jogo",
+      "RTP",
+      "Volatilidade",
+      "Ganho máximo",
+      "Em uma frase"
+     ],
+     "rows": [
+      [
+       "Gates of Olympus",
+       "96,50%",
+       "Alta",
+       "5.000x",
+       "Zeus solta multiplicadores sobre a grade"
+      ],
+      [
+       "Gates of Olympus 1000",
+       "96,50%",
+       "Alta",
+       "15.000x",
+       "A versão com multiplicadores maiores"
+      ],
+      [
+       "Zeus vs Hades – Gods of War",
+       "96,07%",
+       "Alta",
+       "15.000x",
+       "Você escolhe o lado e o nível de risco"
+      ],
+      [
+       "Rise of Olympus",
+       "96,50%",
+       "Alta",
+       "5.000x",
+       "Três deuses com poderes diferentes"
+      ],
+      [
+       "Age of the Gods",
+       "95,02%",
+       "Média a alta",
+       "Varia",
+       "Quatro jackpots progressivos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Palavras que você vai ver",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "RTP: quanto o jogo devolve em média em milhões de giros. 96,50% significa R$ 96,50 a cada R$ 100, no longo prazo.",
+      "Volatilidade alta: prêmios mais raros e maiores. O saldo pode cair rápido.",
+      "Cascata: símbolos premiados somem e novos caem no lugar.",
+      "Multiplicador: número que multiplica o prêmio.",
+      "Jackpot progressivo: prêmio que cresce com as apostas de vários jogadores."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cada jogo em poucas palavras",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Gates of Olympus"
+    },
+    {
+     "t": "p",
+     "x": "O mais conhecido. Basta juntar 8 símbolos iguais em qualquer lugar da tela para ganhar. Zeus lança multiplicadores, e nas rodadas grátis eles se somam."
+    },
+    {
+     "t": "h3",
+     "x": "Gates of Olympus 1000"
+    },
+    {
+     "t": "p",
+     "x": "Igual ao primeiro, mas com multiplicadores de até 1.000x. Oscila mais; melhor jogar depois de conhecer o original."
+    },
+    {
+     "t": "h3",
+     "x": "Zeus vs Hades – Gods of War"
+    },
+    {
+     "t": "p",
+     "x": "Você escolhe entre Zeus e Hades, e essa escolha muda o nível de risco. Bom para quem quer ter algum controle sobre a oscilação."
+    },
+    {
+     "t": "h3",
+     "x": "Rise of Olympus"
+    },
+    {
+     "t": "p",
+     "x": "Zeus, Hades e Poseidon têm poderes diferentes. Mais variado, mas também de volatilidade alta."
+    },
+    {
+     "t": "h3",
+     "x": "Age of the Gods"
+    },
+    {
+     "t": "p",
+     "x": "Tem quatro jackpots que podem ser ativados a qualquer giro, por sorteio. O RTP é menor porque parte das apostas vai para o jackpot."
+    }
+   ]
+  },
+  {
+   "h2": "Por onde começar",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Teste Gates of Olympus na demo grátis.",
+      "Leia o painel de informações do jogo.",
+      "Defina quanto pode gastar e por quanto tempo vai jogar.",
+      "Aposte baixo: com R$ 50 de limite, cerca de R$ 0,25 por giro.",
+      "Pare quando atingir o limite."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual o melhor jogo de Zeus para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Gates of Olympus, por ser o mais simples e ter demo oficial."
+    },
+    {
+     "t": "h3",
+     "x": "Jogos de Zeus pagam mais?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O tema não muda o RTP."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário bom para jogar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é sorteado de forma independente."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

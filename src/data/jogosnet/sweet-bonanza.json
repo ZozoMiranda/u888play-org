@@ -5,16 +5,15 @@
  "meta": {
   "title": "Sweet Bonanza Slot: Como Jogar, RTP e Recursos",
   "description": "Como jogar Sweet Bonanza, slot de doces da Pragmatic Play: símbolos, RTP, rodadas grátis, bombas multiplicadoras e onde buscar o jogo na U888.",
-  "h1": "Sweet Bonanza: Como Jogar, Símbolos, RTP e Rodadas Grátis"
+  "h1": "Sweet Bonanza: Como Jogar, Símbolos, RTP e Rodadas Grátis",
+  "alts": [
+   "Slot Sweet Bonanza com logotipo colorido em 3D, cenário de doces, corações, pirulitos, montanhas de açúcar e visual vibrante de jogo de cassino online."
+  ]
  },
  "secoes": [
   {
    "h2": null,
    "blocks": [
-    {
-     "t": "p",
-     "x": "Alt Text: Slot Sweet Bonanza com logotipo colorido em 3D, cenário de doces, corações, pirulitos, montanhas de açúcar e visual vibrante de jogo de cassino online."
-    },
     {
      "t": "p",
      "x": "Em Sweet Bonanza não existem linhas de pagamento. O que conta é quantos símbolos iguais aparecem na grade, e em qualquer posição. Essa regra, combinada às cascatas e às bombas multiplicadoras do bônus, faz do slot da Pragmatic Play um dos mais procurados por quem gosta de jogos coloridos e dinâmicos. Neste guia você vê como o jogo funciona, o que cada símbolo faz e o que esperar de RTP e volatilidade. Conteúdo destinado a maiores de 18 anos."
@@ -86,42 +85,22 @@
      ],
      "rows": [
       [
-       "Frutas",
-       "Banana, uva, melancia, ameixa e maçã"
+       "Frutas: banana, uva, melancia, ameixa e maçã",
+       "Pagamentos menores"
       ],
       [
-       "Pagamentos menores",
-       "Doces"
-      ],
-      [
-       "Azul, verde, roxo e coração vermelho",
+       "Doces azul, verde, roxo e coração vermelho",
        "Pagamentos maiores (o coração vermelho é o de maior valor entre os comuns)"
+      ],
+      [
+       "Scatter: pirulito",
+       "Paga em qualquer posição e ativa as rodadas grátis com 4 ou mais"
+      ],
+      [
+       "Multiplicador: bomba colorida",
+       "Aparece só nas rodadas grátis, com valores de 2x a 100x"
       ]
      ]
-    },
-    {
-     "t": "p",
-     "x": "Scatter"
-    },
-    {
-     "t": "p",
-     "x": "Pirulito"
-    },
-    {
-     "t": "p",
-     "x": "Paga em qualquer posição e ativa as rodadas grátis com 4 ou mais"
-    },
-    {
-     "t": "p",
-     "x": "Multiplicador"
-    },
-    {
-     "t": "p",
-     "x": "Bomba colorida"
-    },
-    {
-     "t": "p",
-     "x": "Aparece só nas rodadas grátis, com valores de 2x a 100x"
     }
    ]
   },
@@ -291,10 +270,6 @@
     {
      "t": "p",
      "x": "Sim, você consegue encontrar o Sweet Bonanza assim como muitos outros slots da Pragmatic play na U888."
-    },
-    {
-     "t": "p",
-     "x": "-----------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -372,5 +347,7 @@
     }
    ]
   }
- ]
+ ],
+ "id": "sweet-bonanza",
+ "site": "jogos"
 }

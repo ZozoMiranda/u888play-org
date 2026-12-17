@@ -1,0 +1,158 @@
+{
+ "site": "jogos",
+ "id": "o-que-sao-wilds-e-scatters-nos-slots-online-entenda-como-funcionam",
+ "slug": "o-que-e-wild-e-scatter",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "O que é Wild e Scatter",
+ "meta": {
+  "title": "O que é Wild e Scatter? Explicação Simples para Iniciantes",
+  "description": "Entenda de forma simples o que são os símbolos Wild (curinga) e Scatter nos slots, a diferença entre eles, os tipos de Wild e o que o Scatter libera. 18+.",
+  "h1": "O que é Wild e Scatter? Explicação simples para quem está começando"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Se você está começando nos slots, vai ouvir muito duas palavras em inglês: Wild e Scatter. Elas são nomes de símbolos especiais. Entender o que cada um faz deixa qualquer jogo mais fácil de acompanhar."
+    }
+   ]
+  },
+  {
+   "h2": "Wild: o curinga",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pense no curinga do baralho. O Wild pode ocupar o lugar de quase qualquer outro símbolo para completar uma combinação. Exemplo: você precisa de três sinos numa linha e tem dois sinos e um Wild. O Wild vira o terceiro sino."
+    }
+   ]
+  },
+  {
+   "h2": "Scatter: a chave do bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Scatter não completa combinações. A função dele é abrir recursos especiais, como rodadas grátis. E ele não precisa estar numa linha: basta aparecer uma certa quantidade em qualquer lugar da tela."
+    }
+   ]
+  },
+  {
+   "h2": "A diferença em uma tabela",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Wild",
+      "Scatter"
+     ],
+     "rows": [
+      [
+       "O que faz",
+       "Substitui outros símbolos",
+       "Abre o bônus"
+      ],
+      [
+       "Posição",
+       "Precisa fazer parte da combinação",
+       "Pode estar em qualquer lugar"
+      ],
+      [
+       "Substitui o outro?",
+       "Quase nunca substitui o Scatter",
+       "Não"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Tipos de Wild que você vai ver",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Wild que cresce: ocupa a coluna inteira.",
+      "Wild que gruda: fica parado por algumas rodadas.",
+      "Wild com multiplicador: dobra, triplica ou multiplica mais o prêmio.",
+      "Wild que coleta: junta os valores de outros símbolos, como o pescador do Big Bass Bonanza."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O que o Scatter pode dar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Rodadas grátis.",
+      "Uma fase de bônus com tela diferente.",
+      "Multiplicadores maiores."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Exemplos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Sweet Bonanza: o pirulito é o Scatter; 4 ou mais abrem as rodadas grátis.",
+      "Gates of Olympus: o Scatter abre o bônus em que os multiplicadores se somam.",
+      "Big Bass Bonanza: o peixe fisgado abre o bônus e o pescador faz o papel de Wild coletor."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Dica para iniciantes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Antes de jogar, abra o \"i\" do jogo e veja quais são os símbolos especiais. Depois, jogue a demo e repare quando eles aparecem. E lembre: ver dois Scatters não quer dizer que o terceiro está chegando. Cada giro é sorteado."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Wild e curinga são a mesma coisa?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, Wild é o nome em inglês do curinga."
+    },
+    {
+     "t": "h3",
+     "x": "O Scatter precisa estar alinhado?"
+    },
+    {
+     "t": "p",
+     "x": "Não, normalmente vale em qualquer posição."
+    },
+    {
+     "t": "h3",
+     "x": "Todo jogo tem Scatter?"
+    },
+    {
+     "t": "p",
+     "x": "A maioria tem, mas não todos."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para treinar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

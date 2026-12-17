@@ -243,31 +243,28 @@
     {
      "t": "table",
      "head": [
-      "Como Funciona",
-      "Exemplo Nesta Lista"
+      "Tipo de bônus",
+      "Como funciona",
+      "Exemplo nesta lista"
      ],
      "rows": [
       [
        "Sticky wilds",
-       "Wilds ficam fixos na tela durante o bônus"
+       "Wilds ficam fixos na tela durante o bônus",
+       "The Dog House Megaways, Dead or Alive 2"
       ],
       [
-       "The Dog House Megaways, Dead or Alive 2",
-       "Multiplicadores acumulativos"
-      ],
-      [
+       "Multiplicadores acumulativos",
        "Valores se somam ao longo das rodadas",
        "Gates of Olympus, Starlight Princess"
       ],
       [
        "Símbolos gigantes",
-       "Rolos se unem em um símbolo maior"
+       "Rolos se unem em um símbolo maior",
+       "Wolf Gold"
       ],
       [
-       "Wolf Gold",
-       "Escolha de modo"
-      ],
-      [
+       "Escolha de modo",
        "O jogador seleciona a variante do bônus",
        "Rise of Olympus, Wanted Dead or a Wild"
       ]
@@ -351,10 +348,6 @@
     {
      "t": "p",
      "x": "Sim. A U888 oferece um amplo catálogo de slots, incluindo diversos jogos com recursos de Free Spins. Você pode explorar diferentes títulos e encontrar opções com rodadas grátis, multiplicadores e outros recursos especiais."
-    },
-    {
-     "t": "p",
-     "x": "-----------------------------------------------------------------------------------------------------------"
     }
    ]
   },
@@ -412,5 +405,7 @@
     }
    ]
   }
- ]
+ ],
+ "id": "slots-com-free-spins",
+ "site": "jogos"
 }

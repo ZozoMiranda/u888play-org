@@ -1,0 +1,162 @@
+{
+ "site": "mundo",
+ "id": "sweet-bonanza",
+ "slug": "sweet-bonanza",
+ "tipo": "jogo",
+ "demo": "sweet-bonanza",
+ "nome": "Sweet Bonanza",
+ "meta": {
+  "title": "Sweet Bonanza: Arte, Cores e Animação do Slot de Doces",
+  "description": "Sweet Bonanza pelo design: paleta pastel, doces gelatinosos, bombas de arco-íris e cascatas que dão ritmo à tela. Como a arte da Pragmatic organiza o jogo. 18+.",
+  "h1": "Sweet Bonanza pelo design: um mundo de doces que explica o jogo pela cor"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sweet Bonanza é talvez o slot com a identidade visual mais reconhecível da Pragmatic Play. Montanhas de açúcar, nuvens de algodão-doce e balas brilhantes ocupam a tela inteira. Esta análise mostra como essa arte não é só decoração: ela organiza a informação do jogo e ajuda o jogador a entender o que está acontecendo."
+    }
+   ]
+  },
+  {
+   "h2": "Paleta e cenário",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O fundo usa tons pastel, rosa, azul-claro e lilás, com montanhas de doce e céu de algodão. A grade 6x5 fica sobre esse cenário sem moldura pesada, o que dá sensação de espaço aberto. Os símbolos têm cores saturadas e brilho de gelatina, e se destacam bem do fundo suave."
+    }
+   ]
+  },
+  {
+   "h2": "Hierarquia pelas formas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo separa os símbolos de valor menor e maior pela forma, não só pela cor. Frutas, como banana, uva, melancia, ameixa e maçã, são os de menor valor. Balas de formas geométricas em azul, verde e roxo ficam acima, e o coração vermelho é o comum mais valioso. O pirulito, Scatter do jogo, tem listras em espiral e se diferencia de todos os outros."
+    }
+   ]
+  },
+  {
+   "h2": "Animação: a cascata como ritmo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Como o jogo paga com 8 ou mais símbolos iguais em qualquer lugar, a tela precisa mostrar rapidamente o que venceu. Os símbolos premiados brilham, estouram e os novos caem com um leve quique, como doces caindo de um pote. Essa cascata, chamada Tumble, se repete enquanto houver combinação e dá ao jogo seu ritmo característico."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Pragmatic Play"
+      ],
+      [
+       "Grade",
+       "6x5, pagamento em qualquer lugar"
+      ],
+      [
+       "RTP",
+       "96,48%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta a alta"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "As bombas de arco-íris",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O recurso mais famoso do jogo tem também o design mais marcante. Nas rodadas grátis, ativadas por 4 ou mais pirulitos, aparecem bombas coloridas com números de 2x a 100x. Elas ficam na tela durante a cascata e, no fim da sequência, voam até o contador de prêmio, somando seus valores. A animação transforma uma conta matemática em espetáculo visual."
+    }
+   ]
+  },
+  {
+   "h2": "Som",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A trilha é leve e alegre, com sinos e sintetizadores que lembram brinquedos. Cada estouro de símbolo tem um efeito curto, e as bombas têm som próprio, mais grave. No bônus, a música ganha intensidade, e o jogador percebe a mudança de fase mesmo sem olhar o contador."
+    }
+   ]
+  },
+  {
+   "h2": "Interface",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os botões de Ante Bet e compra de bônus ficam ao lado da grade, bem visíveis. O Ante Bet aumenta a aposta em 25% e dobra a chance natural de bônus; a compra custa 100x a aposta. Do ponto de vista do design, é uma escolha que facilita gastar mais, e vale ficar atento a isso."
+    }
+   ]
+  },
+  {
+   "h2": "Pontos de design a observar na demo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Você reconhece o pirulito sem procurar?",
+      "O coração vermelho se destaca das outras balas?",
+      "As bombas ficam legíveis em tela pequena?",
+      "A animação da cascata atrasa demais o ritmo?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A demo desta página usa créditos fictícios e serve para avaliar esses pontos sem gastar nada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Por que Sweet Bonanza é tão reconhecível?"
+    },
+    {
+     "t": "p",
+     "x": "Pela paleta pastel, pelos doces com brilho de gelatina e pelas bombas de arco-íris, elementos que ficaram associados à Pragmatic Play."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é o símbolo mais valioso entre os comuns?"
+    },
+    {
+     "t": "p",
+     "x": "O coração vermelho."
+    },
+    {
+     "t": "h3",
+     "x": "Quando aparecem as bombas?"
+    },
+    {
+     "t": "p",
+     "x": "Só nas rodadas grátis, ativadas com 4 ou mais pirulitos."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "96,48%."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "site": "jogos",
+ "id": "slots-de-10-centavos-os-melhores-jogos-com-apostas-minimas-baixas-em-2",
+ "slug": "slots-de-10-centavos-para-iniciantes",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Slots de 10 centavos para iniciantes",
+ "meta": {
+  "title": "Slots de 10 Centavos: Como Jogar Gastando Pouco",
+  "description": "Quer jogar slots gastando pouco? Entenda como funciona a aposta de 10 centavos, quais jogos são mais calmos para iniciantes e como fazer o saldo durar. 18+.",
+  "h1": "Slots de 10 centavos: como jogar gastando pouco"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dá para jogar slots apostando centavos por giro. Para quem está começando, isso é uma boa forma de conhecer os jogos sem gastar muito. Veja como funciona e quais jogos são mais tranquilos."
+    }
+   ]
+  },
+  {
+   "h2": "Como chegar aos 10 centavos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No painel do jogo há botões de \"+\" e \"−\" que mudam o valor do giro. Em alguns jogos há também nível de aposta e valor da moeda. Baixe tudo ao mínimo e confira o valor final antes de girar. O mínimo muda de jogo para jogo e de plataforma para plataforma."
+    }
+   ]
+  },
+  {
+   "h2": "O que muda e o que não muda",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Muda",
+      "Não muda"
+     ],
+     "rows": [
+      [
+       "Valor dos prêmios",
+       "Menor, proporcional à aposta",
+       ""
+      ],
+      [
+       "Duração da sessão",
+       "Maior",
+       ""
+      ],
+      [
+       "Regras e bônus",
+       "",
+       "Iguais"
+      ],
+      [
+       "RTP",
+       "",
+       "Igual"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Jogos mais calmos para começar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Starburst (NetEnt): volatilidade baixa a média, regras simples, re-spin com curinga. RTP de 96,09%.",
+      "Blood Suckers (NetEnt): volatilidade baixa e RTP de 98%. Prêmios pequenos e frequentes.",
+      "Gonzo's Quest (NetEnt): volatilidade média, com cascata. RTP de 95,97%."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Jogos mais agitados (para depois)",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Big Bass Bonanza: pescaria com coleta de prêmios, volatilidade alta.",
+      "Book of Dead: símbolo que se expande no bônus, volatilidade alta.",
+      "Money Train 3, Fire Hopper e Dragon's Fire Megaways: risco alto."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Fazendo o saldo durar",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Separe um valor, por exemplo R$ 20.",
+      "Com giros de R$ 0,10, são cerca de 200 giros.",
+      "Combine um tempo, como 30 minutos.",
+      "Se o valor acabar, pare. Não deposite mais na mesma sessão."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cuidado com estas ideias",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "\"Jogo barato paga mais\": falso, o RTP é o mesmo.",
+      "\"Depois de perder muito, vai pagar\": falso, cada giro é sorteado.",
+      "\"Bônus de cassino é dinheiro grátis\": bônus têm regras de rollover."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Dá para ganhar muito apostando 10 centavos?"
+    },
+    {
+     "t": "p",
+     "x": "Os prêmios são proporcionais à aposta. Um prêmio de 500x com R$ 0,10 vale R$ 50."
+    },
+    {
+     "t": "h3",
+     "x": "Qual jogo é mais calmo?"
+    },
+    {
+     "t": "p",
+     "x": "Blood Suckers, de volatilidade baixa."
+    },
+    {
+     "t": "h3",
+     "x": "Os jogos baratos são piores?"
+    },
+    {
+     "t": "p",
+     "x": "Não, são os mesmos jogos com aposta menor."
+    },
+    {
+     "t": "h3",
+     "x": "Posso treinar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

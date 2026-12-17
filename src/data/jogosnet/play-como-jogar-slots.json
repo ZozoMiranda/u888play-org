@@ -1,0 +1,154 @@
+{
+ "site": "play",
+ "id": "como-jogar-slots",
+ "slug": "primeira-noite-no-cassino",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "A primeira noite no cassino",
+ "meta": {
+  "title": "A Primeira Noite no Cassino: um Guia de Slots em Forma de História",
+  "description": "Acompanhe a primeira sessão de um iniciante nos slots e aprenda, cena por cena, o que são rolos, Wild, Scatter, RNG, RTP, volatilidade e limites. 18+.",
+  "h1": "A primeira noite no cassino: um guia de slots contado em cenas"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Marina nunca tinha jogado um slot. Numa sexta-feira à noite, abriu o primeiro jogo e ficou olhando para a tela cheia de cores sem saber por onde começar. Esta é a história da primeira noite dela, e tudo o que ela aprendeu no caminho."
+    }
+   ]
+  },
+  {
+   "h2": "Cena 1: a tela",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Antes de girar, Marina procurou o essencial. Embaixo, o saldo e o valor da aposta. No meio, a grade com colunas de símbolos, os rolos. No canto, um pequeno \"i\". Ela clicou nele e descobriu a tabela de pagamentos: letras valem pouco, personagens valem mais, e dois símbolos são especiais, o Wild, que substitui os outros, e o Scatter, que abre as rodadas grátis."
+    }
+   ]
+  },
+  {
+   "h2": "Cena 2: o primeiro giro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ela apertou o botão e os rolos pararam. Nada. Apertou de novo: três símbolos iguais em colunas vizinhas, um prêmio pequeno. Leu no painel que o resultado vem do RNG, o gerador de números aleatórios, e que tudo é decidido no instante do clique. Nada do que veio antes muda o próximo giro."
+    }
+   ]
+  },
+  {
+   "h2": "Cena 3: os dois números",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No painel, dois números chamaram a atenção. O RTP de 96% explicava que, ao longo de milhões de giros, o jogo devolve em média R$ 96 a cada R$ 100. A volatilidade média dizia que os prêmios seriam pequenos e frequentes, sem grandes picos. Marina entendeu que o RTP não é promessa para a noite dela."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Termo",
+      "O que Marina aprendeu"
+     ],
+     "rows": [
+      [
+       "Rolos",
+       "As colunas que giram"
+      ],
+      [
+       "Wild",
+       "O curinga que completa combinações"
+      ],
+      [
+       "Scatter",
+       "O símbolo que abre o bônus"
+      ],
+      [
+       "RNG",
+       "O sorteio que decide cada giro"
+      ],
+      [
+       "RTP",
+       "A média de devolução em milhões de giros"
+      ],
+      [
+       "Volatilidade",
+       "O ritmo dos prêmios"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Cena 4: o bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depois de alguns minutos, três Scatters caíram juntos. A música mudou, a tela escureceu e começaram as rodadas grátis. Os multiplicadores subiram e ela recebeu um prêmio maior. Na mesa ao lado, um amigo garantia que aquilo tinha acontecido porque era \"horário pagante\". Marina já sabia que não existe isso: o bônus veio por acaso, como em qualquer horário."
+    }
+   ]
+  },
+  {
+   "h2": "Cena 5: os limites",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Antes de começar, ela tinha definido três números: R$ 50 de limite, uma hora de jogo e parar se chegasse a R$ 80. Quando o saldo caiu para R$ 20, sentiu vontade de dobrar a aposta para recuperar. Lembrou da regra e não dobrou. Quando a hora acabou, fechou o jogo."
+    }
+   ]
+  },
+  {
+   "h2": "O que fica da primeira noite",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Ler o painel de informações antes de girar.",
+      "Testar a demo grátis para conhecer o ritmo.",
+      "Escolher volatilidade média para começar.",
+      "Definir limites antes e respeitá-los.",
+      "Desconfiar de sinais, robôs e horários pagantes."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O que um iniciante deve olhar primeiro?"
+    },
+    {
+     "t": "p",
+     "x": "O painel de informações, com regras, RTP e volatilidade."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário melhor para jogar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada giro é aleatório."
+    },
+    {
+     "t": "h3",
+     "x": "Qual volatilidade é melhor para começar?"
+    },
+    {
+     "t": "p",
+     "x": "Média, porque os prêmios aparecem com mais frequência."
+    },
+    {
+     "t": "h3",
+     "x": "É possível treinar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "site": "play",
+ "id": "cursed-crypt",
+ "slug": "cursed-crypt",
+ "tipo": "jogo",
+ "demo": "cursed-crypt",
+ "nome": "Cursed Crypt",
+ "meta": {
+  "title": "Cursed Crypt: a Maldição da Tumba de Tutancâmon",
+  "description": "Entre na tumba de Cursed Crypt: Sobek, Tutancâmon e a caveira verde que amaldiçoa colunas inteiras. História, mecânica, bônus e demo grátis. 18+.",
+  "h1": "Cursed Crypt: a tumba onde a maldição desce pelas colunas"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A tocha ilumina paredes cobertas de hieróglifos. No fundo da câmara, um sarcófago dourado e, nas sombras, os deuses que guardam a tumba: Sobek, com cabeça de crocodilo, e outras figuras do panteão egípcio. Cursed Crypt, lançado pela Hacksaw Gaming em 2024, convida o jogador a descer até essa cripta, onde uma maldição verde pode mudar o destino de cada rodada."
+    },
+    {
+     "t": "p",
+     "x": "Sob a atmosfera escura existe um slot de grade 5x4, 1.024 formas de ganhar, RTP de 96,22%, volatilidade média-alta e prêmio máximo de 10.000x. A seguir, a lenda da tumba e as regras que a fazem funcionar."
+    }
+   ]
+  },
+  {
+   "h2": "A tumba e seus guardiões",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O cenário é quase todo em tons de areia, ouro e verde-musgo. Os símbolos de valor alto são os guardiões: deuses de cabeça animal e o faraó, desenhados com traço grosso e expressão severa. Os de valor menor lembram objetos de culto, como escaravelhos e ankhs. A trilha é lenta e grave, com ecos que dão a sensação de espaço fechado."
+    },
+    {
+     "t": "p",
+     "x": "Essa direção de arte prepara o jogador para o elemento central da história: a caveira verde que brilha quando cai na grade."
+    }
+   ]
+  },
+  {
+   "h2": "A maldição que sobe pelas colunas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando a caveira da Maldição aparece, ela espalha seu brilho para cima até o topo da coluna. Cada casa tocada se torna uma posição amaldiçoada, e todas elas se transformam no mesmo símbolo, escolhido por sorteio entre os pagantes e o Wild."
+    },
+    {
+     "t": "p",
+     "x": "É o momento em que a tumba \"responde\": uma coluna inteira pode virar deuses, e várias caveiras em colunas vizinhas podem encher a tela de combinações. Mas a maldição também engana. Às vezes o sorteio traz um símbolo que não conversa com nada ao redor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x4, 1.024 formas"
+      ],
+      [
+       "RTP",
+       "96,22%"
+      ],
+      [
+       "Volatilidade",
+       "Média-Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A ira de Sobek",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Três símbolos FS abrem a primeira câmara secreta: Wrath of Sobek. São 10 giros grátis em que o deus-crocodilo parece mais irritado do que nunca, e as caveiras caem com frequência bem maior do que no jogo base. Mais maldição significa mais colunas transformadas."
+    }
+   ]
+  },
+  {
+   "h2": "A tumba de Tutancâmon",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quatro símbolos FS levam ao coração da cripta: Tomb of Tutankhamun. Os 10 giros grátis seguem a mesma lógica, mas a maldição fica seletiva: as casas amaldiçoadas só podem virar símbolos de valor alto ou Wild. É nessa câmara que o jogo guarda seu maior potencial."
+    },
+    {
+     "t": "p",
+     "x": "Nas duas câmaras, novos símbolos FS prolongam a visita: 2 FS somam 2 giros e 3 FS somam 4 giros."
+    }
+   ]
+  },
+  {
+   "h2": "Atalhos pela parede da tumba",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Para quem não quer esperar a porta se abrir sozinha, o jogo vende atalhos: de 3x a aposta (BonusHunt FeatureSpins, que só aumenta a chance de bônus) até 200x (entrada direta na tumba de Tutancâmon). Cada atalho encarece muito a tentativa. Experimente-os na demo antes de pensar em usá-los com dinheiro real."
+    }
+   ]
+  },
+  {
+   "h2": "Como explorar a cripta com segurança",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade média-alta faz o jogo alternar silêncio e momentos intensos. Entre na tumba com regras definidas: aposta baixa, limite de gasto, limite de tempo. Nenhum horário, sinal ou sequência muda o resultado, que é decidido por gerador de números aleatórios certificado. A demo desta página é o jeito mais tranquilo de conhecer a maldição."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Cursed Crypt?"
+    },
+    {
+     "t": "p",
+     "x": "Egito antigo: uma tumba amaldiçoada com deuses como Sobek e a câmara de Tutancâmon."
+    },
+    {
+     "t": "h3",
+     "x": "O que acontece quando a caveira verde aparece?"
+    },
+    {
+     "t": "p",
+     "x": "Ela amaldiçoa as casas da coluna até o topo, e todas viram o mesmo símbolo sorteado, que pode ser pagante ou Wild."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é a diferença entre as duas câmaras de bônus?"
+    },
+    {
+     "t": "p",
+     "x": "Wrath of Sobek traz mais caveiras. Tomb of Tutankhamun faz a maldição virar só símbolos de valor alto ou Wild."
+    },
+    {
+     "t": "h3",
+     "x": "Posso explorar a tumba de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

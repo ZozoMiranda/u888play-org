@@ -1,0 +1,160 @@
+{
+ "site": "jogos",
+ "id": "fortune-rabbit-vs-fortune-tiger-qual-slot-escolher",
+ "slug": "fortune-rabbit-ou-tiger-para-iniciantes",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Fortune Rabbit ou Tiger para iniciantes",
+ "meta": {
+  "title": "Fortune Rabbit ou Fortune Tiger: Qual é Melhor para Começar?",
+  "description": "Coelho ou tigre? Entenda de forma simples as diferenças entre Fortune Rabbit e Fortune Tiger da PG Soft e qual é mais fácil para quem está começando. 18+.",
+  "h1": "Fortune Rabbit ou Fortune Tiger: qual é melhor para começar?"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O \"jogo do tigrinho\" e o \"jogo do coelho\" são dois dos slots mais falados no Brasil. Os dois são da PG Soft e parecem iguais à primeira vista, mas funcionam de jeitos diferentes. Aqui vai uma explicação simples para quem está começando."
+    }
+   ]
+  },
+  {
+   "h2": "O tigre: Fortune Tiger",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A tela tem 3 colunas e 3 linhas, como um jogo da velha. São 5 linhas de pagamento. De vez em quando, sem aviso, o tigre escolhe um símbolo e os rolos giram de novo: cada vez que o símbolo escolhido aparece, ele fica preso. Se a tela inteira ficar cheia, o prêmio é multiplicado por 10."
+    }
+   ]
+  },
+  {
+   "h2": "O coelho: Fortune Rabbit",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A tela tem 3 linhas nas colunas dos lados e 4 na do meio (3-4-3), com 10 linhas de pagamento. O recurso especial dá 8 rodadas grátis em que só aparecem símbolos com valor em dinheiro e espaços vazios. Juntando 5 ou mais símbolos de valor ao mesmo tempo, você recebe a soma."
+    }
+   ]
+  },
+  {
+   "h2": "Lado a lado",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Fortune Tiger",
+      "Fortune Rabbit"
+     ],
+     "rows": [
+      [
+       "Tela",
+       "3x3",
+       "3-4-3"
+      ],
+      [
+       "Linhas",
+       "5",
+       "10"
+      ],
+      [
+       "RTP",
+       "96,81%",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "2.500x",
+       "5.000x"
+      ],
+      [
+       "Recurso",
+       "Respin até encher a tela",
+       "8 rodadas de coleta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Qual é mais fácil?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Fortune Tiger. Com menos linhas e uma tela menor, fica fácil ver por que você ganhou ou perdeu. O Fortune Rabbit não é difícil, mas pede um pouco mais de atenção às 10 linhas e à regra dos 5 símbolos."
+    }
+   ]
+  },
+  {
+   "h2": "O que é RTP e volatilidade",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "RTP: quanto o jogo devolve em média em milhões de giros. Os dois estão perto de 96,8%.",
+      "Volatilidade média: prêmios com frequência razoável, sem extremos."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Dicas para começar",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Jogue as duas demos por alguns minutos.",
+      "Escolha a que você entendeu melhor.",
+      "Defina um limite, como R$ 30, e uma hora para parar.",
+      "Aposte baixo: cerca de R$ 0,25 por giro com R$ 30.",
+      "Não acredite em sinais, robôs ou horários: cada giro é sorteado."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O jogo do tigrinho é o Fortune Tiger?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, é o apelido popular do Fortune Tiger."
+    },
+    {
+     "t": "h3",
+     "x": "Qual paga mais?"
+    },
+    {
+     "t": "p",
+     "x": "O coelho tem teto maior (5.000x), mas os dois têm volatilidade média."
+    },
+    {
+     "t": "h3",
+     "x": "Existe horário bom para jogar?"
+    },
+    {
+     "t": "p",
+     "x": "Não. O resultado é aleatório a qualquer hora."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "site": "play",
+ "id": "drop-em",
+ "slug": "drop-em",
+ "tipo": "jogo",
+ "demo": "drop-em",
+ "nome": "Drop'em",
+ "meta": {
+  "title": "Drop'em: Canny the Can, Mona e a Floresta da Seta",
+  "description": "A história de Canny the Can e Mona the Mouse em Drop'em, o slot da Hacksaw em que uma seta mágica reescreve a grade. Mecânica, bônus e demo. 18+.",
+  "h1": "Drop'em: a floresta onde uma seta reescreve o jogo"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Numa floresta de desenho animado, com árvores de traço grosso e cores de gibi antigo, uma lata de refrigerante sorridente e uma ratinha de luvas brancas se reencontram. Canny the Can e Mona the Mouse são velhos conhecidos de quem acompanha a Hacksaw Gaming, e em Drop'em, lançado em 2023, eles ganharam um palco novo e uma ferramenta curiosa: uma seta que derruba tudo o que encontra pela frente."
+    },
+    {
+     "t": "p",
+     "x": "Por trás do clima nostálgico existe um slot de volatilidade alta, com RTP de 96,21%, grade 5x6 e prêmio máximo de 10.000x. A seguir, a história do jogo contada pelos seus personagens e pelas regras que fazem a floresta se mexer."
+    }
+   ]
+  },
+  {
+   "h2": "Os personagens e o cenário",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Canny é a estrela: uma lata com expressão de quem está sempre prestes a aprontar alguma coisa. Mona aparece como parceira e dá nome ao símbolo mais importante dos bônus, o bloco amarelo com o desenho dela. O fundo de floresta é calmo, quase infantil, e esse contraste é proposital: o visual relaxa, enquanto a mecânica cria tensão a cada rodada."
+    },
+    {
+     "t": "p",
+     "x": "Os símbolos seguem a mesma lógica de desenho retrô. Os de menor valor são simples; os premium trazem os personagens em poses exageradas. O Wild aparece como coringa, pronto para completar combinações."
+    }
+   ]
+  },
+  {
+   "h2": "A seta que muda a história",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Toda rodada começa normal: símbolos caem, combinações pagam. O enredo muda quando surge a seta Drop. Ela despenca para fora da grade e arrasta consigo tudo o que estava abaixo. O que sobrou em cima escorrega até o fundo da coluna, e o espaço aberto no topo é ocupado por um único símbolo, sorteado ali mesmo."
+    },
+    {
+     "t": "p",
+     "x": "É como se a floresta reescrevesse a página. Às vezes o sorteio completa uma linha inteira de personagens; muitas vezes não muda quase nada. Essa imprevisibilidade é o coração do jogo e o motivo de os prêmios serem irregulares."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "5x6, até 7.776 formas"
+      ],
+      [
+       "RTP",
+       "96,21%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Três capítulos de giros grátis",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O bloco amarelo da Mona abre os bônus, e cada quantidade conta um capítulo diferente:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Primeiro capítulo, com 3 blocos: Drop Spins. São 10 giros em que a seta pode trazer qualquer personagem ou o Wild.",
+      "Segundo capítulo, com 4 blocos: High Drop Spins. Mais 10 giros, mas agora só os personagens de maior valor e o Wild entram no sorteio.",
+      "Capítulo final, com 5 blocos: Wild Drop Spins. A seta passa a abrir espaço apenas para Wilds durante os 10 giros."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nos dois primeiros capítulos, o símbolo Upgrade funciona como um editor da história: a cada aparição, ele corta personagens de pouco valor da lista do sorteio. O Wild nunca é cortado."
+    }
+   ]
+  },
+  {
+   "h2": "Atalhos para quem não quer esperar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Drop'em oferece compra de bônus, de 3x a aposta (BonusHunt FeatureSpins, que só aumenta a chance de bônus) até 200x (compra direta do High Drop Spins). O capítulo final, com 5 blocos, não está à venda. Comprar bônus encurta a espera, mas aumenta muito o custo de cada tentativa. Se quiser conhecer esses atalhos, use a demo."
+    }
+   ]
+  },
+  {
+   "h2": "Como aproveitar a floresta sem perder o controle",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade alta faz o jogo alternar longos silêncios com viradas repentinas. Por isso, vale entrar na floresta com regras próprias: aposta baixa, limite de gasto definido e hora para sair. A demo desta página é a forma mais tranquila de conhecer Canny, Mona e a seta antes de qualquer aposta."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quem são os personagens de Drop'em?"
+    },
+    {
+     "t": "p",
+     "x": "Canny the Can, uma lata de refrigerante, e Mona the Mouse, uma ratinha. Os dois já apareceram em outros jogos da Hacksaw Gaming, como Stick'em e Stack'em."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é a mecânica principal?"
+    },
+    {
+     "t": "p",
+     "x": "A seta Drop: ela remove os símbolos abaixo dela, os de cima descem e o espaço aberto recebe um único símbolo sorteado, que pode formar novo prêmio."
+    },
+    {
+     "t": "h3",
+     "x": "Como chegar ao bônus com Wilds?"
+    },
+    {
+     "t": "p",
+     "x": "Com 5 símbolos FS no jogo base. Esse modo, o Wild Drop Spins, não pode ser comprado."
+    },
+    {
+     "t": "h3",
+     "x": "A demo é igual ao jogo com dinheiro?"
+    },
+    {
+     "t": "p",
+     "x": "A mecânica é a mesma, mas os créditos são fictícios e o resultado da demo não indica o que vai acontecer em uma sessão com dinheiro real."
+    }
+   ]
+  }
+ ]
+}

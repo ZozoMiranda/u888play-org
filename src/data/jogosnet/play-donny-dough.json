@@ -1,0 +1,169 @@
+{
+ "site": "play",
+ "id": "donny-dough",
+ "slug": "donny-dough",
+ "tipo": "jogo",
+ "demo": "donny-dough",
+ "nome": "Donny Dough",
+ "meta": {
+  "title": "Donny Dough: o Apresentador do Game Show da Hacksaw",
+  "description": "Luzes, palco e dinheiro voando: Donny Dough é o game show retrô da Hacksaw, com Multi-Dough, lâmpadas do Strike Gold e o chapéu da sorte. Demo grátis. 18+.",
+  "h1": "Donny Dough: luzes, câmera e o apresentador que faz chover dinheiro"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "As cortinas se abrem, a plateia aplaude e um apresentador de terno e chapéu entra no palco com um sorriso enorme. Donny Dough, lançado pela Hacksaw Gaming em 2024, é um game show retrô em forma de slot: lâmpadas que acendem, notas voando e o rosto do Donny estampado nos símbolos que fazem o prêmio crescer."
+    },
+    {
+     "t": "p",
+     "x": "Nos bastidores existe um slot de volatilidade média com RTP de 96,26%, grade 5x4, 14 linhas e prêmio máximo de 10.000x. A seguir, o programa em blocos."
+    }
+   ]
+  },
+  {
+   "h2": "O estúdio de TV",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A direção de arte imita a televisão dos anos 1950 e 1960: cores quentes, letreiros com bulbos de luz, cenário de auditório. Os símbolos de valor alto são objetos do programa e versões do próprio Donny; os de valor menor, fichas e cartas. A trilha é de big band, com vinhetas a cada prêmio."
+    }
+   ]
+  },
+  {
+   "h2": "O rosto do apresentador vale dinheiro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Donny aparece nos símbolos Multi-Dough, e cada versão faz um truque diferente no palco:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Uma soma de 1x a 10x.",
+      "Uma revelação de soma maior, de 15x a 500x.",
+      "Uma multiplicação de x2 a x5.",
+      "Uma revelação de multiplicação, de x6 a x25."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Quando uma linha inteira é formada por esses rostos, o programa faz a conta da esquerda para a direita: somas primeiro, multiplicações depois. Um multiplicador que abre a linha vira soma, porque ainda não há nada no placar para multiplicar."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x4, 14 linhas"
+      ],
+      [
+       "RTP",
+       "96,26%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "10.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Primeiro quadro: Sticky Dough",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Três símbolos FS levam ao primeiro quadro especial. São 10 giros grátis em que os rostos do Donny grudam no palco e só saem depois de participar de uma vitória."
+    }
+   ]
+  },
+  {
+   "h2": "Quadro principal: Strike Gold",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quatro símbolos FS abrem o quadro mais esperado. Sobre cada coluna há lâmpadas, e cada rosto do Donny que vence acende uma, até quatro por coluna. Quando o chapéu do apresentador aparece, as luzes viram prêmios: cai um rosto do Donny para cada lâmpada acesa. E a produção garante o chapéu no último giro do quadro."
+    },
+    {
+     "t": "p",
+     "x": "Nos dois quadros, mais FS prolongam o programa: 2 FS dão 2 giros e 3 FS dão 4."
+    }
+   ]
+  },
+  {
+   "h2": "Ingresso para a primeira fila",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O programa vende ingressos para os quadros especiais. O Strike Gold custa 200x a aposta, com RTP informado de 96,30%, quase igual ao do jogo base: a primeira fila não melhora o resultado esperado, só encarece a entrada. Experimente na demo."
+    }
+   ]
+  },
+  {
+   "h2": "O programa tem hora para acabar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A volatilidade média deixa o show mais constante do que em outros jogos da Hacksaw, mas o resultado continua aleatório e nenhum horário muda isso. Entre com aposta baixa, limite de gasto e hora para desligar a TV. A demo desta página é a plateia gratuita do programa."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Donny Dough?"
+    },
+    {
+     "t": "p",
+     "x": "Um game show de televisão retrô, apresentado pelo Donny, com luzes de palco e dinheiro voando."
+    },
+    {
+     "t": "h3",
+     "x": "O que fazem os símbolos com o rosto do Donny?"
+    },
+    {
+     "t": "p",
+     "x": "Somam ou multiplicam valores quando formam uma linha vencedora, a LootLine."
+    },
+    {
+     "t": "h3",
+     "x": "Como funcionam as lâmpadas do Strike Gold?"
+    },
+    {
+     "t": "p",
+     "x": "Cada Multi-Dough vencedor acende uma lâmpada. Quando o chapéu cai, surgem Multi-Dough em número igual ao de lâmpadas acesas."
+    },
+    {
+     "t": "h3",
+     "x": "Posso assistir de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

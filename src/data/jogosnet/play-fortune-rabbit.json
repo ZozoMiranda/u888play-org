@@ -1,0 +1,143 @@
+{
+ "site": "play",
+ "id": "fortune-rabbit",
+ "slug": "fortune-rabbit",
+ "tipo": "jogo",
+ "demo": "fortune-rabbit",
+ "nome": "Fortune Rabbit",
+ "meta": {
+  "title": "Fortune Rabbit: o Coelho da Lua e a Noite das Lanternas",
+  "description": "A lenda do coelho da lua e a festa das lanternas em Fortune Rabbit, slot da PG Soft: símbolos de prêmio, 8 Fortune Spins e o coelho dourado. Demo grátis. 18+.",
+  "h1": "Fortune Rabbit: a noite em que o coelho da lua desceu para a festa"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nas lendas chinesas, um coelho vive na lua preparando o elixir da imortalidade. Uma vez por ano, na noite das lanternas, dizem que ele desce para ver a festa. Fortune Rabbit, da PG Soft, imagina essa visita: um pátio enfeitado de vermelho e ouro, moedas tilintando e um coelho de roupa tradicional distribuindo sorte para quem cruzar seu caminho."
+    },
+    {
+     "t": "p",
+     "x": "Por trás da lenda existe um slot de volatilidade média com RTP de 96,75%, grade 3-4-3, 10 linhas e prêmio máximo de 5.000x. A seguir, a noite da festa em capítulos."
+    }
+   ]
+  },
+  {
+   "h2": "O pátio das lanternas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Lanternas vermelhas balançam sobre a grade, envelopes de dinheiro e cenouras douradas aparecem entre os símbolos. A grade tem forma de losango: três símbolos nos rolos das pontas e quatro no centro, como um palco montado para o visitante especial."
+    }
+   ]
+  },
+  {
+   "h2": "O coelho que completa os caminhos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O próprio coelho é o curinga da festa. Nas 10 linhas do pátio, ele ocupa o lugar de qualquer símbolo comum para fechar uma combinação. Quando ele aparece, as luzes ficam mais fortes."
+    }
+   ]
+  },
+  {
+   "h2": "Presentes com valor marcado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Alguns símbolos chegam como presentes, com um valor escrito, de até 500x a aposta. Um presente sozinho não basta: quando cinco ou mais aparecem ao mesmo tempo, o coelho junta todos e entrega a soma dos valores."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "3-4-3, 10 linhas"
+      ],
+      [
+       "RTP",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A visita surpresa: Fortune Spins",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em algum momento da noite, sem aviso, o coelho pode decidir visitar o seu pátio. A música muda, as lanternas brilham e começam 8 Fortune Spins: giros em que só caem presentes com valor. É o ponto alto da festa, e ninguém sabe quando vai acontecer. Nem horários, nem sinais, nem sequências de apostas chamam o coelho: a visita é aleatória."
+    }
+   ]
+  },
+  {
+   "h2": "A festa e seus limites",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Volatilidade média deixa a noite agradável, com presentes pequenos aparecendo de tempos em tempos e os grandes guardados para momentos raros. Mesmo assim, toda festa tem hora de acabar. Entre com aposta baixa, limite de gasto e horário para ir embora. A demo desta página permite conhecer o coelho da lua sem gastar nada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é a inspiração de Fortune Rabbit?"
+    },
+    {
+     "t": "p",
+     "x": "O coelho da lua das lendas chinesas e as cores das celebrações do Ano Novo Chinês."
+    },
+    {
+     "t": "h3",
+     "x": "O que o coelho faz no jogo?"
+    },
+    {
+     "t": "p",
+     "x": "É o Wild das 10 linhas e o personagem que ativa, aleatoriamente, as 8 Fortune Spins."
+    },
+    {
+     "t": "h3",
+     "x": "Quando os presentes com valor pagam?"
+    },
+    {
+     "t": "p",
+     "x": "Quando 5 ou mais aparecem na tela ao mesmo tempo; os valores são somados."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

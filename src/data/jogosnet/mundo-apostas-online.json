@@ -1,0 +1,181 @@
+{
+ "site": "mundo",
+ "id": "apostas-online",
+ "slug": "como-reconhecer-uma-bet-confiavel",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Como reconhecer uma bet confiável",
+ "meta": {
+  "title": "Como Reconhecer uma Bet Confiável Olhando a Interface",
+  "description": "O que o design de um site de apostas revela: rodapé com CNPJ, licença, páginas de termos, área de jogo responsável, sinais de golpe e como apostar com segurança. 18+.",
+  "h1": "Como reconhecer uma bet confiável olhando a interface do site"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sites de apostas se parecem muito: fundo escuro, banners de bônus, botões chamativos. Mas a interface também deixa pistas sobre quem está por trás da plataforma. Este guia mostra onde olhar antes de criar conta e como cada parte do site ajuda ou atrapalha quem está começando."
+    }
+   ]
+  },
+  {
+   "h2": "O rodapé diz mais que o banner",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O banner principal vende bônus; o rodapé conta quem é a empresa. Em plataformas reguladas, o rodapé traz razão social, CNPJ, referência à autorização para operar no Brasil, links para termos de uso, política de privacidade e jogo responsável. No Brasil, as apostas de quota fixa são reguladas pela Lei 14.790/2023, e a lista de empresas autorizadas é divulgada pelo Ministério da Fazenda."
+    }
+   ]
+  },
+  {
+   "h2": "Sinais visuais de confiança",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Elemento na interface",
+      "O que indica"
+     ],
+     "rows": [
+      [
+       "Dados da empresa e CNPJ no rodapé",
+       "Transparência sobre quem opera"
+      ],
+      [
+       "Página de termos fácil de encontrar",
+       "Regras de bônus e saque acessíveis"
+      ],
+      [
+       "Área de jogo responsável com limites",
+       "Ferramentas de controle para o jogador"
+      ],
+      [
+       "Atendimento identificado",
+       "Caminho para resolver problemas"
+      ],
+      [
+       "Selo de 18+ visível",
+       "Público adequado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Sinais de alerta",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Pedido de depósito em conta de pessoa física.",
+      "Promessa de ganho garantido em letras grandes.",
+      "Ausência de termos de uso ou de dados da empresa.",
+      "Grupos e perfis que vendem \"sinais\" com links para o site.",
+      "Pressão para depositar com contagem regressiva constante."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O cadastro como design",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Um bom cadastro explica por que pede cada dado e mostra a etapa de verificação de identidade com clareza. Quando a plataforma pede documentos, faz isso por segurança e por exigência regulatória. Desconfie de cadastros que pedem senha bancária ou dados que não fazem sentido."
+    }
+   ]
+  },
+  {
+   "h2": "A área de pagamentos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em plataformas organizadas, a área de pagamentos mostra depósito mínimo, métodos aceitos (o PIX é o mais comum) e prazos de saque. Se essas informações estão escondidas, é um mau sinal."
+    }
+   ]
+  },
+  {
+   "h2": "Bônus: o que o banner não mostra",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O banner mostra o valor do bônus; a página de termos mostra o rollover, quantas vezes o bônus precisa ser apostado antes de virar saldo sacável. Bônus de R$ 50 com rollover 10x exige R$ 500 em apostas. Leia antes de aceitar."
+    }
+   ]
+  },
+  {
+   "h2": "Modalidades e suas interfaces",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "O que a tela mostra",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Slots",
+       "Grade, saldo, aposta, painel \"i\"",
+       "Confira RTP e volatilidade"
+      ],
+      [
+       "Apostas esportivas",
+       "Lista de eventos e odds",
+       "Odds são probabilidade, não certeza"
+      ],
+      [
+       "Crash games",
+       "Multiplicador subindo",
+       "Decisão em segundos"
+      ],
+      [
+       "Cassino ao vivo",
+       "Vídeo da mesa",
+       "Ritmo e regras variam"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Onde vejo se a bet é autorizada?"
+    },
+    {
+     "t": "p",
+     "x": "Na lista oficial do Ministério da Fazenda e nos dados da empresa exibidos no rodapé do site."
+    },
+    {
+     "t": "h3",
+     "x": "Banner com bônus grande é sinal de bet boa?"
+    },
+    {
+     "t": "p",
+     "x": "Não necessariamente. Leia o rollover nos termos."
+    },
+    {
+     "t": "h3",
+     "x": "O que fazer se pedirem depósito em conta de terceiros?"
+    },
+    {
+     "t": "p",
+     "x": "Não deposite. É um sinal clássico de golpe."
+    },
+    {
+     "t": "h3",
+     "x": "O site precisa ter área de jogo responsável?"
+    },
+    {
+     "t": "p",
+     "x": "Plataformas reguladas oferecem ferramentas de limite e informações de apoio."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "site": "play",
+ "id": "aviator",
+ "slug": "aviator",
+ "tipo": "jogo",
+ "demo": null,
+ "nome": "Aviator",
+ "meta": {
+  "title": "Aviator: o Piloto, o Avião Vermelho e a Hora de Saltar",
+  "description": "Um avião vermelho decola e só você decide quando saltar: a história do Aviator, crash game da Spribe, com cash out, aposta dupla e os mitos sobre o voo. 18+.",
+  "h1": "Aviator: o voo do avião vermelho e a arte de saber a hora de saltar"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A pista está escura. Um pequeno avião vermelho acelera, levanta o nariz e começa a subir. A cada metro de altitude, o prêmio cresce. Mas ninguém sabe até onde ele vai: pode subir por minutos ou desaparecer no céu logo depois da decolagem. No Aviator, da Spribe, o jogador é o passageiro que precisa decidir a hora exata de saltar de paraquedas."
+    },
+    {
+     "t": "p",
+     "x": "Por trás do voo existe um crash game com RTP de 97%, rodadas de poucos segundos e resultado gerado de forma aleatória. A seguir, a história de cada voo."
+    }
+   ]
+  },
+  {
+   "h2": "Antes da decolagem",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Há poucos segundos para embarcar, isto é, para escolher quanto apostar. Depois que o avião sai da pista, não dá mais para entrar naquele voo."
+    }
+   ]
+  },
+  {
+   "h2": "A subida",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O multiplicador começa em 1,00x e sobe junto com o avião, desenhando uma curva vermelha no céu escuro. Quanto mais alto, maior o valor que você leva se saltar agora. E maior o risco de ficar a bordo quando o avião sumir."
+    }
+   ]
+  },
+  {
+   "h2": "O salto",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O botão de cash out é o paraquedas. Saltou a tempo, recebe a aposta vezes o multiplicador daquele instante: R$ 10 com salto em 2,50x viram R$ 25. Ficou tempo demais, perde a aposta do voo."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Spribe"
+      ],
+      [
+       "Categoria",
+       "Crash game"
+      ],
+      [
+       "RTP",
+       "97%"
+      ],
+      [
+       "Resultado",
+       "Aleatório, com verificação Provably Fair"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Dois paraquedas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo permite embarcar duas vezes no mesmo voo, com dois painéis independentes. Muitos jogadores saltam com um paraquedas cedo e deixam o outro para mais alto. Mas atenção à conta: o primeiro salto só cobre o voo inteiro se devolver pelo menos a soma das duas apostas."
+    }
+   ]
+  },
+  {
+   "h2": "O piloto automático",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Também é possível programar o salto: \"saltar em 1,80x\". Quando o avião chega lá, o paraquedas abre sozinho. Isso não torna o voo mais seguro; só impede que a emoção decida por você."
+    }
+   ]
+  },
+  {
+   "h2": "As lendas da pista",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nos hangares circulam histórias: horários em que os aviões voam mais alto, sinais que avisam a próxima queda, aplicativos que \"hackeiam\" o voo. São lendas. Cada voo é sorteado no servidor, independente dos anteriores, e o sistema Provably Fair permite conferir depois que nada foi alterado. Desconfie de quem vende essas histórias ou pede sua senha."
+    }
+   ]
+  },
+  {
+   "h2": "Voar com limite",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Os voos duram segundos, e é fácil perder a noção do tempo. Antes de embarcar, defina quanto pode perder e por quanto tempo vai jogar, use o piloto automático e faça pausas. Nenhuma tática muda o resultado."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Como funciona o Aviator?"
+    },
+    {
+     "t": "p",
+     "x": "Um multiplicador cresce enquanto o avião sobe. Você faz cash out antes da queda para receber a aposta multiplicada."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "97%, segundo a Spribe."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para saber quando o avião vai cair?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada rodada é aleatória e independente."
+    },
+    {
+     "t": "h3",
+     "x": "O que é aposta dupla?"
+    },
+    {
+     "t": "p",
+     "x": "Duas apostas no mesmo voo, com saídas independentes."
+    }
+   ]
+  }
+ ],
+ "og": "/img/og/og-aviator.webp"
+}

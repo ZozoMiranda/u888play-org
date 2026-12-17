@@ -1,0 +1,219 @@
+{
+ "site": "jogos",
+ "id": "reign-of-rome",
+ "slug": "reign-of-rome",
+ "tipo": "jogo",
+ "demo": "reign-of-rome",
+ "nome": "Reign of Rome",
+ "meta": {
+  "title": "Reign of Rome para Iniciantes: LootLines Explicadas",
+  "description": "Aprenda Reign of Rome do zero: como os tributos somam e multiplicam nas LootLines, os três bônus, a LootBar e a demo grátis. Guia simples, 18+.",
+  "h1": "Reign of Rome para iniciantes: como as LootLines fazem a conta"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Reign of Rome é um slot da Hacksaw Gaming de 2024 ambientado na Roma antiga, com legionários, gladiadores e o brilho do império. Para quem está começando, o jogo parece confuso porque os prêmios não vêm só dos símbolos comuns: existem moedas especiais, os tributos, que fazem uma conta própria em cada linha."
+    },
+    {
+     "t": "p",
+     "x": "A boa notícia é que essa conta é simples depois que você vê um exemplo. Este guia mostra passo a passo como ler uma LootLine, o que muda em cada bônus e como treinar na demo grátis."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "5x5"
+      ],
+      [
+       "Linhas de pagamento",
+       "19"
+      ],
+      [
+       "RTP",
+       "96,27%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "15.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O básico: 19 linhas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A grade tem 5 colunas e 5 linhas, com 19 linhas de pagamento fixas. Os símbolos comuns pagam quando aparecem em sequência numa dessas linhas, a partir da primeira coluna. Até aqui, é como muitos slots tradicionais."
+    }
+   ]
+  },
+  {
+   "h2": "Os tributos: moedas que fazem conta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando uma linha vencedora é formada por símbolos de tributo, ela vira uma LootLine. Existem quatro tipos de tributo:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Azul: soma de 1x a 10x.",
+      "Azul com cruz: revela uma soma maior, de 15x a 500x.",
+      "Laranja: multiplica o que foi somado, de x2 a x5.",
+      "Vermelho: revela um multiplicador maior, de x6 a x25."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A conta é feita da esquerda para a direita. Exemplo: uma LootLine com x3, 4x, 1x e x2. Como o x3 está na primeira posição e não há nada antes dele para multiplicar, ele conta como 3. Então fica (3 + 4 + 1) x 2 = 16x a aposta."
+    },
+    {
+     "t": "p",
+     "x": "Dica para fixar: somas primeiro, multiplicador depois. Um multiplicador logo no começo vale apenas como número a somar."
+    }
+   ]
+  },
+  {
+   "h2": "Os três bônus",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "3 símbolos FS: Path to Power, 10 giros grátis com mais chance de tributos de valor alto.",
+      "4 símbolos FS: This is Rome, 10 giros e uma LootBar com 5 casas embaixo da grade.",
+      "5 símbolos FS: Fight for Glory, 10 giros com LootBar que já começa com 20x em cada casa."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A LootBar sem complicação",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No This is Rome, quando um tributo aparece num giro que não deu prêmio, ele é guardado na casa da LootBar daquela coluna. Quando as 5 casas estão cheias, a barra paga como se fosse uma LootLine e esvazia."
+    },
+    {
+     "t": "p",
+     "x": "No Fight for Glory é diferente: as casas começam valendo 20x e os tributos vão se acumulando até o fim do bônus, quando tudo é pago de uma vez."
+    }
+   ]
+  },
+  {
+   "h2": "Volatilidade alta, na prática",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Reign of Rome pode passar muitos giros sem LootLine. Os prêmios maiores dependem de tributos bem posicionados e, principalmente, dos bônus. Para iniciantes, isso significa aposta baixa e limite de gasto definido antes de começar."
+    },
+    {
+     "t": "p",
+     "x": "O RTP de 96,27% é uma média teórica de milhões de giros. Não indica o resultado de uma sessão e não muda com horário."
+    }
+   ]
+  },
+  {
+   "h2": "Treino na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis desta página.",
+      "Nos primeiros giros, só observe as cores dos tributos.",
+      "Quando sair uma LootLine, refaça a conta de cabeça: somas, depois multiplicador.",
+      "Leia a tabela de pagamentos no menu do jogo.",
+      "Se o bônus vier, acompanhe como a LootBar enche."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Compra de bônus",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "É possível comprar a entrada nos bônus. A compra do This is Rome tem RTP informado de 96,3%, quase igual ao do jogo base. Ou seja, comprar não melhora suas chances; só concentra o gasto em poucas rodadas. Para quem está aprendendo, use essa função apenas na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Esquecer que o multiplicador na primeira posição só soma.",
+      "Achar que todo tributo gera prêmio. Ele precisa estar numa linha vencedora ou na LootBar.",
+      "Subir a aposta depois de rodadas sem prêmio.",
+      "Comprar bônus antes de entender o jogo."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O que é uma LootLine?"
+    },
+    {
+     "t": "p",
+     "x": "É uma linha vencedora formada por tributos. Os valores são somados e multiplicados da esquerda para a direita."
+    },
+    {
+     "t": "h3",
+     "x": "Por que o multiplicador às vezes só soma?"
+    },
+    {
+     "t": "p",
+     "x": "Porque, na primeira posição, não existe valor anterior para multiplicar. Nesse caso ele entra na conta como número."
+    },
+    {
+     "t": "h3",
+     "x": "Qual bônus é o mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "Fight for Glory, com 5 FS: a LootBar começa com 20x em cada casa e o total é pago no fim."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "15.000x a aposta, segundo a Hacksaw Gaming."
+    }
+   ]
+  }
+ ]
+}

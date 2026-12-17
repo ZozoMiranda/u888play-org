@@ -1,0 +1,164 @@
+{
+ "site": "play",
+ "id": "booze-bash",
+ "slug": "booze-bash",
+ "tipo": "jogo",
+ "demo": "booze-bash",
+ "nome": "Booze Bash",
+ "meta": {
+  "title": "Booze Bash: uma Noite no Speakeasy da Hacksaw",
+  "description": "Jazz, neon e um diabinho no balcão: a história de Booze Bash, o slot de bar dos anos 30 da Hacksaw, com Match-2-Win, Bash Bar e demo grátis. 18+.",
+  "h1": "Booze Bash: uma noite no bar clandestino onde as bebidas vêm pela metade"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Desça a escada estreita, bata três vezes na porta e diga a senha. Do outro lado, um bar dos anos 1930 escondido da lei: neon vermelho, fumaça, um piano que não para e um bartender agitando a coqueteleira. Booze Bash, lançado pela Hacksaw Gaming em 2024, transforma esse speakeasy num slot em que nada chega inteiro ao balcão. Cada bebida aparece partida ao meio, esperando a outra metade."
+    },
+    {
+     "t": "p",
+     "x": "Por trás do cenário, um jogo de volatilidade alta com RTP de 96,31%, grade 6x4 e prêmio máximo de 12.500x. A seguir, a noite contada pelos seus personagens e pelas regras do bar."
+    }
+   ]
+  },
+  {
+   "h2": "O bar e quem frequenta",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O balcão é o palco. Copos de martíni, garrafas de gim e frequentadores de chapéu desfilam pela grade com traço de ilustração antiga. Os símbolos de valor alto são os coquetéis mais elaborados; os de valor menor, os itens comuns do bar. E há um cliente especial: um diabinho sorridente, o símbolo de bônus, sempre pronto para transformar a noite em confusão."
+    },
+    {
+     "t": "p",
+     "x": "A trilha de jazz acompanha o ritmo dos giros, e as luzes piscam com mais força a cada par fechado."
+    }
+   ]
+  },
+  {
+   "h2": "Bebidas pela metade",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A regra da casa é estranha: as seis colunas trabalham em duplas, e cada símbolo chega cortado ao meio. A metade esquerda de um copo precisa encontrar a metade direita do mesmo copo, na mesma linha, dentro da dupla de colunas. Quando isso acontece, o pedido está completo e o prêmio é pago. São 12 lugares possíveis para isso acontecer em cada giro."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Hacksaw Gaming"
+      ],
+      [
+       "Lançamento",
+       "2024"
+      ],
+      [
+       "Grade",
+       "6x4, Match-2-Win"
+      ],
+      [
+       "RTP",
+       "96,31%"
+      ],
+      [
+       "Volatilidade",
+       "Alta"
+      ],
+      [
+       "Ganho máximo",
+       "12.500x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A rodada da casa: multiplicadores",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Às vezes, no lugar de bebidas, as metades trazem um \"x\" e um número, de 2 a 20. Fechado o par, ele vira um brinde para o giro inteiro: todos os outros prêmios são multiplicados. E quando o bar está generoso, dois ou mais brindes se multiplicam entre si. Dois x10 viram x100."
+    }
+   ]
+  },
+  {
+   "h2": "Três horas da noite",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O diabinho também precisa de par para agir, e cada quantidade abre um momento diferente da noite:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Guilty as Gin, com 1 par: 10 giros grátis em que o bar serve mais bebidas caras, Wilds e multiplicadores.",
+      "Top-Shelf Trouble, com 2 pares: 10 giros e a Bash Bar, uma prateleira acima da grade que mostra metades de símbolos. Se a metade da prateleira combina com a metade da coluna abaixo, o par se fecha.",
+      "Hell's Happy Hour, com 3 pares: 10 giros em que a prateleira também pode servir Wilds, multiplicadores e diabinhos. É a hora mais caótica do bar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Quem tem pressa paga a conta antes",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Booze Bash permite comprar a entrada nos bônus. É como furar a fila do bar pagando caro pela mesa VIP: a noite começa mais rápido, mas a conta sobe muito. O RTP das compras é praticamente o mesmo do jogo base, então não há vantagem matemática em comprar. Experimente essa opção na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Beber com moderação, jogar com limite",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Como todo bar, este também tem hora de fechar. A volatilidade alta faz o jogo alternar longos silêncios com rodadas intensas. Entre com aposta baixa, limite de gasto e horário para sair. Nenhum truque, sinal ou horário muda o resultado, que é aleatório. A demo desta página é a forma mais tranquila de conhecer o speakeasy."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Qual é o tema de Booze Bash?"
+    },
+    {
+     "t": "p",
+     "x": "Um bar clandestino dos anos 1930, com jazz, neon, coquetéis e um diabinho como símbolo de bônus."
+    },
+    {
+     "t": "h3",
+     "x": "Por que os símbolos aparecem cortados?"
+    },
+    {
+     "t": "p",
+     "x": "É a mecânica Match-2-Win: o prêmio vem quando as duas metades do mesmo símbolo se encontram na mesma linha, dentro de uma dupla de colunas."
+    },
+    {
+     "t": "h3",
+     "x": "O que é a Bash Bar?"
+    },
+    {
+     "t": "p",
+     "x": "Uma prateleira extra acima da grade, ativa nos bônus de 2 e 3 pares, que mostra metades capazes de completar pares nas colunas abaixo."
+    },
+    {
+     "t": "h3",
+     "x": "Posso jogar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, pela demo oficial nesta página, com créditos fictícios."
+    }
+   ]
+  }
+ ]
+}

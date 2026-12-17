@@ -1,0 +1,174 @@
+{
+ "site": "mundo",
+ "id": "fortune-rabbit",
+ "slug": "fortune-rabbit",
+ "tipo": "jogo",
+ "demo": "fortune-rabbit",
+ "nome": "Fortune Rabbit",
+ "meta": {
+  "title": "Fortune Rabbit: o Design do Coelho da Sorte da PG Soft",
+  "description": "Fortune Rabbit pelo design: o coelho dourado, a grade 3-4-3, o vermelho e o ouro do Ano Novo Chinês e a cena das Fortune Spins. Arte, som e animação. 18+.",
+  "h1": "Fortune Rabbit pelo design: vermelho, ouro e um coelho que vira espetáculo"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Fortune Rabbit faz parte da série Fortune da PG Soft, a mesma do Fortune Tiger, e segue a mesma receita visual: personagem fofo, cores de celebração chinesa e uma grade compacta que cabe bem no celular. Esta análise mostra como cada elemento de design foi pensado, e o que observar na demo."
+    }
+   ]
+  },
+  {
+   "h2": "Paleta e símbolos culturais",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vermelho e dourado dominam a tela, as cores da sorte e da prosperidade nas celebrações do Ano Novo Chinês. Lanternas, moedas, envelopes vermelhos e cenouras douradas aparecem entre os símbolos. O fundo é um pátio decorado, e a grade fica centralizada com moldura ornamental."
+    }
+   ]
+  },
+  {
+   "h2": "O coelho",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O protagonista é um coelho branco de roupa tradicional, grandes olhos e expressão animada. Ele fica ao lado da grade, reage às vitórias e é o Wild do jogo. É um mascote pensado para ser lembrado, como o tigre da mesma série."
+    }
+   ]
+  },
+  {
+   "h2": "A grade 3-4-3",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A grade tem formato pouco comum: rolos laterais com 3 linhas e o central com 4. Visualmente, isso cria um losango que guia o olhar para o centro, onde o coelho costuma aparecer. São 10 linhas fixas."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "3-4-3, 10 linhas"
+      ],
+      [
+       "RTP",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Símbolos de prêmio: informação no próprio desenho",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Alguns símbolos trazem o valor escrito, de até 500x a aposta. É uma escolha de design clara: o jogador vê o que está em jogo sem abrir tabela. Quando 5 ou mais aparecem na tela, os valores são somados e pagos com uma animação de moedas."
+    }
+   ]
+  },
+  {
+   "h2": "A cena das Fortune Spins",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O momento mais marcante é a ativação aleatória do recurso especial. A tela escurece, o coelho salta e a grade muda: durante 8 Fortune Spins, os rolos mostram só símbolos de prêmio e espaços vazios. A música fica mais intensa e cada valor que cai acende com brilho dourado. Como a ativação não depende de nada visível, a surpresa é parte do design."
+    }
+   ]
+  },
+  {
+   "h2": "Som",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A trilha usa instrumentos tradicionais chineses, gongos e cordas, em ritmo leve. As vitórias têm sons de moeda, e as Fortune Spins trazem tambores. O áudio acompanha bem a mudança de cena."
+    }
+   ]
+  },
+  {
+   "h2": "Interface no celular",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Grade compacta, botões grandes e coelho sempre visível tornam o jogo confortável na tela vertical. É um dos motivos da popularidade da série Fortune no Brasil."
+    }
+   ]
+  },
+  {
+   "h2": "O que observar na demo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Os valores dos símbolos de prêmio são legíveis em tela pequena?",
+      "A mudança para as Fortune Spins é clara?",
+      "O formato 3-4-3 ajuda ou atrapalha a leitura das linhas?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A demo desta página tem créditos fictícios e o resultado não indica o que acontece com dinheiro real."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Por que o jogo é vermelho e dourado?"
+    },
+    {
+     "t": "p",
+     "x": "São as cores associadas à sorte e à prosperidade nas celebrações do Ano Novo Chinês, base visual da série Fortune."
+    },
+    {
+     "t": "h3",
+     "x": "O que é a grade 3-4-3?"
+    },
+    {
+     "t": "p",
+     "x": "Rolos laterais com 3 linhas e o rolo central com 4, com 10 linhas fixas."
+    },
+    {
+     "t": "h3",
+     "x": "O que muda nas Fortune Spins?"
+    },
+    {
+     "t": "p",
+     "x": "Durante 8 giros, só aparecem símbolos de prêmio e espaços vazios."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "96,75%."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "site": "mundo",
+ "id": "aviator",
+ "slug": "aviator",
+ "tipo": "jogo",
+ "demo": null,
+ "nome": "Aviator",
+ "meta": {
+  "title": "Aviator pelo Design: Por que o Aviãozinho Prende a Atenção",
+  "description": "Aviator analisado pelo design: tela minimalista, avião vermelho, curva que cresce, botão de cash out e apostas ao vivo. Como a interface cria tensão. 18+.",
+  "h1": "Aviator pelo design: como uma tela quase vazia cria tanta tensão"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Aviator, da Spribe, é o oposto de um slot tradicional no design: não tem personagens, cenário elaborado nem rolos. Tem um fundo escuro, um avião vermelho e um número que cresce. Mesmo assim, virou um dos jogos mais reconhecidos do Brasil. Esta análise explica como a interface consegue isso."
+    }
+   ]
+  },
+  {
+   "h2": "Minimalismo como escolha",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O fundo é preto ou azul muito escuro, e a única cor forte é o vermelho do avião e da curva. Nada compete com o multiplicador no centro da tela. Essa economia visual faz o jogador olhar para um único ponto, e a atenção concentrada aumenta a tensão."
+    }
+   ]
+  },
+  {
+   "h2": "A curva e o número",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Enquanto o avião sobe, uma curva vermelha desenha a trajetória e o multiplicador cresce em números grandes. O crescimento acelera com o tempo, o que transforma cada segundo em decisão. É um recurso visual simples que comunica risco sem precisar de explicação."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "Spribe"
+      ],
+      [
+       "Categoria",
+       "Crash game"
+      ],
+      [
+       "RTP",
+       "97%"
+      ],
+      [
+       "Resultado",
+       "RNG com verificação Provably Fair"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "O botão de cash out",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O botão de retirada é grande, verde ou laranja, e mostra em tempo real quanto seria recebido. Ele é o centro da experiência: é a única ação durante a rodada. O design coloca o valor dentro do botão para que a decisão pareça concreta."
+    }
+   ]
+  },
+  {
+   "h2": "A queda",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Quando o avião \"cai\", ele simplesmente sai voando para fora da tela e o número fica vermelho com a palavra de queda. Não há explosão nem animação longa, e uma nova rodada começa em segundos. O ritmo curto é parte do design."
+    }
+   ]
+  },
+  {
+   "h2": "O lado social",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ao lado do avião, uma lista mostra as apostas de outros jogadores e os multiplicadores em que saíram, e o histórico de quedas recentes aparece no topo. Esse elemento social dá sensação de jogo coletivo. Vale lembrar: o histórico não ajuda a prever nada, porque cada rodada é independente."
+    }
+   ]
+  },
+  {
+   "h2": "Som",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O som é discreto: um zumbido de motor que sobe junto com o multiplicador e um efeito curto na queda. Muitos jogadores desligam o áudio, e o jogo funciona bem sem ele, porque toda a informação está visível."
+    }
+   ]
+  },
+  {
+   "h2": "O que o design não mostra",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A interface simples pode passar sensação de controle, mas o jogador controla só o momento de sair, não o resultado. O RTP é de 97% em média, e nenhum padrão do histórico antecipa a próxima queda. Use o cash out automático e limite de tempo para que o ritmo rápido não leve a decisões impulsivas."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Por que o Aviator tem visual tão simples?"
+    },
+    {
+     "t": "p",
+     "x": "Para concentrar a atenção no multiplicador e no botão de cash out, as únicas informações que importam durante a rodada."
+    },
+    {
+     "t": "h3",
+     "x": "O histórico de quedas ajuda a prever a próxima?"
+    },
+    {
+     "t": "p",
+     "x": "Não. Cada rodada é independente e gerada por RNG."
+    },
+    {
+     "t": "h3",
+     "x": "O que é o Provably Fair?"
+    },
+    {
+     "t": "p",
+     "x": "Um sistema que permite verificar, depois da rodada, que o resultado não foi alterado."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "97%."
+    }
+   ]
+  }
+ ],
+ "og": "/img/og/og-aviator.webp"
+}

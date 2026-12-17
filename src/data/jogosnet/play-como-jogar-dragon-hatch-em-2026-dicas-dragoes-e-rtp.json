@@ -1,0 +1,167 @@
+{
+ "site": "play",
+ "id": "como-jogar-dragon-hatch-em-2026-dicas-dragoes-e-rtp",
+ "slug": "dragon-hatch-a-caverna-dos-ovos",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Dragon Hatch: a caverna dos ovos",
+ "meta": {
+  "title": "Dragon Hatch: a Lenda da Caverna dos Ovos e dos Quatro Dragões",
+  "description": "Entre na caverna do Dragon Hatch e conheça, em forma de lenda, os dragões da Terra, Água e Fogo e a Rainha Dragão, com RTP, volatilidade e jogo responsável. 18+.",
+  "h1": "Dragon Hatch: a lenda da caverna dos ovos e dos quatro dragões"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diz a lenda que, no fundo de uma montanha, existe uma caverna de cristais onde ovos de dragão esperam o momento certo para chocar. Cada pedra que brilha e se desfaz acorda um pouco mais a caverna. Essa é a história que a PG Soft conta no Dragon Hatch."
+    }
+   ]
+  },
+  {
+   "h2": "A caverna",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A caverna é uma grade de 5x5 coberta de pedras com naipes gravados e de dragões bebês verdes, azuis e vermelhos. Quando pedras iguais se tocam, elas se desfazem e outras caem do teto, numa cascata que pode se repetir várias vezes no mesmo giro."
+    }
+   ]
+  },
+  {
+   "h2": "A barra das eras",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Acima da caverna corre uma barra que conta cada pedra desfeita. Ela marca as eras dos dragões: quanto mais longa a cascata, mais fundo a caverna acorda. Quando a cascata acaba, a barra volta ao silêncio e tudo recomeça."
+    }
+   ]
+  },
+  {
+   "h2": "O despertar da Terra",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 10 pedras desfeitas, o Dragão da Terra abre os olhos. Ele varre da caverna todas as pedras de naipe, as mais simples, e deixa espaço só para os símbolos valiosos."
+    }
+   ]
+  },
+  {
+   "h2": "O despertar da Água",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 30, o Dragão da Água sopra e faz surgir 4 curingas em pontos aleatórios, ligando grupos que estavam separados."
+    }
+   ]
+  },
+  {
+   "h2": "O despertar do Fogo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 50, o Dragão de Fogo cobre a caverna com um mesmo símbolo em padrão de tabuleiro, e as pedras começam a se encontrar."
+    }
+   ]
+  },
+  {
+   "h2": "A Rainha Dragão",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Com 70, a Rainha desperta. Ela transforma as pedras simples em símbolos valiosos ou curingas, e a caverna inteira brilha."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dragão",
+      "Pedras desfeitas",
+      "Poder"
+     ],
+     "rows": [
+      [
+       "Terra",
+       "10",
+       "Remove os naipes"
+      ],
+      [
+       "Água",
+       "30",
+       "Cria 4 curingas"
+      ],
+      [
+       "Fogo",
+       "50",
+       "Espalha um símbolo em xadrez"
+      ],
+      [
+       "Rainha",
+       "70",
+       "Converte símbolos baixos em altos ou curingas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Os números por trás da lenda",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O jogo tem RTP de 96,83% e volatilidade média, com teto de 2.027 vezes a aposta. A lenda é bonita, mas a caverna não tem humor nem horário: cada giro é sorteado pelo gerador de números aleatórios, e a barra não guarda memória do giro anterior."
+    }
+   ]
+  },
+  {
+   "h2": "Antes de entrar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Conheça a caverna na demo oficial.",
+      "Leve só o que aceita gastar e defina a hora de sair.",
+      "Desconfie de quem promete saber quando a Rainha vai acordar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Quem é a Rainha Dragão?"
+    },
+    {
+     "t": "p",
+     "x": "O poder mais forte do jogo, ativado com 70 símbolos desfeitos no mesmo giro."
+    },
+    {
+     "t": "h3",
+     "x": "A caverna acumula energia entre giros?"
+    },
+    {
+     "t": "p",
+     "x": "Não. A barra zera ao fim de cada sequência."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o RTP?"
+    },
+    {
+     "t": "p",
+     "x": "96,83%."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para conhecer de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, na demo oficial."
+    }
+   ]
+  }
+ ]
+}

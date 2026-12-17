@@ -1,0 +1,153 @@
+{
+ "site": "play",
+ "id": "como-jogar-e-se-divertir-no-sweet-bonanza-dicas-e-estrategias",
+ "slug": "sweet-bonanza-uma-tarde-no-reino-dos-doces",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Sweet Bonanza: uma tarde no reino dos doces",
+ "meta": {
+  "title": "Sweet Bonanza: uma Tarde no Reino dos Doces",
+  "description": "Passeie pelo reino de algodão-doce do Sweet Bonanza: frutas, doces, o pirulito que abre o bônus e as bombas de arco-íris, com RTP, volatilidade e limites. 18+.",
+  "h1": "Sweet Bonanza: uma tarde no reino dos doces"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Há um reino onde as nuvens são de algodão-doce, os morros são de bala e as frutas caem do céu. É ali que a Pragmatic Play montou o Sweet Bonanza. Vamos passar uma tarde nesse reino e entender, no caminho, como ele funciona."
+    }
+   ]
+  },
+  {
+   "h2": "A chegada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A primeira coisa que se vê é uma grade de 6 colunas por 5 linhas cheia de bananas, uvas, melancias, ameixas e maçãs, misturadas a doces azuis, verdes, roxos e corações vermelhos. As frutas valem menos; os doces, mais, e o coração vermelho é o mais valioso entre eles."
+    }
+   ]
+  },
+  {
+   "h2": "A regra do reino",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No reino dos doces não existem estradas. Basta que 8 ou mais símbolos iguais apareçam em qualquer lugar da grade para que eles estourem e paguem. Depois, novos doces caem do céu e podem formar outro grupo no mesmo giro."
+    }
+   ]
+  },
+  {
+   "h2": "O pirulito mágico",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Entre os doces, às vezes surge um pirulito listrado. Quando 4 ou mais aparecem juntos, o céu muda de cor e começam as rodadas grátis: 10 giros em que o reino trabalha por conta própria."
+    }
+   ]
+  },
+  {
+   "h2": "A chuva de bombas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nas rodadas grátis aparecem bombas de arco-íris com números de 2x a 100x. Elas esperam a cascata terminar e então explodem juntas, somando seus valores e multiplicando o prêmio daquele giro."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Habitante do reino",
+      "Papel"
+     ],
+     "rows": [
+      [
+       "Frutas",
+       "Prêmios menores"
+      ],
+      [
+       "Doces",
+       "Prêmios maiores"
+      ],
+      [
+       "Pirulito",
+       "Abre as rodadas grátis"
+      ],
+      [
+       "Bomba de arco-íris",
+       "Multiplica de 2x a 100x no bônus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Atalhos do reino",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O reino tem dois atalhos. O Ante Bet deixa cada giro 25% mais caro para que o pirulito apareça com mais frequência. A compra de bônus leva direto às rodadas grátis por cerca de 100 vezes a aposta. Nenhum dos dois melhora o retorno esperado."
+    }
+   ]
+  },
+  {
+   "h2": "A hora de ir embora",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O reino tem RTP de cerca de 96,5%, volatilidade média para alta e teto de 21.100 vezes a aposta. Por mais doce que seja, ele não tem horário mágico: cada giro é sorteado pelo gerador de números aleatórios. Entre com um valor definido, conheça antes pela demo e saia na hora combinada."
+    }
+   ]
+  },
+  {
+   "h2": "Reinos vizinhos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Fruit Party, outro pomar da Pragmatic Play.",
+      "Gates of Olympus, com a mesma regra dos 8 símbolos no Olimpo.",
+      "Starlight Princess, com estrelas no lugar das bombas."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Como se ganha no Sweet Bonanza?"
+    },
+    {
+     "t": "p",
+     "x": "Com 8 ou mais símbolos iguais em qualquer lugar da grade."
+    },
+    {
+     "t": "h3",
+     "x": "O que o pirulito faz?"
+    },
+    {
+     "t": "p",
+     "x": "Com 4 ou mais, abre as rodadas grátis."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o valor máximo das bombas?"
+    },
+    {
+     "t": "p",
+     "x": "100x."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para passear de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, na demo oficial."
+    }
+   ]
+  }
+ ]
+}

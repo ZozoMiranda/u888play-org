@@ -1,0 +1,142 @@
+{
+ "site": "play",
+ "id": "sweet-bonanza-vs-sweet-bonanza-1000-qual-e-melhor-como-jogar-e-estrate",
+ "slug": "os-dois-reinos-de-doces",
+ "tipo": "artigo",
+ "demo": null,
+ "nome": "Os dois reinos de doces",
+ "meta": {
+  "title": "Sweet Bonanza e Sweet Bonanza 1000: os Dois Reinos de Doces",
+  "description": "Dois reinos de doces com a mesma paisagem e humores diferentes: o reino original, de bombas até 100x, e o reino 1000, de bombas até 1.000x e tempestades raras. 18+.",
+  "h1": "Os dois reinos de doces: Sweet Bonanza e Sweet Bonanza 1000"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Conta-se que existem dois reinos de doces gêmeos. Quem chega a qualquer um deles vê as mesmas nuvens de algodão-doce, os mesmos morros de bala, as mesmas frutas caindo do céu. Mas os moradores sabem: os dois reinos têm humores muito diferentes."
+    }
+   ]
+  },
+  {
+   "h2": "O reino original",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No primeiro reino, o clima é animado e constante. Frutas e doces estouram quando 8 ou mais iguais se encontram, e novos caem do céu. Quando 4 pirulitos aparecem, começa a festa das rodadas grátis, e bombas de arco-íris de até 100x explodem no fim de cada cascata. A festa chega com frequência razoável."
+    }
+   ]
+  },
+  {
+   "h2": "O reino 1000",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No segundo reino, o céu fica nublado por mais tempo. Os pirulitos são mais raros, e longos períodos passam sem festa. Mas, quando ela começa, as bombas podem carregar até 1.000x. Os moradores contam que o reino tem até uma festa especial, as Super Free Spins, com entrada de 500 vezes a aposta e bombas que começam em 20x."
+    }
+   ]
+  },
+  {
+   "h2": "Os dois reinos lado a lado",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Sweet Bonanza",
+      "Sweet Bonanza 1000"
+     ],
+     "rows": [
+      [
+       "RTP",
+       "96,48%",
+       "96,50% a 96,55%"
+      ],
+      [
+       "Volatilidade",
+       "Média-alta",
+       "Muito alta"
+      ],
+      [
+       "Bombas multiplicadoras",
+       "Até 100x",
+       "Até 1.000x"
+      ],
+      [
+       "Ganho máximo",
+       "21.100x",
+       "25.000x"
+      ],
+      [
+       "Frequência do bônus",
+       "Maior",
+       "Menor"
+      ],
+      [
+       "Compra de bônus",
+       "100x",
+       "100x; Super Free Spins por 500x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Qual reino visitar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O visitante de primeira viagem costuma se sentir melhor no reino original, de clima mais previsível. O reino 1000 é para quem já conhece tempestades e aceita esperar muito pela festa."
+    }
+   ]
+  },
+  {
+   "h2": "O que os dois reinos têm em comum",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Em nenhum deles o tempo obedece ao relógio. Cada giro é sorteado pelo gerador de números aleatórios, e os atalhos do reino (Ante Bet, compra de festa, Super Free Spins) não melhoram o retorno esperado: só mudam o preço da visita. Leve um valor definido, conheça os dois pela demo e volte na hora combinada."
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Os reinos têm a mesma paisagem?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, o visual é quase idêntico."
+    },
+    {
+     "t": "h3",
+     "x": "Qual reino é mais arriscado?"
+    },
+    {
+     "t": "p",
+     "x": "O 1000, de volatilidade muito alta."
+    },
+    {
+     "t": "h3",
+     "x": "Qual é a bomba mais forte?"
+    },
+    {
+     "t": "p",
+     "x": "1.000x, no reino 1000."
+    },
+    {
+     "t": "h3",
+     "x": "Dá para visitar de graça?"
+    },
+    {
+     "t": "p",
+     "x": "Sim, nas demos oficiais."
+    }
+   ]
+  }
+ ]
+}

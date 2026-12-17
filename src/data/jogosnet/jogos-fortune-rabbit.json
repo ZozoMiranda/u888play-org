@@ -1,0 +1,185 @@
+{
+ "site": "jogos",
+ "id": "fortune-rabbit",
+ "slug": "fortune-rabbit",
+ "tipo": "jogo",
+ "demo": "fortune-rabbit",
+ "nome": "Fortune Rabbit",
+ "meta": {
+  "title": "Fortune Rabbit para Iniciantes: Como Jogar o Coelho",
+  "description": "Primeira vez no jogo do coelho? Entenda Fortune Rabbit: linhas, símbolos de prêmio, as 8 Fortune Spins aleatórias e o RTP de 96,75%. Demo grátis, 18+.",
+  "h1": "Fortune Rabbit para iniciantes: como funciona o jogo do coelho"
+ },
+ "secoes": [
+  {
+   "h2": null,
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Fortune Rabbit é o \"jogo do coelho\" da PG Soft, irmão do famoso Fortune Tiger. É um dos slots mais procurados por quem está começando, porque a tela é pequena e as regras são poucas. Mesmo assim, vale entender como ele paga antes de colocar dinheiro."
+    },
+    {
+     "t": "p",
+     "x": "Este guia explica tudo do zero, com exemplos. No fim, você vai saber o que observar na demo grátis desta página."
+    }
+   ]
+  },
+  {
+   "h2": "Ficha rápida",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "Estúdio",
+       "PG Soft"
+      ],
+      [
+       "Lançamento",
+       "2023"
+      ],
+      [
+       "Grade",
+       "3-4-3"
+      ],
+      [
+       "Linhas",
+       "10 fixas"
+      ],
+      [
+       "RTP",
+       "96,75%"
+      ],
+      [
+       "Volatilidade",
+       "Média"
+      ],
+      [
+       "Ganho máximo",
+       "5.000x a aposta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A tela do jogo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A grade tem três rolos: os das pontas mostram 3 símbolos e o do meio mostra 4. São 10 linhas fixas, ou seja, caminhos predefinidos em que os símbolos precisam se alinhar, a partir do primeiro rolo da esquerda."
+    }
+   ]
+  },
+  {
+   "h2": "O coelho é o Wild",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O coelho substitui os símbolos comuns para completar uma linha. Exemplo: se na linha do meio aparecem lanterna, coelho e lanterna, o coelho conta como lanterna e a linha paga."
+    }
+   ]
+  },
+  {
+   "h2": "Símbolos com valor escrito",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Alguns símbolos trazem um número, como 2x ou 50x, que pode chegar a 500x a aposta. Eles não precisam estar em linha. Se 5 ou mais aparecerem na tela ao mesmo tempo, os valores são somados e pagos."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: cinco símbolos de 1x, 2x, 2x, 5x e 10x na tela pagam 20x a aposta."
+    }
+   ]
+  },
+  {
+   "h2": "As Fortune Spins",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Às vezes, sem aviso, o coelho ativa o recurso especial. Você ganha 8 Fortune Spins, giros em que só aparecem símbolos de prêmio. É a parte mais emocionante do jogo e a que pode pagar mais. Como a ativação é aleatória, ninguém consegue prever ou \"chamar\" o recurso."
+    }
+   ]
+  },
+  {
+   "h2": "O que significa volatilidade média",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Significa que prêmios pequenos aparecem com alguma regularidade e prêmios grandes são mais raros. Isso não impede sequências sem vitória. O RTP de 96,75% é uma média de milhões de giros, não o que você vai receber numa sessão."
+    }
+   ]
+  },
+  {
+   "h2": "Primeira sessão na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo grátis desta página.",
+      "Faça 50 giros e repare nas linhas que pagam.",
+      "Conte quantas vezes apareceram 5 ou mais símbolos com valor.",
+      "Se vierem as Fortune Spins, veja como a tela muda.",
+      "Só depois pense em jogar com saldo, já com limite de gasto definido."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns de iniciante",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Acreditar em \"horário pagante\" ou na \"hora da carta\". O recurso é aleatório.",
+      "Seguir sinais de grupos de mensagens.",
+      "Aumentar a aposta depois de perder.",
+      "Jogar sem saber quando parar."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Perguntas frequentes",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "O jogo do coelho é bom para iniciantes?"
+    },
+    {
+     "t": "p",
+     "x": "É simples de entender e tem volatilidade média. Mesmo assim, use aposta baixa e defina limites."
+    },
+    {
+     "t": "h3",
+     "x": "Como fazer o coelho \"soltar a carta\"?"
+    },
+    {
+     "t": "p",
+     "x": "Não há como. A ativação do recurso é aleatória e pode acontecer em qualquer giro."
+    },
+    {
+     "t": "h3",
+     "x": "Quantos giros as Fortune Spins dão?"
+    },
+    {
+     "t": "p",
+     "x": "8 giros, só com símbolos de prêmio."
+    },
+    {
+     "t": "h3",
+     "x": "Qual o ganho máximo?"
+    },
+    {
+     "t": "p",
+     "x": "5.000x a aposta."
+    }
+   ]
+  }
+ ]
+}
