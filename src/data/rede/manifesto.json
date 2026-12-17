@@ -1,0 +1,43 @@
+{
+ "_regra": "Todo item da rede existe em TODOS os sites, com texto adaptado por site (estilo próprio, sem cópia). Lara escreve o texto base; Claude adapta. Um item novo só vai ao ar quando as versões de todos os sites estiverem prontas.",
+ "estilos": {
+  "guia": "Guia prático: regras, passo a passo e números, tom de manual.",
+  "mundo": "Design e experiência: arte, som, animação e sensação de jogo.",
+  "jogos": "Iniciante: explica do zero, frases curtas, exemplos simples e erros comuns.",
+  "brasil": "Direto ao ponto: resumo no topo, listas e tabelas, foco em decisão e orçamento.",
+  "play": "Narrativo e temático: cenário, personagens e história antes da mecânica."
+ },
+ "jogos": [
+  "drop-em",
+  "cursed-crypt",
+  "booze-bash",
+  "reign-of-rome",
+  "le-viking",
+  "pray-for-three",
+  "donny-dough",
+  "marlin-masters",
+  "wild-bandito",
+  "sweet-bonanza",
+  "dragon-hatch",
+  "fortune-rabbit",
+  "ratinho-sortudo",
+  "gates-of-olympus",
+  "aviator"
+ ],
+ "artigos": [
+  "como-jogar-dragon-hatch-em-2026-dicas-dragoes-e-rtp",
+  "como-jogar-e-se-divertir-no-sweet-bonanza-dicas-e-estrategias",
+  "fortune-rabbit-vs-fortune-tiger-qual-slot-escolher",
+  "gates-of-olympus-vs-zeus-vs-hades-qual-slot-vale-mais-a-pena",
+  "o-que-sao-wilds-e-scatters-nos-slots-online-entenda-como-funcionam",
+  "os-melhores-slots-megaways-da-pragmatic-play-para-conhecer-em-2026",
+  "slots-de-10-centavos-os-melhores-jogos-com-apostas-minimas-baixas-em-2",
+  "sweet-bonanza-vs-sweet-bonanza-1000-qual-e-melhor-como-jogar-e-estrate",
+  "top-10-slots-pg-soft-pouco-conhecidos-joias-escondidas-para-testar-em",
+  "zeus-vs-hades-qual-slot-escolher",
+  "slots-com-free-spins",
+  "como-jogar-slots",
+  "apostas-online",
+  "slots-de-zeus"
+ ]
+}
