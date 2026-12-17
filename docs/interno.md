@@ -53,3 +53,11 @@ Não publicar. Detalhes técnicos de conteúdo, demos e pós-build.
 - Catálogo (`src/components/DemoCatalogo.astro`, `src/lib/catalogo.js`): todas as 14 demos em todos os sites. Link para guia só quando a página existe no mesmo site; nunca link entre sites da rede. Textos continuam exclusivos por site (cards da Lara no Pipefy).
 - Parser: linha `STORYTELLING` vira seção "Crônica: …" (antes caía dentro do FAQ e do schema FAQ).
 - Imagens: arte oficial capturada das demos (tela de abertura), crédito "Arte oficial © estúdio". Nada gerado por IA com personagens ou logos dos jogos.
+
+## Regras da rede (17/12)
+
+1. **Paridade:** todos os sites têm os mesmos jogos e artigos. Lista oficial em `src/data/rede/manifesto.json` (15 jogos + 14 artigos). A Lara escreve o texto base; cada site recebe uma versão adaptada com estilo próprio (sem cópia): guia = prático, mundo = arte/design, jogos = iniciante, brasil = resumo com números e orçamento, play = narrativa do tema. Um item novo só vai ao ar quando estiver em todos os sites. Conferência: `node scripts/paridade.mjs`.
+2. **Alt text:** linhas "Alt Text:" (marcadas em amarelo no doc) nunca vão para o corpo. O parser guarda em `meta.alts` e a primeira vira o `alt` da imagem do jogo.
+3. **Indexação:** todas as páginas são indexadas (só a 404 fica fora). O pós-build falha se alguma página sair com noindex e só avisa quando a página tem menos de 700 palavras.
+
+Variantes: escritas em `conteudo/variantes/<site>/<id>.md` e convertidas com `python3 -I scripts/variante.py conteudo/variantes` para `src/data/jogosnet/<site>-<id>.json`. Em guiau888 os jogos novos ficam em `/jogos/<slug>/` e os artigos em `/artigos/<slug>/`; no mundou888, `/slots/<slug>/` e `/design/<slug>/`.
