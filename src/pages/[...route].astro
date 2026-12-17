@@ -5,7 +5,8 @@ import DesignHub from '../components/DesignHub.astro';
 import ArticlePage from '../components/ArticlePage.astro';
 import InfoPage from '../components/InfoPage.astro';
 import JogosPage from '../components/JogosPage.astro';
-import { internas } from '../lib/jogosnet.js';
+import { internas, href, jogosArt } from '../lib/jogosnet.js';
+import ArtigosHub from '../components/ArtigosHub.astro';
 import { SITE, jogos } from '../lib/site.js';
 import { CONTA, COMUNS } from '../data/paginas.js';
 import { SITES } from '../lib/sites.mjs';
@@ -25,6 +26,8 @@ export function getStaticPaths() {
   const base = id === 'guia' ? 'jogos' : 'slots';
   r.push({ params: { route: base }, props: { k: 'hub' } });
   for (const j of jogos) r.push({ params: { route: `${base}/${j.slug}` }, props: { k: 'game', j, art: byslug[j.slug] } });
+  for (const p of internas) r.push({ params: { route: href(p).replace(/^\/|\/$/g, '') }, props: { k: 'jn', p } });
+  if (id === 'guia' && jogosArt.length) r.push({ params: { route: 'artigos' }, props: { k: 'ahub' } });
   if (id === 'guia') for (const [s, p] of Object.entries(CONTA)) r.push({ params: { route: s }, props: { k: 'info', slug: s, p } });
   if (id === 'mundo') {
     r.push({ params: { route: 'design' }, props: { k: 'dhub', arts: outros } });
@@ -41,3 +44,4 @@ const P = Astro.props;
 {P.k === 'dhub' && <DesignHub arts={P.arts} />}
 {P.k === 'art' && <ArticlePage a={P.a} />}
 {P.k === 'jn' && <JogosPage p={P.p} />}
+{P.k === 'ahub' && <ArtigosHub />}
