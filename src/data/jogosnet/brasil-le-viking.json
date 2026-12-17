@@ -190,6 +190,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Meta"
+     ],
+     "rows": [
+      [
+       "Giros fictícios",
+       "200 a R$ 0,10"
+      ],
+      [
+       "Raid Spins observados",
+       "Contar quantos aconteceram e quantos multiplicadores somaram"
+      ],
+      [
+       "Bônus ativados",
+       "Anotar qual dos quatro"
+      ],
+      [
+       "Maior prêmio",
+       "Comparar com 10.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Na demo, o Le Viking costuma mostrar longos trechos calmos interrompidos por Raid Spins. Esse padrão ajuda a dimensionar o orçamento: para alta volatilidade, a referência é dividir o limite da sessão por 200. A demo é sorteio independente e não antecipa resultados."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

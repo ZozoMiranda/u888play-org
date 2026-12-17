@@ -176,6 +176,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Resultado esperado na leitura"
+     ],
+     "rows": [
+      [
+       "200 giros fictícios a R$ 0,10",
+       "Sessão de R$ 20 em créditos"
+      ],
+      [
+       "Progressão da roda",
+       "Quantas vezes avançou e quantas completou"
+      ],
+      [
+       "Bônus",
+       "Qual dos três e quanto pagou"
+      ],
+      [
+       "Maior prêmio",
+       "Em vezes a aposta, frente aos 13.333x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A roda completa é rara no jogo base; a demo deixa isso visível em números. Se a roda não completar em 200 giros, é o comportamento normal de um jogo de alta volatilidade, não sinal de que está perto. Cada giro é independente."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

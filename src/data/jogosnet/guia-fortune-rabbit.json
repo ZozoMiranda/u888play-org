@@ -153,6 +153,25 @@
    ]
   },
   {
+   "h2": "Roteiro de teste na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Confira a grade 3-4-3 e as 10 linhas no painel da demo.",
+      "Faça 100 giros e anote quantas vezes o recurso de 8 rodadas foi ativado.",
+      "Nas rodadas do recurso, conte quantos símbolos de prêmio caíram e se chegaram a 5.",
+      "Some os valores e compare com o que foi pago.",
+      "Anote o maior prêmio da sessão."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Com volatilidade média, a sessão-teste costuma ter prêmios pequenos frequentes. Se o recurso não aparecer em 100 giros, isso é normal e não indica que está perto. Defina a aposta real em torno de 1/120 do limite."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

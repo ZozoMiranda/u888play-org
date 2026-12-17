@@ -207,6 +207,44 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 30 no Dragon Hatch",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Aposta sugerida (÷ 120)",
+       "R$ 0,25"
+      ],
+      [
+       "Giros aproximados",
+       "120"
+      ],
+      [
+       "Prêmio de 50x",
+       "R$ 12,50"
+      ],
+      [
+       "Teto teórico (2.027x)",
+       "R$ 506,75"
+      ],
+      [
+       "Retorno teórico de longo prazo",
+       "R$ 29,05"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Na volatilidade média, prêmios pequenos frequentes ajudam a sessão durar, mas não garantem saldo no fim. O retorno teórico é média de milhões de giros. Se o limite de R$ 30 acabar, a sessão termina ali."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -157,6 +157,25 @@
    ]
   },
   {
+   "h2": "Roteiro de teste no modo de treino",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Configure o cash out automático em 1,50x e jogue 30 rodadas de treino.",
+      "Anote quantas pagaram.",
+      "Troque para 2x e repita.",
+      "Teste as duas apostas simultâneas com alvos diferentes.",
+      "Compare os resultados."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O roteiro mostra na prática a troca entre frequência e tamanho do prêmio. Com RTP de 97%, nenhum alvo muda a média de longo prazo, e o histórico de rodadas exibido na tela não prevê a próxima."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

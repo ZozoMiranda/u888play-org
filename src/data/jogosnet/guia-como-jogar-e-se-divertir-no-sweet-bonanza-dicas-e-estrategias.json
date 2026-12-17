@@ -148,6 +148,21 @@
    ]
   },
   {
+   "h2": "Erros comuns no Sweet Bonanza",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Deixar o autoplay sem limite de perda.",
+      "Ligar o Ante Bet e comprar bônus na mesma sessão sem calcular o custo total.",
+      "Achar que 3 pirulitos significam que o quarto está perto.",
+      "Confundir as bombas do bônus com um recurso do jogo base. Elas só aparecem nas rodadas grátis.",
+      "Aumentar a aposta para recuperar uma sequência ruim. O retorno esperado continua o mesmo, e o prejuízo possível cresce."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

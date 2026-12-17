@@ -224,6 +224,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Meta",
+      "O que mostra"
+     ],
+     "rows": [
+      [
+       "150 giros a R$ 0,20 (fictícios)",
+       "R$ 30 em créditos de demo",
+       "Duração típica de uma sessão de volatilidade média"
+      ],
+      [
+       "Contar Multi-Dough ativados",
+       "Anotar quais dos quatro apareceram",
+       "Quais recursos aparecem com mais frequência"
+      ],
+      [
+       "Registrar o maior prêmio",
+       "Em vezes a aposta",
+       "Distância até o teto de 10.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Num jogo de volatilidade média como Donny Dough, o saldo costuma oscilar menos que nos outros Hacksaw da rede. Use a demo para ver se o ritmo combina com você antes de definir a aposta real, lembrando que cada giro é independente e a demo não prevê resultados."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

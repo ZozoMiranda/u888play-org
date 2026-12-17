@@ -204,6 +204,50 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 100 em cada modo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Olympus",
+      "Hades"
+     ],
+     "rows": [
+      [
+       "Aposta sugerida",
+       "R$ 0,50 (÷ 200)",
+       "R$ 0,40 (÷ 250)"
+      ],
+      [
+       "Giros aproximados",
+       "200",
+       "250"
+      ],
+      [
+       "Frequência de bônus",
+       "Maior",
+       "Menor"
+      ],
+      [
+       "Uma compra de bônus",
+       "R$ 37,50 (75x)",
+       "R$ 60 (150x)"
+      ],
+      [
+       "Teto teórico",
+       "R$ 7.500",
+       "R$ 6.000"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "No modo Hades, a aposta precisa ser menor para durar a sessão, e uma única compra de bônus consome mais da metade do limite. A escolha de modo é, na prática, uma escolha de quanto oscilar."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

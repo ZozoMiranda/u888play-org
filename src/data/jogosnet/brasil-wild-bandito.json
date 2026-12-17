@@ -192,6 +192,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Detalhe"
+     ],
+     "rows": [
+      [
+       "150 giros fictícios",
+       "Aposta de demo de R$ 0,20"
+      ],
+      [
+       "Molduras douradas",
+       "Quantas viraram Wild"
+      ],
+      [
+       "Multiplicador máximo no jogo base",
+       "Anotar até onde subiu numa sequência"
+      ],
+      [
+       "Rodadas grátis",
+       "Quantas vezes 3+ Scatters apareceram"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "No Wild Bandito, o multiplicador sobe a cada vitória em sequência e volta a 1x no giro seguinte do jogo base. Nas rodadas grátis ele não volta: acumula. A demo mostra essa diferença com clareza. Com volatilidade média, a referência de aposta real é o limite dividido por 120."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

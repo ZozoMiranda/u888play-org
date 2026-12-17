@@ -157,6 +157,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Valor de referência"
+     ],
+     "rows": [
+      [
+       "Giros fictícios",
+       "150 a R$ 0,20 (R$ 30 em créditos)"
+      ],
+      [
+       "Pirulitos",
+       "Quantas vezes vieram 3 (quase bônus) e 4+ (bônus)"
+      ],
+      [
+       "Bombas no bônus",
+       "Soma dos multiplicadores em cada cascata"
+      ],
+      [
+       "Ante Bet ligado x desligado",
+       "Comparar 75 giros de cada"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A comparação do Ante Bet na demo mostra o efeito na prática: o giro fica 25% mais caro, e o pirulito tende a aparecer mais. Em sessões curtas, o resultado varia muito, e o retorno esperado não melhora. Use a demo para decidir com números se vale ligar."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

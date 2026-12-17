@@ -183,6 +183,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "O que registrar",
+      "Exemplo de anotação"
+     ],
+     "rows": [
+      [
+       "Giros fictícios",
+       "150 a R$ 0,20"
+      ],
+      [
+       "Scatters por sessão",
+       "Quantas vezes vieram 3, 4 ou 5"
+      ],
+      [
+       "Barra de progresso",
+       "Até onde chegou no bônus"
+      ],
+      [
+       "Maior prêmio",
+       "Em vezes a aposta, frente aos 7.500x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O bônus de 5 Scatters é o mais generoso, e o topo da barra é raro. A volatilidade média-alta permite uma aposta um pouco maior que nos jogos de alta: cerca de 1/150 do limite. A demo serve para conhecer o ritmo, não para prever o próximo bônus."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

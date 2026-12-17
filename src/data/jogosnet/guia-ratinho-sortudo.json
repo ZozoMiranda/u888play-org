@@ -157,6 +157,25 @@
    ]
   },
   {
+   "h2": "Roteiro de teste na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Na demo oficial (Lucky Mouse, da Pragmatic Play), confira a grade 3x4 e as linhas no painel.",
+      "Faça 100 giros e conte quantas vezes o ratinho entrou em cena.",
+      "Em cada ativação, anote quantos Wilds ele espalhou e o multiplicador.",
+      "Registre o maior prêmio da sessão em vezes a aposta.",
+      "Compare com o teto de 1.000x."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Como não há rodadas grátis, todo o potencial está nesse recurso aleatório. O teste mostra o intervalo típico entre ativações, que ajuda a escolher a aposta real (cerca de 1/200 do limite, por ser de volatilidade alta)."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

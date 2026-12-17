@@ -196,6 +196,50 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 60 em cada versão",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Sweet Bonanza",
+      "Sweet Bonanza 1000"
+     ],
+     "rows": [
+      [
+       "Aposta sugerida",
+       "R$ 0,40 (÷ 150)",
+       "R$ 0,24 (÷ 250)"
+      ],
+      [
+       "Giros aproximados",
+       "150",
+       "250"
+      ],
+      [
+       "Prêmio de 100x",
+       "R$ 40",
+       "R$ 24"
+      ],
+      [
+       "Teto teórico",
+       "R$ 8.440",
+       "R$ 6.000"
+      ],
+      [
+       "Uma compra de bônus (100x)",
+       "R$ 40, dois terços do limite",
+       "R$ 24"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A tabela mostra o efeito prático da volatilidade: no 1000, a aposta menor é o que permite atravessar as sequências longas sem bônus. Por isso o teto em reais pode até ficar menor que no original, mesmo com multiplicador maior. Os valores são teóricos; a sessão real varia muito."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -183,6 +183,50 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 80 de limite",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Gates of Olympus",
+      "Zeus vs Hades (Olympus)"
+     ],
+     "rows": [
+      [
+       "Aposta sugerida (÷ 200)",
+       "R$ 0,40",
+       "R$ 0,40"
+      ],
+      [
+       "Giros aproximados",
+       "200",
+       "200"
+      ],
+      [
+       "Compra de bônus",
+       "R$ 40 (~100x)",
+       "R$ 30 (75x)"
+      ],
+      [
+       "Rodadas grátis",
+       "15",
+       "10"
+      ],
+      [
+       "Teto com essa aposta",
+       "R$ 2.000",
+       "R$ 6.000"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Os dois jogos aceitam a mesma aposta para o mesmo orçamento. A diferença está no teto e no custo da compra: no Gates, uma compra leva metade do limite. Os números são teóricos e não preveem a sessão."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

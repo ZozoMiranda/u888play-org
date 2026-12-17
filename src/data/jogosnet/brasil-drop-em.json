@@ -192,6 +192,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "Setas Drop por 100 giros",
+       "Ver a frequência do recurso principal"
+      ],
+      [
+       "Modo de giros grátis ativado",
+       "Saber qual dos três aparece mais na sua sessão"
+      ],
+      [
+       "Custo da compra simulada",
+       "Comparar o preço do bônus com o saldo fictício"
+      ],
+      [
+       "Maior prêmio",
+       "Distância até 10.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Na demo dá para comprar o bônus com créditos fictícios e ver quanto ele devolve em algumas tentativas. Em poucas compras, o resultado varia muito: algumas pagam menos que o custo. Isso ajuda a entender por que a compra não melhora o retorno esperado."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

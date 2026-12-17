@@ -205,6 +205,40 @@
    ]
   },
   {
+   "h2": "Cenário: três formas de gastar R$ 50",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Custo",
+      "O que você ganha em troca"
+     ],
+     "rows": [
+      [
+       "200 giros a R$ 0,25, sem Ante Bet",
+       "R$ 50",
+       "Sessão mais longa"
+      ],
+      [
+       "160 giros a R$ 0,25 com Ante Bet (R$ 0,31)",
+       "R$ 50",
+       "Bônus um pouco mais frequente, sessão menor"
+      ],
+      [
+       "2 compras de bônus a R$ 0,25 (R$ 25 cada)",
+       "R$ 50",
+       "Dois bônus garantidos, resultado incerto"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "As três formas têm praticamente o mesmo retorno esperado. O que muda é o ritmo: muitos giros baratos ou poucos eventos caros."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

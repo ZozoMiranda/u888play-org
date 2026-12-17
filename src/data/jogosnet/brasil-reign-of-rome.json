@@ -210,6 +210,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item a medir",
+      "Como medir"
+     ],
+     "rows": [
+      [
+       "Tributos coletados",
+       "Contar por tipo durante 200 giros fictícios"
+      ],
+      [
+       "LootLines completas",
+       "Quantas vezes a linha encheu"
+      ],
+      [
+       "Bônus",
+       "Qual dos três apareceu e quanto pagou"
+      ],
+      [
+       "Teto",
+       "Comparar o maior prêmio com 15.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Com teto de 15.000x e volatilidade alta, o Reign of Rome concentra o retorno em eventos raros. A demo mostra quantos giros normalmente separam um evento do outro. Use essa medida para escolher a aposta real; nenhum padrão da demo se repete com dinheiro real."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

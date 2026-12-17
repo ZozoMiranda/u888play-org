@@ -212,6 +212,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "O que observar"
+     ],
+     "rows": [
+      [
+       "Cursed Reels ativados",
+       "Quantas vezes por 100 giros"
+      ],
+      [
+       "Rolos amaldiçoados ao mesmo tempo",
+       "Máximo visto na sessão"
+      ],
+      [
+       "Modo de giros grátis",
+       "Qual dos dois apareceu"
+      ],
+      [
+       "Maior prêmio",
+       "Comparado a 10.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A volatilidade média-alta do Cursed Crypt aparece na demo como prêmios pequenos frequentes e ganhos grandes concentrados nos bônus. Para dinheiro real, uma aposta de cerca de 1/150 do limite costuma acompanhar esse ritmo. A demo não prevê o jogo real."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -180,6 +180,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Teste",
+      "Como fazer"
+     ],
+     "rows": [
+      [
+       "Sessão-teste",
+       "200 giros fictícios a R$ 0,10 (R$ 20 em créditos)"
+      ],
+      [
+       "Contar bônus",
+       "Quantos dos três bônus apareceram"
+      ],
+      [
+       "Sequência sem prêmio",
+       "Maior número de giros seguidos sem ganhar"
+      ],
+      [
+       "Maior prêmio",
+       "Em vezes a aposta, comparado ao teto de 12.500x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A volatilidade alta aparece nos números: sequências longas sem prêmio são normais. Se a maior sequência sem ganho passar de 50 giros na demo, considere uma aposta real de até 1/200 do limite. Os resultados da demo não se repetem no jogo real."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

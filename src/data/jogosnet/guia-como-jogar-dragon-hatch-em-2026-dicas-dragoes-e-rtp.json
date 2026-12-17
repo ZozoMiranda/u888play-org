@@ -152,6 +152,21 @@
    ]
   },
   {
+   "h2": "Erros comuns no Dragon Hatch",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Procurar linhas de pagamento. O jogo paga por grupos de símbolos encostados.",
+      "Achar que a barra guarda progresso. Ela zera ao fim de cada giro.",
+      "Esperar a Rainha Dragão com frequência. Ela pede 70 símbolos no mesmo giro e é rara.",
+      "Confundir o Dragon Hatch com o Dragon Hatch 2. A continuação tem regras e números próprios.",
+      "Usar aposta de jogo de alta volatilidade. Aqui, a referência é cerca de 1/120 do limite."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

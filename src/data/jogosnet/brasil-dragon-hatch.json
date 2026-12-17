@@ -192,6 +192,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Contagem na barra",
+      "Quantas vezes chegou na sessão-teste"
+     ],
+     "rows": [
+      [
+       "10 símbolos (Terra)",
+       "Anotar"
+      ],
+      [
+       "30 símbolos (Água)",
+       "Anotar"
+      ],
+      [
+       "50 símbolos (Fogo)",
+       "Anotar"
+      ],
+      [
+       "70 símbolos (Rainha)",
+       "Anotar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Uma sessão de 150 giros fictícios costuma mostrar o Dragão da Terra várias vezes e a Rainha raramente. Esse registro mostra, em números, por que o jogo é de volatilidade média: prêmios frequentes e eventos fortes raros. A barra zera a cada giro, então o histórico não muda o próximo resultado."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

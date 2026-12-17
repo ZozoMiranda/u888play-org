@@ -133,6 +133,21 @@
    ]
   },
   {
+   "h2": "Erros comuns com os dois jogos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Procurar \"horário do tigre\" ou \"horário do coelho\". Os recursos são sorteados em qualquer horário.",
+      "Trocar de jogo a cada poucos giros esperando o recurso. Cada jogo sorteia de forma independente.",
+      "Escolher pela diferença de RTP. São 0,06 ponto, irrelevante numa sessão.",
+      "Aumentar a aposta depois de um respin do tigre que quase encheu a tela. O próximo giro não sabe disso.",
+      "Usar plataformas sem autorização. Confira a lista do Ministério da Fazenda antes de jogar."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -216,6 +216,44 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 20 por semana",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Semana",
+      "Sessões",
+      "Aposta",
+      "Giros por sessão"
+     ],
+     "rows": [
+      [
+       "Opção A",
+       "1 sessão de R$ 20",
+       "R$ 0,10",
+       "200"
+      ],
+      [
+       "Opção B",
+       "2 sessões de R$ 10",
+       "R$ 0,10",
+       "100"
+      ],
+      [
+       "Opção C",
+       "4 sessões de R$ 5",
+       "R$ 0,05",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dividir o valor semanal em sessões menores ajuda a manter o controle: se uma sessão acabar cedo, as outras continuam reservadas. Apostas baixas não mudam o RTP; mudam quanto tempo o orçamento dura. Defina o valor da semana antes e não reponha o que foi gasto."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

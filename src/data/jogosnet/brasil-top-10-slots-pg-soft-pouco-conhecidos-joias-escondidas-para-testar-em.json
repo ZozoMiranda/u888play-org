@@ -231,6 +231,48 @@
    ]
   },
   {
+   "h2": "Cenário: testar 3 jogos com R$ 45",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Jogo",
+      "Volatilidade",
+      "Valor separado",
+      "Aposta",
+      "Giros"
+     ],
+     "rows": [
+      [
+       "Lucky Piggy",
+       "Média",
+       "R$ 15",
+       "R$ 0,12",
+       "125"
+      ],
+      [
+       "Legend of Perseus",
+       "Média",
+       "R$ 15",
+       "R$ 0,12",
+       "125"
+      ],
+      [
+       "Wild Bounty Showdown",
+       "Alta",
+       "R$ 15",
+       "R$ 0,08",
+       "187"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Separar o valor por jogo evita gastar tudo no primeiro. No jogo de volatilidade alta, a aposta menor compensa as sequências mais longas sem prêmio. Antes, teste cada um na demo e confira o RTP da versão no painel."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

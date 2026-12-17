@@ -157,6 +157,25 @@
    ]
   },
   {
+   "h2": "Roteiro de teste na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Na demo da PG Soft, observe a barra acima da grade 5x5.",
+      "Em 100 giros, anote quantas vezes a contagem chegou a 10, 30, 50 e 70.",
+      "Veja o que cada dragão fez na grade.",
+      "Repare que a barra zera ao fim de cada giro.",
+      "Registre o maior prêmio."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O resultado costuma ser muitos Dragões da Terra e poucas Rainhas, o retrato da volatilidade média. Esse registro ajuda a escolher a aposta real, em torno de 1/120 do limite."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

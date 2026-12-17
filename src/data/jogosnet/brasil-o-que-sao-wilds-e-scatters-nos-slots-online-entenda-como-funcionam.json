@@ -196,6 +196,40 @@
    ]
   },
   {
+   "h2": "Frequência e custo: o que esperar",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "O que costuma acontecer"
+     ],
+     "rows": [
+      [
+       "3 Scatters sem ativar (jogos que pedem 4)",
+       "Comum; é o quase-bônus"
+      ],
+      [
+       "Bônus natural em jogos de alta volatilidade",
+       "Pode levar centenas de giros"
+      ],
+      [
+       "Wild em jogo base",
+       "Frequente, em geral com prêmio pequeno"
+      ],
+      [
+       "Wild com multiplicador alto",
+       "Raro"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Para o orçamento, isso significa que esperar o Scatter exige saldo para centenas de giros. Com R$ 50 e aposta de R$ 0,25, são 200 giros. Comprar o bônus encurta a espera, mas custa 75x a 300x a aposta de uma vez."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

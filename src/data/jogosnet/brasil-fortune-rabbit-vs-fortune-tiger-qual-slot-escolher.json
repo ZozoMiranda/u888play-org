@@ -196,6 +196,45 @@
    ]
   },
   {
+   "h2": "Cenário: R$ 50 em cada jogo",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Fortune Rabbit",
+      "Fortune Tiger"
+     ],
+     "rows": [
+      [
+       "Aposta sugerida (÷ 120)",
+       "R$ 0,40",
+       "R$ 0,40"
+      ],
+      [
+       "Giros aproximados",
+       "125",
+       "125"
+      ],
+      [
+       "Teto teórico com essa aposta",
+       "R$ 2.000 (5.000x)",
+       "R$ 1.000 (2.500x)"
+      ],
+      [
+       "Retorno teórico de longo prazo",
+       "R$ 48,38",
+       "R$ 48,41"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Com o mesmo orçamento, a diferença de RTP entre os dois vale R$ 0,03, ou seja, nada na prática. O que muda é o teto e a forma do recurso. Escolha pelo jogo que você entende melhor, não pela diferença de décimos."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

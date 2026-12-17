@@ -189,6 +189,40 @@
    ]
   },
   {
+   "h2": "Simulação na demo em números",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Um teste útil: 100 giros na demo com aposta fictícia de R$ 0,20, anotando três coisas."
+    },
+    {
+     "t": "table",
+     "head": [
+      "O que anotar",
+      "Por quê"
+     ],
+     "rows": [
+      [
+       "Quantas vezes o ratinho apareceu",
+       "Mostra a frequência real do recurso, que é aleatório"
+      ],
+      [
+       "Quantos Wilds ele colocou em cada ativação",
+       "Varia até 10"
+      ],
+      [
+       "Maior prêmio da sessão, em vezes a aposta",
+       "Compara com o teto de 1.000x"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Com volatilidade alta e sem rodadas grátis, é comum passar dezenas de giros sem nada relevante. Se em 100 giros fictícios o saldo caiu mais da metade, a aposta real deve ser menor que a planejada. A demo usa créditos fictícios e não prevê resultados com dinheiro real."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {
