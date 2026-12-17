@@ -121,18 +121,20 @@
      "head": [
       "Característica",
       "Fortune Rabbit",
-      "Fortune Tiger",
-      "Rtp"
+      "Fortune Tiger"
      ],
      "rows": [
       [
+       "RTP",
        "96,75%",
-       "96,81%",
+       "96,81%"
+      ],
+      [
        "Volatilidade",
+       "Média",
        "Média"
       ],
       [
-       "Média",
        "Ganho máximo",
        "5.000x",
        "2.500x"
@@ -140,18 +142,14 @@
       [
        "Linhas de pagamento",
        "10",
-       "5",
-       "Estilo de jogo"
+       "5"
+      ],
+      [
+       "Estilo de jogo",
+       "Mais dinâmico, focado em coleta",
+       "Mais simples, focado em multiplicadores"
       ]
      ]
-    },
-    {
-     "t": "p",
-     "x": "Mais dinâmico, focado em coleta"
-    },
-    {
-     "t": "p",
-     "x": "Mais simples, focado em multiplicadores"
     },
     {
      "t": "p",

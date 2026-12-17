@@ -141,28 +141,21 @@
      "x": "A tabela abaixo resume a principal diferença entre eles:"
     },
     {
-     "t": "p",
-     "x": "SÍMBOLO"
-    },
-    {
-     "t": "p",
-     "x": "FUNÇÃO PRINCIPAL"
-    },
-    {
-     "t": "p",
-     "x": "Wild"
-    },
-    {
-     "t": "p",
-     "x": "Substituir outros símbolos para formar combinações vencedoras."
-    },
-    {
-     "t": "p",
-     "x": "Scatter"
-    },
-    {
-     "t": "p",
-     "x": "Ativar recursos especiais, como rodadas grátis e jogos bônus."
+     "t": "table",
+     "head": [
+      "Símbolo",
+      "Função principal"
+     ],
+     "rows": [
+      [
+       "Wild",
+       "Substituir outros símbolos para formar combinações vencedoras."
+      ],
+      [
+       "Scatter",
+       "Ativar recursos especiais, como rodadas grátis e jogos bônus."
+      ]
+     ]
     },
     {
      "t": "p",

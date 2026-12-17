@@ -167,19 +167,21 @@
      "t": "table",
      "head": [
       "Característica",
-      "Gates Of Olympus",
-      "Zeus Vs Hades",
-      "Rtp"
+      "Gates of Olympus",
+      "Zeus vs Hades"
      ],
      "rows": [
       [
+       "RTP",
        "~96,50%",
-       "~96,07%",
-       "Volatilidade",
-       "Alta"
+       "~96,07%"
       ],
       [
-       "Alta / Muito alta",
+       "Volatilidade",
+       "Alta",
+       "Alta / Muito alta"
+      ],
+      [
        "Ganho máximo",
        "5.000x",
        "até 15.000x"
@@ -187,20 +189,19 @@
       [
        "Estilo de jogo",
        "Multiplicadores acumulativos",
-       "Escolha de modos e Expanding Wilds",
-       "Grade"
+       "Escolha de modos e Expanding Wilds"
       ],
       [
+       "Grade",
        "6x5",
-       "5x5",
+       "5x5"
+      ],
+      [
        "Frequência de bônus",
-       "Regular"
+       "Regular",
+       "Variável (conforme modo)"
       ]
      ]
-    },
-    {
-     "t": "p",
-     "x": "Variável (conforme modo)"
     }
    ]
   },
