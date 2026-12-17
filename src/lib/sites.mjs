@@ -2,13 +2,13 @@
 export const SITES = {
   guia: {
     id: 'guia', url: 'https://guiau888.com', ga: 'G-ECERCC68WX', dominio: 'guiau888.com', nome: 'Guia U888',
-    jogosBase: '/jogos/', jogosLabel: 'Jogos',
+    jogosBase: '/jogos/', jogosLabel: 'Jogos', artigosBase: '/artigos/', artigosLabel: 'Artigos',
     og: '/img/og/og-guia-u888.webp',
-    nav: [['Cadastro', '/cadastro/'], ['Depósito', '/deposito/'], ['Saque PIX', '/saque-pix/'], ['Bônus', '/bonus/'], ['Jogos', '/jogos/'], ['FAQ', '/#faq']],
+    nav: [['Cadastro', '/cadastro/'], ['Depósito', '/deposito/'], ['Saque PIX', '/saque-pix/'], ['Bônus', '/bonus/'], ['Jogos', '/jogos/'], ['Artigos', '/artigos/']],
   },
   mundo: {
     id: 'mundo', url: 'https://mundou888.com', ga: 'G-6ZQV5FMYMZ', dominio: 'mundou888.com', nome: 'Mundo U888',
-    jogosBase: '/slots/', jogosLabel: 'Slots',
+    jogosBase: '/slots/', jogosLabel: 'Slots', artigosBase: '/design/', artigosLabel: 'Design',
     og: '/img/og/og-mundo-u888.webp',
     nav: [['Slots', '/slots/'], ['Design', '/design/'], ['Demos grátis', '/#demos'], ['Como avaliar', '/#avaliar'], ['FAQ', '/#faq']],
   },

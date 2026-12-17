@@ -24,4 +24,6 @@ export function ficha(p) {
   return {};
 }
 export const nomeCurto = (p) => p.nome || (p.meta.h1 || '').split(/[:(]/)[0].replace(/ na u888$/i, '').replace(/ slot$/i, '').trim();
+export const href = (x) => (SITE.fam === 'jogos' ? `/${x.slug}/` : `${x.tipo === 'jogo' ? SITE.jogosBase : SITE.artigosBase}${x.slug}/`);
+export const jogosArt = internas.filter((p) => p.tipo === 'artigo');
 export const homeLabel = () => (home ? nomeCurto(home) : 'Início');
