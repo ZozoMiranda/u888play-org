@@ -132,6 +132,28 @@
    ]
   },
   {
+   "h2": "Sua primeira rodada no modo de treino",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "O Aviator não tem demo pública aberta, mas muitas plataformas oferecem rodadas de treino. Faça assim:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Ligue o cash out automático em 1,50x.",
+      "Jogue 20 rodadas e conte quantas pagaram.",
+      "Mude o alvo para 3x e jogue mais 20.",
+      "Compare: alvos baixos pagam mais vezes e menos dinheiro."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Não tente adivinhar quando o avião vai cair olhando os números anteriores. Cada rodada é sorteada de novo."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

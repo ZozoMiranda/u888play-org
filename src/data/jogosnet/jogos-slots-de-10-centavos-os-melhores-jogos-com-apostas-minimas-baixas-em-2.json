@@ -118,6 +118,21 @@
    ]
   },
   {
+   "h2": "Glossário rápido",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Aposta mínima: o menor valor de giro que o jogo aceita. Muda de jogo para jogo.",
+      "Nível de aposta e valor da moeda: ajustes que, multiplicados, formam o valor do giro em alguns jogos.",
+      "Volatilidade baixa: prêmios pequenos e frequentes, bom para quem aposta pouco.",
+      "RTP: quanto o jogo devolve em média em milhões de giros. Não muda com o valor da aposta.",
+      "Rollover: quantas vezes um bônus de cassino precisa ser apostado antes de virar saque."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

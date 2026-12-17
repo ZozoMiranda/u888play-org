@@ -134,6 +134,15 @@
    ]
   },
   {
+   "h2": "Na demo: o que o visual ensina",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Observada na demo, a interface do Fortune Rabbit usa o coelho como narrador: ele reage às vitórias e anuncia o recurso. Nas 8 rodadas especiais, a grade fica quase vazia, com apenas os símbolos de prêmio dourados e espaços em branco. Esse contraste é uma escolha de design: o jogador conta os símbolos de valor com facilidade e sabe na hora se chegou aos 5 necessários. Os valores aparecem escritos sobre cada símbolo, sem precisar de tabela. A clareza é um mérito do jogo, mas a contagem visível não muda o sorteio."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

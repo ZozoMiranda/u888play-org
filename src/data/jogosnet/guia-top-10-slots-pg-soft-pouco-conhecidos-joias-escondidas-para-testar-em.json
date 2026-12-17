@@ -165,6 +165,21 @@
    ]
   },
   {
+   "h2": "Erros comuns ao testar jogos novos",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Escolher pelo teto. Ver 100.000x no Double Fortune não diz nada sobre a frequência dos prêmios.",
+      "Pular o painel de informações. É ali que estão o RTP da versão e as regras dos recursos.",
+      "Jogar vários jogos novos na mesma sessão sem dividir o orçamento.",
+      "Achar que jogo pouco conhecido paga mais por ter menos jogadores. O resultado de cada giro é individual.",
+      "Testar direto com dinheiro real. Todos os títulos da PG Soft têm demo."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -165,6 +165,25 @@
    ]
   },
   {
+   "h2": "Sua primeira rodada na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo e deixe a aposta no mínimo.",
+      "Gire 30 vezes e olhe os símbolos especiais Multi-Dough.",
+      "Quando aparecer um, leia o que ele faz: cada um dos quatro tem um efeito diferente.",
+      "Repare que os prêmios pequenos aparecem com certa frequência: é o efeito da volatilidade média.",
+      "Se um bônus vier, acompanhe até o fim."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Depois desse teste, você já sabe se o ritmo do jogo combina com você. Com dinheiro real, defina antes quanto vai gastar e pare quando chegar nesse valor."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

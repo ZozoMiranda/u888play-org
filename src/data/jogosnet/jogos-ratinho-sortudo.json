@@ -136,6 +136,28 @@
    ]
   },
   {
+   "h2": "Sua primeira rodada na demo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Abra a demo oficial (o nome em inglês é Lucky Mouse) e faça assim:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Deixe a aposta no valor mais baixo.",
+      "Gire 30 vezes sem pressa e repare na tela pequena, de 3 colunas e 4 linhas.",
+      "Quando o ratinho aparecer, veja os curingas que ele deixa e o número escrito em cada um: é o multiplicador.",
+      "Anote o maior prêmio que viu."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Se o ratinho não aparecer nesses 30 giros, tudo bem: ele surge por sorteio. Não existe horário em que ele aparece mais. Como o jogo não tem rodadas grátis, essa visita do ratinho é o momento mais esperado."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

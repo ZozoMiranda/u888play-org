@@ -120,6 +120,21 @@
    ]
   },
   {
+   "h2": "Glossário rápido",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Tigrinho: apelido do Fortune Tiger.",
+      "Respin: giro extra em que alguns símbolos ficam presos na tela.",
+      "Símbolo de prêmio: no Fortune Rabbit, símbolo que já mostra um valor em dinheiro.",
+      "Linha de pagamento: caminho onde os símbolos precisam se alinhar. O tigre tem 5; o coelho, 10.",
+      "Volatilidade média: prêmios com frequência razoável, sem grandes extremos."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

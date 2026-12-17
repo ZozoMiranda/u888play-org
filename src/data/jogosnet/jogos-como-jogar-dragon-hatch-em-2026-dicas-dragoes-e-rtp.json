@@ -118,6 +118,21 @@
    ]
   },
   {
+   "h2": "Glossário rápido",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Cluster (grupo): símbolos iguais encostados, na horizontal ou vertical.",
+      "Barra de coleta: contador acima da grade que acorda os dragões.",
+      "Naipes: os símbolos de menor valor (ouros, paus, copas e espadas).",
+      "Wild: curinga que completa grupos.",
+      "Rainha Dragão: o efeito mais forte, com 70 símbolos no mesmo giro."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

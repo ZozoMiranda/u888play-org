@@ -171,6 +171,25 @@
    ]
   },
   {
+   "h2": "Roteiro de teste na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Na demo da PG Soft, observe as molduras douradas nos rolos centrais.",
+      "Em 100 giros, conte quantas viraram Wild depois de participar de uma vitória.",
+      "Acompanhe o multiplicador do jogo base: ele sobe a cada cascata e volta a 1x no giro seguinte.",
+      "Se vierem 3 ou mais Scatters, observe que no bônus o multiplicador acumula.",
+      "Anote o maior prêmio."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "O teste deixa clara a diferença entre jogo base e bônus, que é o centro do Wild Bandito."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

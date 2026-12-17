@@ -145,6 +145,25 @@
    ]
   },
   {
+   "h2": "Sua primeira rodada na demo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Abra a demo da PG Soft e deixe a aposta no mínimo.",
+      "Repare na tela: 3 símbolos nas colunas dos lados e 4 no meio.",
+      "Gire 30 vezes e veja como os prêmios saem nas 10 linhas.",
+      "Se o recurso especial começar, conte os símbolos de prêmio: com 5 ou mais ao mesmo tempo, os valores são somados.",
+      "Anote o que achou fácil e o que achou confuso."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Se o recurso não aparecer, é normal: ele vem por sorteio. O teste serve para entender o jogo antes de usar dinheiro de verdade."
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {

@@ -155,6 +155,21 @@
    ]
   },
   {
+   "h2": "Erros comuns no Zeus vs Hades",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Trocar para Hades depois de uma sequência ruim, achando que o outro lado \"vai pagar\". Cada giro é independente do modo anterior.",
+      "Usar a mesma aposta nos dois modos. Hades pede aposta menor, cerca de 1/250 do limite.",
+      "Comprar o bônus no modo Hades sem perceber que custa o dobro (150x).",
+      "Esquecer que o Scatter precisa aparecer nos rolos 1, 3 e 5 para ativar as 10 rodadas grátis.",
+      "Interpretar Wilds expandidos no jogo base como sinal de bônus próximo. Não há relação."
+     ]
+    }
+   ]
+  },
+  {
    "h2": "Perguntas frequentes",
    "blocks": [
     {
