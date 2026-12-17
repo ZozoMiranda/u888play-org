@@ -1,4 +1,4 @@
-// Páginas de apoio. Texto curto é publicado com noindex automático (pós-build) até passar de 700 palavras.
+// Páginas de apoio. Regra da rede: todas indexadas.
 export const CONTA = {
   cadastro: {
     title: 'Cadastro na U888: Como Criar Conta em 5 Passos', h1: 'Como criar conta na U888 em 5 passos',
@@ -89,7 +89,10 @@ export const COMUNS = {
     secoes: [
       ['O que é este site', ['Este é um site editorial independente sobre a U888 Brasil. Explicamos cadastro, depósito, saque, bônus e jogos com linguagem direta, para que o leitor decida com informação.']],
       ['Relação comercial', ['Alguns links levam à U888 e podem gerar comissão. Esses links são marcados como patrocinados. A comissão não muda o que escrevemos sobre regras, riscos e limites.']],
-      ['Imagens e jogos', ['Personagens e jogos © Hacksaw Gaming. A arte de referência é usada para fins editoriais e informativos. As demos são carregadas do servidor oficial do estúdio e usam créditos fictícios.']],
+      ['Imagens e jogos', ['Personagens e jogos pertencem aos estúdios (Hacksaw Gaming, PG Soft, Pragmatic Play e outros). A arte de referência é usada para fins editoriais e informativos. As demos são carregadas do servidor oficial do estúdio e usam créditos fictícios.']],
+      ['Como o conteúdo é produzido', ['Cada página nasce de uma pauta, passa por redação, revisão de dados e revisão de linguagem antes de ser publicada. Conferimos RTP, volatilidade e regras na fonte oficial do estúdio e testamos o jogo na demo. Termos como "horário pagante" só aparecem para explicar por que não existem.']],
+      ['O que não fazemos', ['Não prometemos ganhos, não vendemos sinais, robôs ou estratégias milagrosas e não incentivamos apostas para recuperar perdas. Também não publicamos conteúdo para menores de 18 anos. Jogo é entretenimento pago, e o site existe para que essa escolha seja feita com informação.']],
+      ['Correções', ['Se você encontrou um dado desatualizado, um erro de regra ou um problema em alguma demo, avise pelo canal da U888 Brasil indicado nos links do site. Corrigimos e atualizamos a data de revisão da página.']],
     ],
   },
   metodologia: {
@@ -99,16 +102,34 @@ export const COMUNS = {
       ['Fontes', ['RTP, volatilidade, grade e ganho máximo vêm das informações publicadas pelo estúdio no painel do jogo. Quando um dado não é publicado, a ficha mostra "Não publicado". Não estimamos números.']],
       ['Critérios', ['Avaliamos direção de arte, animações, trilha sonora, interface no celular, recursos de bônus, RTP, volatilidade e estúdio desenvolvedor. Cada análise inclui a demo oficial, para que o leitor confira o que lê.']],
       ['Atualização', ['Os dados são revisados quando o estúdio publica nova versão do jogo. A data da revisão aparece em cada página.']],
+      ['Como testamos na demo', ['Jogamos a demo oficial por várias sessões curtas, observando ritmo de giros, frequência de recursos, legibilidade da interface no celular e clareza da tabela de pagamentos. A demo mostra como o jogo funciona, mas não prevê resultados: cada giro é independente e definido por gerador de números aleatórios certificado.']],
+      ['RTP e volatilidade, sem exagero', ['RTP é uma média teórica calculada em milhões de giros, não um valor que volta para cada jogador. Volatilidade descreve o padrão de pagamento: alta significa prêmios mais raros e maiores, baixa significa prêmios menores e mais frequentes. Explicamos os dois para ajudar na escolha do jogo e no controle do orçamento, nunca como promessa.']],
+      ['O que fica fora da análise', ['Não avaliamos "horários pagantes", "jogos quentes" ou sinais de grupos, porque o resultado de slots não depende de horário nem de giros anteriores. Também não publicamos estratégias que prometem lucro. Quando um mito é comum, dedicamos uma seção para explicar por que ele não funciona.']],
     ],
   },
   termos: {
-    title: 'Termos e Condições', h1: 'Termos e condições', noindex: true,
-    description: 'Termos e condições de uso deste site informativo. Conteúdo para maiores de 18 anos.',
-    secoes: [['Texto em revisão', ['O texto jurídico completo destes termos está em revisão e será publicado em breve. Enquanto isso, valem as regras gerais: o conteúdo é informativo, destinado a maiores de 18 anos, e não garante ganhos.']]],
+    title: 'Termos e Condições', h1: 'Termos e condições',
+    description: 'Termos de uso deste site informativo sobre jogos da U888 Brasil: público 18+, natureza do conteúdo, links patrocinados, demos e limites de responsabilidade.',
+    secoes: [
+      ['Aceite e público', ['Ao navegar por este site você concorda com estes termos. O conteúdo é destinado exclusivamente a maiores de 18 anos. Se você tem menos de 18 anos, não use o site nem os links para operadoras de apostas.']],
+      ['Natureza do conteúdo', ['Este é um site editorial e informativo. Explicamos como funcionam jogos, bônus, cadastro, depósito e saque, mas não operamos apostas, não recebemos depósitos e não pagamos prêmios. Nenhum texto deste site é promessa de ganho, recomendação de investimento ou garantia de resultado. Jogos de cassino têm resultado aleatório, definido por gerador de números aleatórios certificado.']],
+      ['Links patrocinados', ['Alguns links levam à U888 Brasil e podem gerar comissão para quem mantém o site. Esses links são identificados como patrocinados. A relação comercial não muda as informações sobre regras, riscos e limites publicadas aqui.']],
+      ['Demos de jogos', ['As demos exibidas são as versões oficiais de demonstração dos estúdios, carregadas dos servidores deles, com créditos fictícios e sem valor monetário. O desempenho em uma demo não indica o desempenho com dinheiro real. Disponibilidade, aparência e regras das demos dependem dos estúdios e podem mudar sem aviso.']],
+      ['Exatidão das informações', ['Dados como RTP, volatilidade e ganho máximo vêm das fontes oficiais dos estúdios e são revisados periodicamente. Mesmo assim, versões e regras podem mudar. Antes de jogar com dinheiro real, confira as informações no próprio jogo e nos termos da operadora.']],
+      ['Propriedade intelectual', ['Nomes, logos, personagens e artes de jogos pertencem aos respectivos estúdios e operadoras e aparecem aqui apenas para identificação e fins informativos. Os textos deste site não podem ser copiados sem autorização.']],
+      ['Responsabilidade e contato', ['Não nos responsabilizamos por decisões tomadas com base no conteúdo, nem por serviços de terceiros acessados pelos links. Se encontrar um erro, informação desatualizada ou conteúdo inadequado, use os canais indicados na página Sobre. Estes termos podem ser atualizados, e a versão publicada aqui é a que vale.']],
+    ],
   },
   privacidade: {
-    title: 'Política de Privacidade', h1: 'Política de privacidade', noindex: true,
-    description: 'Como este site trata dados de navegação. Conteúdo para maiores de 18 anos.',
-    secoes: [['Texto em revisão', ['A política de privacidade completa está em revisão e será publicada em breve. Este site não pede cadastro e não coleta dados pessoais em formulários. As demos de jogos são carregadas do servidor do estúdio, que tem política própria.']]],
+    title: 'Política de Privacidade', h1: 'Política de privacidade',
+    description: 'Como este site trata dados de navegação: sem cadastro, uso de Google Analytics, cookies, demos de terceiros e seus direitos pela LGPD. Conteúdo 18+.',
+    secoes: [
+      ['Resumo', ['Este site não tem cadastro, não pede nome, CPF, e-mail ou dados bancários e não tem formulários que coletem dados pessoais. Os únicos dados tratados são dados de navegação, usados para medir audiência e melhorar o conteúdo.']],
+      ['Dados de navegação e Google Analytics', ['Usamos o Google Analytics 4 para contar visitas, páginas vistas, tempo de leitura, cliques em demos e cliques em links patrocinados. Essas informações são agregadas e não identificam você pessoalmente. O Google pode usar cookies e identificadores do navegador para gerar essas estatísticas, conforme a política de privacidade do próprio Google.']],
+      ['Cookies', ['Cookies são pequenos arquivos guardados pelo navegador. Aqui eles servem apenas para estatísticas de audiência. Você pode bloquear ou apagar cookies nas configurações do navegador; o site continua funcionando normalmente sem eles.']],
+      ['Demos e links de terceiros', ['As demos de jogos são carregadas dos servidores dos estúdios, e os links patrocinados levam ao site da operadora. Ao interagir com esses conteúdos, valem as políticas de privacidade desses terceiros, que não controlamos.']],
+      ['Seus direitos (LGPD)', ['Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir informações sobre o tratamento de dados, correção ou exclusão. Como não coletamos dados pessoais identificáveis, na prática o controle está no seu navegador: modo anônimo, bloqueio de cookies e extensões de privacidade reduzem a coleta de estatísticas.']],
+      ['Menores de idade e atualizações', ['O site é destinado a maiores de 18 anos e não coleta dados de menores de forma intencional. Esta política pode ser atualizada quando mudarmos ferramentas de medição; a versão publicada nesta página é a que vale.']],
+    ],
   },
 };
