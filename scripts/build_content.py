@@ -37,6 +37,8 @@ HEADER_WORDS = {w.lower() for w in ['Slot', 'Jogo', 'Desenvolvedora', 'Provedor'
     'Multiplicador Máximo', 'Tema', 'Perfil Recomendado', 'Detalhe', 'Detalhes', 'Característica', 'Símbolo', 'Pagamento',
     'Aspecto', 'Critério', 'Grade', 'Ganho Máximo', 'Recurso', 'Valor']}
 
+ALT = re.compile(r'^\[?\s*(alt[ -]?text|texto alternativo)\s*[:\]\-–]*\s*', re.I)
+
 def is_short(l):
     return len(l) < 60 and not re.match(r'^(H\d|META|\[Alt|\d+\.\s|\*|•|∘)', l) and not l.rstrip().endswith(('.', ':', '?'))
 
@@ -53,10 +55,12 @@ def parse(txt):
             elif k == 'H1': meta['h1'] = v.rstrip('.')
             else: blocks.append({'t': k.lower(), 'x': v.rstrip('.')})
             i += 1; continue
-        if l.upper() == 'STORYTELLING' and i + 1 < len(L):
+        if re.fullmatch(r'STORYTELL(ER|ING)', l.upper().strip()) and i + 1 < len(L):
             blocks.append({'t': 'h2', 'x': 'Crônica: ' + clean(L[i + 1]).rstrip('.'), 'story': True}); i += 2; continue
-        if l.startswith('[Alt Text'):
+        if re.fullmatch(r'[-_—=]{5,}', l.strip()):
             i += 1; continue
+        if ALT.match(l):  # alt text (amarelo no doc): não vai no corpo, vai na imagem
+            meta.setdefault('alts', []).append(ALT.sub('', l).strip(' ]')); i += 1; continue
         if is_short(l) and i + 3 < len(L) and all(is_short(x) for x in L[i:i + 4]):
             j = i
             while j < len(L) and is_short(L[j]): j += 1

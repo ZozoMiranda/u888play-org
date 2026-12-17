@@ -1,4 +1,4 @@
-// Pós-build: noindex automático < 700 palavras, sitemap, robots, IndexNow key e auditoria de aceite (seção 14/15).
+// Pós-build: regra da rede = TODAS as páginas indexadas (só a 404 fica fora). Páginas < 700 palavras só geram aviso. sitemap, robots, IndexNow key e auditoria de aceite (seção 14/15).
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { SITES } from '../src/lib/sites.mjs';
@@ -19,9 +19,9 @@ for (const f of files) {
   const words = strip(main).split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
   const is404 = rel.startsWith('/404');
   let noindex = /name="robots" content="noindex/.test(h);
-  if (!noindex && !is404 && words < MIN) {
-    h = h.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex, follow">');
-    noindex = true; writeFileSync(f, h);
+  if (!is404 && noindex) throw new Error(`Regra: toda página indexada. ${rel} está com noindex.`);
+  if (!is404 && words < MIN) {
+    console.warn(`AVISO: ${rel} tem ${words} palavras (< ${MIN}). Página fica indexada; vale reforçar o texto.`);
   }
   // auditoria
   const title = (h.match(/<title>([^<]*)<\/title>/) || [, ''])[1];
