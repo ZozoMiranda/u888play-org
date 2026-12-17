@@ -1,1 +1,1 @@
-{"buildCommand": "npm run build:play", "outputDirectory": "dist/play", "installCommand": "npm ci", "trailingSlash": true, "git": {"deploymentEnabled": false}}
+{"buildCommand":"npm run build:play","outputDirectory":"dist/play","installCommand":"npm ci","trailingSlash":true}
