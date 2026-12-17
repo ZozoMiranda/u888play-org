@@ -5,6 +5,9 @@ import { SITE, jogos, editorial, isGuia } from '../lib/site.js';
 import { crumbLd, itemListLd } from '../lib/schema.js';
 import DemoCatalogo from './DemoCatalogo.astro';
 import { extras } from '../lib/catalogo.js';
+import { jogosNet, href } from '../lib/jogosnet.js';
+const hrefDemo = Object.fromEntries(jogosNet.filter((p) => p.demo).map((p) => [p.demo, href(p)]));
+const extrasL = extras.map((d) => ({ ...d, href: hrefDemo[d.slug] }));
 const base = SITE.jogosBase;
 const crumbs = [['Início', '/'], [SITE.jogosLabel, base]];
 const title = isGuia ? 'Slots da Hacksaw com Demo Grátis: Catálogo | Guia U888' : 'Catálogo de Slots por Arte e Design | Mundo U888';
@@ -30,6 +33,6 @@ const intro = isGuia
         <img src={`/img/jogos/${j.slug}.webp`} alt={`${j.nome}, slot online da ${j.estudio}`} width="1000" height="1000" loading="lazy">
         <div><h2>{j.nome}</h2><p class="mono">RTP {j.rtp} · {j.volatilidade} · {j.ganhoMax}</p><p>{resumo(j)}</p></div></a>)}
     </div>
-    <div style="padding-bottom:80px"><DemoCatalogo itens={extras} id="mais-demos" titulo="Outros estúdios: demos grátis" intro="Além da Hacksaw, estas demos oficiais de PG Soft e Pragmatic Play rodam aqui mesmo, com créditos fictícios." /></div>
+    <div style="padding-bottom:80px"><DemoCatalogo itens={extrasL} id="mais-demos" titulo="Outros estúdios: demos grátis" intro="Além da Hacksaw, estas demos oficiais de PG Soft e Pragmatic Play rodam aqui mesmo, com créditos fictícios." /></div>
   </div>
 </Layout>

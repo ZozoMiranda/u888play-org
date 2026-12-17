@@ -3,6 +3,9 @@ import Layout from './Layout.astro';
 import GameCard from './GameCard.astro';
 import DemoCatalogo from './DemoCatalogo.astro';
 import { extras } from '../lib/catalogo.js';
+import { jogosNet, href } from '../lib/jogosnet.js';
+const hrefDemo = Object.fromEntries(jogosNet.filter((p) => p.demo).map((p) => [p.demo, href(p)]));
+const extrasL = extras.map((d) => ({ ...d, href: hrefDemo[d.slug] }));
 import Faq from './Faq.astro';
 import { jogos, editorial, AFF, contaUrl } from '../lib/site.js';
 import { faqLd, howToLd, itemListLd } from '../lib/schema.js';
@@ -80,7 +83,7 @@ const schema = [itemListLd(jogos), howToLd('Como começar na U888 Brasil', 'PT15
       <p>Cada bloco traz a leitura visual do jogo e, em seguida, os números oficiais. A demo abre em tela cheia, sem cadastro.</p></div>
     <div class="games">{jogos.map((j, i) => <GameCard j={j} paras={editorial[j.slug].B} idx={i} />)}</div>
     <p style="margin-top:28px;color:var(--muted);font-size:14px">RTP padrão informado pelo estúdio. Demo carregada do servidor oficial da Hacksaw Gaming.</p>
-      <div style="margin-top:48px"><DemoCatalogo itens={extras} id="mais-demos" titulo="Mais demos grátis: PG Soft e Pragmatic Play" intro="Seis slots de PG Soft e Pragmatic Play com estilos visuais bem diferentes da Hacksaw: do 3D fofo de Fortune Rabbit ao Olimpo de Gates of Olympus. Demo oficial, créditos fictícios." /></div>
+      <div style="margin-top:48px"><DemoCatalogo itens={extrasL} id="mais-demos" titulo="Mais demos grátis: PG Soft e Pragmatic Play" intro="Seis slots de PG Soft e Pragmatic Play com estilos visuais bem diferentes da Hacksaw: do 3D fofo de Fortune Rabbit ao Olimpo de Gates of Olympus. Demo oficial, créditos fictícios." /></div>
   </div></section>
 
   <section class="final"><div class="wrap"><div class="box">

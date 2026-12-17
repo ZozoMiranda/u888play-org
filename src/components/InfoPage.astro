@@ -4,10 +4,10 @@ import Crumbs from './Crumbs.astro';
 import { SITE, AFF, jogos } from '../lib/site.js';
 import { crumbLd, howToLd } from '../lib/schema.js';
 import { CADASTRO, SAQUE } from '../data/steps.js';
-import { internas, nomeCurto } from '../lib/jogosnet.js';
+import { internas, nomeCurto, href } from '../lib/jogosnet.js';
 const isJ = SITE.fam === 'jogos';
 const { slug, p: p0 } = Astro.props;
-const JS = { sobre: [['O que é este site', ['Este é um site editorial independente sobre jogos disponíveis na U888 Brasil. Explicamos como cada jogo funciona, com linguagem direta e demo grátis, para que o leitor decida com informação.']], ['Relação comercial', ['Alguns links levam à U888 e podem gerar comissão. Esses links são marcados como patrocinados. A comissão não muda o que escrevemos sobre regras, riscos e limites.']], ['Jogos e demos', ['Jogos e marcas pertencem aos respectivos estúdios, como PG Soft, Pragmatic Play, Hacksaw Gaming e Spribe. As demos são carregadas dos servidores de demonstração dos estúdios e usam créditos fictícios. Resultado na demo não indica resultado com dinheiro real.']]] };
+const JS = { sobre: [['O que é este site', ['Este é um site editorial independente sobre jogos disponíveis na U888 Brasil. Explicamos como cada jogo funciona, com linguagem direta e demo grátis, para que o leitor decida com informação.']], ['Relação comercial', ['Alguns links levam à U888 e podem gerar comissão. Esses links são marcados como patrocinados. A comissão não muda o que escrevemos sobre regras, riscos e limites.']], ['Jogos e demos', ['Jogos e marcas pertencem aos respectivos estúdios, como PG Soft, Pragmatic Play, Hacksaw Gaming e Spribe. As demos são carregadas dos servidores de demonstração dos estúdios e usam créditos fictícios. Resultado na demo não indica resultado com dinheiro real.']], ['Como o conteúdo é produzido', ['Cada página passa por pauta, redação, revisão de dados e revisão de linguagem. RTP, volatilidade e regras são conferidos na fonte oficial do estúdio, e o jogo é testado na demo antes da publicação. Termos como "horário pagante" só aparecem para explicar por que não existem.']], ['O que não fazemos', ['Não prometemos ganhos, não vendemos sinais, robôs ou estratégias milagrosas e não incentivamos apostas para recuperar perdas. O conteúdo é para maiores de 18 anos. Jogo é entretenimento pago, e o site existe para que essa escolha seja feita com informação.']], ['Correções', ['Se encontrar um dado desatualizado, uma regra errada ou uma demo que não abre, avise pelos canais da U888 Brasil. Corrigimos e atualizamos a data de revisão da página.']]] };
 const p = isJ && JS[slug] ? { ...p0, secoes: JS[slug] } : p0;
 const path = `/${slug}/`;
 const crumbs = [['Início', '/'], [p.h1.split(':')[0], path]];
@@ -35,7 +35,7 @@ const isList = (arr) => arr.length > 2 && arr.every((x) => x.length < 140);
         <div class="card"><h2>Guia</h2><ul>
           {SITE.id === 'guia' && <><li><a class="lk" href="/cadastro/">Cadastro passo a passo</a></li><li><a class="lk" href="/deposito/">Como depositar</a></li><li><a class="lk" href="/saque-pix/">Como sacar via PIX</a></li><li><a class="lk" href="/bonus/">Regras de bônus</a></li></>}
           <li><a class="lk" href="/jogo-responsavel/">Jogo responsável</a></li>{!isJ && <li><a class="lk" href={SITE.jogosBase}>Catálogo de slots</a></li>}</ul></div>
-        <div class="card"><h2>Demos grátis</h2><ul>{isJ ? internas.filter((x) => x.demo).map((x) => <li><a class="lk" href={`/${x.slug}/`}>{nomeCurto(x)}</a></li>) : jogos.slice(0, 4).map((j) => <li><a class="lk" href={`${SITE.jogosBase}${j.slug}/`}>{j.nome}</a></li>)}</ul></div>
+        <div class="card"><h2>Demos grátis</h2><ul>{isJ ? internas.filter((x) => x.demo).map((x) => <li><a class="lk" href={href(x)}>{nomeCurto(x)}</a></li>) : jogos.slice(0, 4).map((j) => <li><a class="lk" href={`${SITE.jogosBase}${j.slug}/`}>{j.nome}</a></li>)}</ul></div>
       </aside>
     </div>
   </div>

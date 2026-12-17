@@ -1,6 +1,6 @@
 ---
 import { SITE, jogos, isGuia, contaUrl } from '../lib/site.js';
-import { internas, nomeCurto, homeLabel } from '../lib/jogosnet.js';
+import { internas, nomeCurto, homeLabel, href } from '../lib/jogosnet.js';
 const isJ = SITE.fam === 'jogos';
 const base = SITE.jogosBase;
 ---
@@ -10,7 +10,7 @@ const base = SITE.jogosBase;
       <a href="/" aria-label={`${SITE.nome} — início`}><img src="/brand/u888-logo-dark.webp" alt="U888" width="556" height="99" loading="lazy" style="height:30px;width:auto"></a>
       <p class="note">Conteúdo independente sobre a U888. Informativo, sem garantia de ganhos. Proibido para menores de 18 anos.</p>
     </div>
-    {isJ ? <div><h4>Guias</h4><ul><li><a href="/">{homeLabel()}</a></li>{internas.map((x) => <li><a href={`/${x.slug}/`}>{nomeCurto(x)}</a></li>)}</ul></div> : <>
+    {isJ ? <div><h4>Guias</h4><ul><li><a href="/">{homeLabel()}</a></li>{internas.map((x) => <li><a href={href(x)}>{nomeCurto(x)}</a></li>)}</ul></div> : <>
     <div><h4>{isGuia ? 'Guia' : 'Conta'}</h4><ul>
       <li><a href={contaUrl('/cadastro/')}>Cadastro</a></li><li><a href={contaUrl('/deposito/')}>Depósito</a></li>
       <li><a href={contaUrl('/saque-pix/')}>Saque via PIX</a></li><li><a href={contaUrl('/bonus/')}>Regras de bônus</a></li></ul></div>

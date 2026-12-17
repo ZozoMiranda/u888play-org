@@ -5,26 +5,26 @@ import Blocks from './Blocks.astro';
 import Faq from './Faq.astro';
 import { SITE, AFF } from '../lib/site.js';
 import { crumbLd, faqLd } from '../lib/schema.js';
-import { jogosNet, faqDe, semFaq, ficha, nomeCurto, homeLabel } from '../lib/jogosnet.js';
-import extra from '../data/demos-extra.json';
+import { jogosNet, faqDe, semFaq, ficha, nomeCurto, homeLabel, href } from '../lib/jogosnet.js';
+import { todos as extra } from '../lib/catalogo.js';
 const { p } = Astro.props;
-const path = `/${p.slug}/`;
+const path = href(p);
 const h1 = p.meta.h1;
 const nome = nomeCurto(p);
-const crumbs = [['Início', '/'], [nome, path]];
+const crumbs = SITE.fam === 'jogos' ? [['Início', '/'], [nome, path]] : [['Início', '/'], p.tipo === 'jogo' ? [SITE.jogosLabel, SITE.jogosBase] : [SITE.artigosLabel, SITE.artigosBase], [nome, path]];
 let title = p.meta.title;
 if (title.length > 60) title = title.slice(0, 57).replace(/\s+\S*$/, '') + '…';
 const faq = faqDe(p);
 const f = ficha(p);
 const demo = extra.find((d) => d.slug === p.demo);
 const schema = [crumbLd(crumbs), { '@type': 'Article', headline: h1, inLanguage: 'pt-BR', author: { '@type': 'Organization', name: SITE.nome }, publisher: { '@id': SITE.url + '/#org' }, dateModified: '2026-12-16' }];
-if (demo) schema.push({ '@type': 'VideoGame', name: demo.nome, url: SITE.url + path, image: SITE.url + `/img/jogos/${p.slug}.webp`, genre: 'Slot online', gamePlatform: ['Web', 'Mobile'], publisher: { '@type': 'Organization', name: demo.estudio }, inLanguage: 'pt-BR' });
+if (demo) schema.push({ '@type': 'VideoGame', name: demo.nome, url: SITE.url + path, image: SITE.url + `/img/jogos/${demo.slug}.webp`, genre: 'Slot online', gamePlatform: ['Web', 'Mobile'], publisher: { '@type': 'Organization', name: demo.estudio }, inLanguage: 'pt-BR' });
 if (faq.length) schema.push(faqLd(faq));
 const pick = (...k) => k.map((x) => f[x]).find(Boolean);
 const spec = demo ? [['RTP', pick('RTP', 'RTP teórico')], ['Volatilidade', pick('Volatilidade')], ['Grade', pick('Layout', 'Grade', 'Formato')], ['Ganho máx.', pick('Ganho Máximo', 'Ganho máximo', 'Multiplicador máximo')]].filter(([, v]) => v) : [];
 const outros = jogosNet.filter((x) => x.slug !== p.slug);
 ---
-<Layout title={title} description={(p.meta.description || '').slice(0, 155)} path={path} schema={schema} demos={!!demo} og={demo ? `/img/jogos/${p.slug}-wide.webp` : p.og}>
+<Layout title={title} description={(p.meta.description || '').slice(0, 155)} path={path} schema={schema} demos={!!demo} og={demo ? `/img/jogos/${demo.slug}-wide.webp` : p.og}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style={demo ? undefined : 'grid-template-columns:1fr'}>
@@ -39,8 +39,8 @@ const outros = jogosNet.filter((x) => x.slug !== p.slug);
         </div>}
       </div>
       {demo && <div class="stage" style="--glow:#F2B33D;max-width:440px;justify-self:end;width:100%">
-        <img class="bgl" src={`/img/jogos/${p.slug}.webp`} alt="" width="1000" height="1000" aria-hidden="true">
-        <img class="fg" src={`/img/jogos/${p.slug}.webp`} alt={`${demo.nome}, slot online da ${demo.estudio}`} width="1000" height="1000" fetchpriority="high">
+        <img class="bgl" src={`/img/jogos/${demo.slug}.webp`} alt="" width="1000" height="1000" aria-hidden="true">
+        <img class="fg" src={`/img/jogos/${demo.slug}.webp`} alt={p.meta.alts?.[0] || `${demo.nome}, slot online da ${demo.estudio}`} width="1000" height="1000" fetchpriority="high">
         <span class="light" aria-hidden="true"></span>
         <span class="tag">Arte oficial © {demo.estudio}</span>
       </div>}
@@ -52,8 +52,8 @@ const outros = jogosNet.filter((x) => x.slug !== p.slug);
         {demo && <p style="margin-top:28px"><button class="btn demo-b" type="button" data-demo={demo.slug}>Abrir a demo de {demo.nome}</button></p>}
       </div>
       <aside class="aside">
-        <div class="card"><h2>Demos grátis</h2><ul>{jogosNet.map((x) => <li><a class="lk" href={`/${x.slug}/`}>{nomeCurto(x)}</a></li>)}<li><a class="lk" href="/#demos">Todas as demos</a></li></ul></div>
-        <div class="card"><h2>Guias</h2><ul><li><a class="lk" href="/">{homeLabel()}</a></li>{outros.filter((x) => x.tipo === 'artigo').map((x) => <li><a class="lk" href={`/${x.slug}/`}>{nomeCurto(x)}</a></li>)}<li><a class="lk" href="/jogo-responsavel/">Jogo responsável</a></li></ul></div>
+        <div class="card"><h2>Demos grátis</h2><ul>{jogosNet.map((x) => <li><a class="lk" href={href(x)}>{nomeCurto(x)}</a></li>)}<li><a class="lk" href={SITE.fam === 'jogos' ? '/#demos' : SITE.jogosBase}>Todas as demos</a></li></ul></div>
+        <div class="card"><h2>Guias</h2><ul><li><a class="lk" href="/">{homeLabel()}</a></li>{outros.filter((x) => x.tipo === 'artigo').map((x) => <li><a class="lk" href={href(x)}>{nomeCurto(x)}</a></li>)}<li><a class="lk" href="/jogo-responsavel/">Jogo responsável</a></li></ul></div>
       </aside>
     </div>
   </div>

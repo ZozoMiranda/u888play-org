@@ -4,17 +4,17 @@ import Blocks from './Blocks.astro';
 import Faq from './Faq.astro';
 import { SITE, AFF } from '../lib/site.js';
 import { faqLd } from '../lib/schema.js';
-import { home, internas, jogosNet, faqDe, semFaq, ficha, nomeCurto } from '../lib/jogosnet.js';
+import { home, internas, jogosNet, faqDe, semFaq, ficha, nomeCurto, href } from '../lib/jogosnet.js';
 import DemoCatalogo from './DemoCatalogo.astro';
 import { todos } from '../lib/catalogo.js';
 const faq = faqDe(home);
 const secoes = semFaq(home);
 const schema = [
   { '@type': 'Article', headline: home.meta.h1, inLanguage: 'pt-BR', author: { '@type': 'Organization', name: SITE.nome }, publisher: { '@id': SITE.url + '/#org' }, dateModified: '2026-12-16' },
-  { '@type': 'ItemList', name: 'Guias de jogos', itemListElement: internas.map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE.url}/${j.slug}/`, name: nomeCurto(j) })) },
+  { '@type': 'ItemList', name: 'Guias de jogos', itemListElement: internas.map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE.url + href(j), name: nomeCurto(j) })) },
 ];
 if (faq.length) schema.push(faqLd(faq));
-const proprias = [...(home.demo ? [[home.demo, '/']] : []), ...jogosNet.filter((j) => j.demo).map((j) => [j.demo, `/${j.slug}/`])];
+const proprias = [...(home.demo ? [[home.demo, '/']] : []), ...jogosNet.filter((j) => j.demo).map((j) => [j.demo, href(j)])];
 const hrefDe = Object.fromEntries(proprias);
 const itens = [...proprias.map(([s]) => todos.find((d) => d.slug === s)), ...todos.filter((d) => !hrefDe[d.slug])].filter(Boolean).map((d) => ({ ...d, href: hrefDe[d.slug] }));
 const demoHome = home.demo && todos.find((d) => d.slug === home.demo);
@@ -42,7 +42,7 @@ const h1 = SITE.heroH1 || (h1b.length ? `${h1a}: <em>${h1b.join(':').trim()}</em
         <p style="margin-top:32px"><a class="btn" href={AFF} rel="sponsored nofollow noopener" target="_blank">Criar conta na U888</a></p>
       </div>
       <aside class="aside">
-        <div class="card"><h2>Guias de jogos</h2><ul>{internas.map((x) => <li><a class="lk" href={`/${x.slug}/`}>{nomeCurto(x)}</a></li>)}</ul></div>
+        <div class="card"><h2>Guias de jogos</h2><ul>{internas.map((x) => <li><a class="lk" href={href(x)}>{nomeCurto(x)}</a></li>)}</ul></div>
         <div class="card"><h2>Antes de jogar</h2><ul><li><a class="lk" href="/jogo-responsavel/">Jogo responsável</a></li><li><a class="lk" href="/metodologia/">Como escrevemos</a></li></ul></div>
       </aside>
     </div>

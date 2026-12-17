@@ -2,6 +2,7 @@
 import Layout from './Layout.astro';
 import Crumbs from './Crumbs.astro';
 import { crumbLd } from '../lib/schema.js';
+import { jogosArt, href } from '../lib/jogosnet.js';
 const { arts } = Astro.props;
 const crumbs = [['Início', '/'], ['Design', '/design/']];
 ---
@@ -18,6 +19,6 @@ const crumbs = [['Início', '/'], ['Design', '/design/']];
       <p>Dois jogos com o mesmo RTP podem entregar experiências muito diferentes. A volatilidade e o formato dos bônus pesam mais na sensação de jogo do que o percentual de retorno, que só se aproxima do valor teórico ao longo de um número enorme de rodadas.</p>
       <p>Por fim, teste. Quase todo jogo citado aqui tem versão demo, e dez minutos com créditos fictícios dizem mais sobre o ritmo de um slot do que qualquer tabela. Se quiser começar por títulos com demo embutida, veja o <a href="/slots/">catálogo de slots por design</a>, com oito jogos da Hacksaw Gaming analisados pela arte, pelo som e pela animação.</p>
       <p>Todos os textos são para maiores de 18 anos e não garantem ganhos. Jogue com limites.</p></div>
-    <div class="list" style="padding:20px 0 80px">{arts.map((a) => <a href={`/design/${a.slug}/`}><h2>{(a.meta.h1 || a.titulo).replace(/!/g, '')}</h2><p>{a.meta.description}</p></a>)}</div>
+    <div class="list" style="padding:20px 0 80px">{arts.map((a) => <a href={`/design/${a.slug}/`}><h2>{(a.meta.h1 || a.titulo).replace(/!/g, '')}</h2><p>{a.meta.description}</p></a>)}{jogosArt.map((a) => <a href={href(a)}><h2>{a.meta.h1}</h2><p>{a.meta.description}</p></a>)}</div>
   </div>
 </Layout>
