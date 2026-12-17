@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import GameCard from './GameCard.astro';
 import DemoCatalogo from './DemoCatalogo.astro';
 import { extras } from '../lib/catalogo.js';
@@ -41,11 +42,11 @@ const artigos = idx.filter((a) => a.tipo === 'artigo').slice(0, 4);
 const schema = [itemListLd(jogos), howToLd('Como começar na U888 Brasil', 'PT15M', comecar), faqLd(faq)];
 ---
 <Layout title="U888 Brasil: Slots Online com Gráficos e Design Incríveis" description="Guia da U888 Brasil para escolher slots online por gráficos, som e animação, com dicas de jogo responsável e respostas às dúvidas mais comuns. 18+." path="/" schema={schema} demos>
-  <link slot="head" rel="preload" as="image" href="/img/hero-mundo.webp" fetchpriority="high">
+  <link slot="head" rel="preload" as="image" href="/img/hero-mundo.webp" imagesrcset="/img/hero-mundo-800.webp 800w, /img/hero-mundo.webp 1400w" imagesizes="(max-width: 860px) 100vw, 50vw" fetchpriority="high">
 
   <section class="hero">
-    <div class="art"><img src="/img/hero-mundo.webp" alt="Faraó amaldiçoado do slot Cursed Crypt, da Hacksaw Gaming" width="1400" height="985" fetchpriority="high"></div>
-    <div class="wrap">
+    <div class="wrap hero__in">
+      <div class="hero__txt">
       <p class="k">U888 Brasil · guia de slots · 18+</p>
       <h1>Slots Online na U888 Brasil: <em>Gráficos, Som e Design</em> em Destaque</h1>
       <p class="lead">Quem escolhe um caça-níquel costuma começar pelo que vê e ouve: a paleta de cores, a modelagem dos personagens, o ritmo das animações e o som de cada giro.</p>
@@ -53,8 +54,11 @@ const schema = [itemListLd(jogos), howToLd('Como começar na U888 Brasil', 'PT15
         <a class="btn" href={AFF} rel="sponsored nofollow noopener" target="_blank">Criar conta na U888</a>
         <a class="btn ghost" href="#avaliar">Ver o guia de slots</a>
       </div>
+      </div>
+      <figure class="art"><img src="/img/hero-mundo.webp" srcset="/img/hero-mundo-800.webp 800w, /img/hero-mundo.webp 1400w" sizes="(max-width: 860px) 100vw, 50vw" alt="Faraó amaldiçoado do slot Cursed Crypt, da Hacksaw Gaming" width="1400" height="985" fetchpriority="high"></figure>
     </div>
   </section>
+  <Vitrine />
 
   <div class="trust"><div class="wrap"><ul>
     <li><span class="b">18+</span>Conteúdo para maiores</li><li><span class="b">ARTE</span>Análise por direção de arte</li>

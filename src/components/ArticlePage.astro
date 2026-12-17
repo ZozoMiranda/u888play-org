@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import Blocks from './Blocks.astro';
 import { SITE, jogos } from '../lib/site.js';
@@ -13,7 +14,7 @@ if (title.length > 60) title = title.slice(0, 57).replace(/\s+\S*$/, '') + '…'
 const description = (a.meta.description || '').slice(0, 155);
 const secoes = a.secoes.filter((s) => s.blocks.length || s.h2);
 ---
-<Layout title={title} description={description} path={path} schema={[crumbLd(crumbs), { '@type': 'Article', headline: h1, inLanguage: 'pt-BR', author: { '@type': 'Organization', name: SITE.nome }, publisher: { '@id': SITE.url + '/#org' }, dateModified: '2026-12-13' }]}>
+<Layout demos title={title} description={description} path={path} schema={[crumbLd(crumbs), { '@type': 'Article', headline: h1, inLanguage: 'pt-BR', author: { '@type': 'Organization', name: SITE.nome }, publisher: { '@id': SITE.url + '/#org' }, dateModified: '2026-12-13' }]}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style="grid-template-columns:1fr"><div><p class="k">Design · comparativos</p><h1 style="margin-top:14px;max-width:22ch">{h1}</h1></div></header>
@@ -23,4 +24,5 @@ const secoes = a.secoes.filter((s) => s.blocks.length || s.h2);
         <div class="card"><h2>Guia</h2><ul><li><a class="lk" href="/">Como avaliar um slot</a></li><li><a class="lk" href="/jogo-responsavel/">Jogo responsável</a></li></ul></div></aside>
     </div>
   </div>
+  <Vitrine id="mais-demos-u888" titulo="Mais demos grátis na U888" ctx="rodape" eager={false} />
 </Layout>

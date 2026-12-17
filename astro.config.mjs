@@ -10,6 +10,7 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
   compressHTML: true,
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   vite: {
     define: { 'import.meta.env.SITE_ID': JSON.stringify(id) },
     build: { sourcemap: false, assetsInlineLimit: (f) => (/\.(js|ts)$/.test(f) ? true : undefined) },

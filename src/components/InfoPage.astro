@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import { SITE, AFF, jogos } from '../lib/site.js';
 import { EXTRA } from './paginas-site.js';
@@ -19,7 +20,7 @@ const schema = [crumbLd(crumbs)];
 if (steps) schema.push(howToLd(p.h1, slug === 'cadastro' ? 'PT10M' : 'PT5M', steps));
 const isList = (arr) => arr.length > 2 && arr.every((x) => x.length < 140);
 ---
-<Layout title={p.title.length < 30 ? `${p.title} | ${SITE.nome}` : p.title} description={p.description} path={path} schema={schema} noindex={p.noindex}>
+<Layout demos title={p.title.length < 30 ? `${p.title} | ${SITE.nome}` : p.title} description={p.description} path={path} schema={schema} noindex={p.noindex}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style="grid-template-columns:1fr"><div><p class="k">{SITE.nome}</p><h1 style="margin-top:14px">{p.h1}</h1></div></header>
@@ -42,4 +43,5 @@ const isList = (arr) => arr.length > 2 && arr.every((x) => x.length < 140);
       </aside>
     </div>
   </div>
+  <Vitrine id="mais-demos-u888" titulo="Mais demos grátis na U888" ctx="rodape" eager={false} />
 </Layout>

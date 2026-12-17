@@ -1,12 +1,13 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import { crumbLd } from '../lib/schema.js';
 import { jogosArt, href } from '../lib/jogosnet.js';
 const { arts } = Astro.props;
 const crumbs = [['Início', '/'], ['Design', '/design/']];
 ---
-<Layout title="Comparativos e Guias de Slots | Mundo U888" description="Comparativos de slots como Fortune Rabbit vs Fortune Tiger e Zeus vs Hades, guias de wilds e scatters, Megaways e slots de apostas baixas. 18+." path="/design/" schema={[crumbLd(crumbs)]}>
+<Layout demos title="Comparativos e Guias de Slots | Mundo U888" description="Comparativos de slots como Fortune Rabbit vs Fortune Tiger e Zeus vs Hades, guias de wilds e scatters, Megaways e slots de apostas baixas. 18+." path="/design/" schema={[crumbLd(crumbs)]}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style="grid-template-columns:1fr"><div><p class="k">Design · comparativos</p><h1 style="margin:14px 0 18px">Comparativos e guias de slots</h1>
@@ -21,4 +22,5 @@ const crumbs = [['Início', '/'], ['Design', '/design/']];
       <p>Todos os textos são para maiores de 18 anos e não garantem ganhos. Jogue com limites.</p></div>
     <div class="list" style="padding:20px 0 80px">{arts.map((a) => <a href={`/design/${a.slug}/`}><h2>{(a.meta.h1 || a.titulo).replace(/!/g, '')}</h2><p>{a.meta.description}</p></a>)}{jogosArt.map((a) => <a href={href(a)}><h2>{a.meta.h1}</h2><p>{a.meta.description}</p></a>)}</div>
   </div>
+  <Vitrine id="vitrine-u888" titulo="Demos grátis em destaque na U888" ctx="hub" eager={false} />
 </Layout>

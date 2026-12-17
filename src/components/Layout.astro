@@ -1,16 +1,18 @@
 ---
-import '@fontsource/anton/latin-400.css';
-import '@fontsource-variable/inter/wght.css';
-import '@fontsource/jetbrains-mono/latin-500.css';
 import '../styles/global.css';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
 import DemoModal from './DemoModal.astro';
+import Conversao from './Conversao.astro';
+import { readFileSync } from 'node:fs';
 import { SITE, abs } from '../lib/site.js';
 const { title, description, path = '/', schema = [], og = SITE.og, noindex = false, demos = false } = Astro.props;
 const canonical = abs(path);
+// só o arquivo de tokens deste site entra no HTML
+const tokenCss = readFileSync(`${process.cwd()}/src/tokens/${SITE.id}.css`, 'utf8').replace(/\s*\n\s*/g, '');
+const fav = `/fav/${SITE.id}`;
 const graph = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Organization', '@id': SITE.url + '/#org', name: SITE.nome, url: SITE.url + '/', logo: SITE.url + '/brand/u888-logo.png' },
+  { '@type': 'Organization', '@id': SITE.url + '/#org', name: SITE.nome, alternateName: ['U888', 'U88'], url: SITE.url + '/', logo: SITE.url + '/brand/u888-logo.png' },
   { '@type': 'WebSite', '@id': SITE.url + '/#site', url: SITE.url + '/', name: SITE.nome, inLanguage: 'pt-BR', publisher: { '@id': SITE.url + '/#org' } },
   { '@type': 'WebPage', '@id': canonical + '#page', url: canonical, name: title, description, inLanguage: 'pt-BR', isPartOf: { '@id': SITE.url + '/#site' } },
   ...schema ] };
@@ -24,8 +26,11 @@ const graph = { '@context': 'https://schema.org', '@graph': [
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
 <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}>
-<meta name="theme-color" content={{ guia: '#0A0708', mundo: '#07090A' }[SITE.id] || SITE.bg}>
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content={{ guia: '#F4EFE6', mundo: '#07090A', jogos: '#140A26', brasil: '#0E0B0B', play: '#06131F' }[SITE.id]}>
+<link rel="preload" href={`/fonts/${SITE.id}/display.woff2`} as="font" type="font/woff2" crossorigin>
+<Fragment set:html={`<style>${tokenCss}</style>`} />
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href={`${fav}/icon-32.png`} type="image/png" sizes="32x32"><link rel="apple-touch-icon" href={`${fav}/icon-180.png`}>
+<link rel="dns-prefetch" href="https://u888.com">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content={SITE.nome}>
 <meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={canonical}>
 <meta property="og:image" content={abs(og)}><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -49,6 +54,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [
 <main id="conteudo"><slot /></main>
 <Footer />
 {demos && <DemoModal />}
+<Conversao />
 <script>
   // parallax de mouse nos cards (seção 4.4) — desligado com reduced-motion
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(pointer:fine)').matches) {

@@ -1,0 +1,30 @@
+/* u888brasil.net — editorial esportivo brasileiro: vermelho, laranja, diagonais e placar. */
+@font-face{font-family:'Brasil Archivo';src:url(/fonts/brasil/display.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Brasil Inter';src:url(/fonts/brasil/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Brasil Mono';src:url(/fonts/brasil/mono.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Brasil Inter Fallback';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Brasil Archivo Fallback';src:local('Arial Black'),local('Arial');size-adjust:94%;ascent-override:96%;descent-override:26%;line-gap-override:0%}
+:root{--color-coal:#0E0B0B;--color-red:#E01B24;--color-orange:#FF7A1A;--color-offwhite:#FFF6EE;
+--bg-0:#0E0B0B;--bg-1:#181213;--bg-2:#22191A;--accent:#FF3B3F;--accent-2:#FF7A1A;--text:#FFF6EE;--muted:#C2AFA6;--line:rgba(255,122,26,.22);--on-accent:#140708;--chrome:#F1E2D8;
+--hd:'Brasil Archivo','Brasil Archivo Fallback','Arial Black',sans-serif;--bd:'Brasil Inter','Brasil Inter Fallback',system-ui,sans-serif;--mono:'Brasil Mono',ui-monospace,monospace;
+--hd-w:400;--hd-tt:uppercase;--hd-ls:0;--hd-lh:1.06;--hd-ws:.04em;--r:6px;
+--h1-fs:clamp(2rem,4.4vw,3.75rem);--h2-fs:clamp(1.5rem,2.8vw,2.4rem);
+--btn-r:6px;--btn-tt:uppercase;--card-r:6px;--card-bd:1px solid rgba(255,122,26,.25);--card-bg:#181213;--card-sh:0 12px 28px rgba(0,0,0,.4);--card-pad:12px;--aspect-card:16/9;--thumb-pos:50% 30%;--card-hover:translateX(4px);
+--pb1a:#FF5A5E;--pb1b:#C91D24;--pb2a:#FF9A3D;--pb2b:#D9600B;--pb1-fg:#fff}
+[data-site] .top18{background:linear-gradient(90deg,#E01B24,#FF7A1A);color:#fff;border:0}
+[data-site] .top18 b{color:#fff}
+[data-site] .hero::before{background:linear-gradient(100deg,#0E0B0B 34%,rgba(14,11,11,.75) 50%,transparent 70%),linear-gradient(0deg,#0E0B0B,transparent 35%)}
+@media(min-width:900px){[data-site] .hero .art{left:38%;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}}
+[data-site] .hero .art img{object-position:60% 35%}
+[data-site] .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#E01B24 0 60%,#FF7A1A 60% 85%,#FFF6EE 85%);z-index:1}
+[data-site] .hero h1 em{display:inline-block;transform:skewX(-6deg);color:#fff;background:#E01B24;padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+[data-site] .hero .k{display:inline-block;background:#FFF6EE;color:#0E0B0B;padding:6px 10px;transform:skewX(-8deg);font-weight:800}
+[data-site] .btn{transform:skewX(-6deg)}
+[data-site] .btn:hover{transform:skewX(-6deg) translateY(-1px)}
+[data-site] .cc{border-left:4px solid #E01B24}
+[data-site] .cc__m{color:#FFB37A}
+[data-site] .vit__hd h2::before,[data-site] .head h2::before{content:"";display:inline-block;width:.5em;height:.9em;background:#E01B24;transform:skewX(-12deg);margin-right:.35em;vertical-align:-.08em}
+[data-site] .tbl th{background:linear-gradient(90deg,#E01B24,#FF7A1A);color:#fff}
+[data-site] .tbl td{font-variant-numeric:tabular-nums}
+[data-site] .game,[data-site] .faq details,[data-site] .aside .card{border-left:4px solid #E01B24}
+[data-site] .final .box{background:linear-gradient(110deg,#E01B24,#FF7A1A);color:#fff;clip-path:polygon(0 0,100% 0,98% 100%,0 100%)}

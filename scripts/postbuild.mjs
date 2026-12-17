@@ -1,5 +1,5 @@
 // Pós-build: regra da rede = TODAS as páginas indexadas (só a 404 fica fora). Páginas < 700 palavras só geram aviso. sitemap, robots, IndexNow key e auditoria de aceite (seção 14/15).
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, rmSync, copyFileSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { SITES } from '../src/lib/sites.mjs';
 
@@ -7,6 +7,10 @@ const id = process.env.SITE_ID || 'guia';
 const S = SITES[id];
 const dist = `dist/${id}`;
 const MIN = 700;
+// isolamento por site: só as fontes, favicons e tokens deste site vão para o build
+for (const dir of ['fonts', 'fav']) for (const o of Object.keys(SITES)) if (o !== id) rmSync(`${dist}/${dir}/${o}`, { recursive: true, force: true });
+if (existsSync(`${dist}/fav/${id}/favicon.ico`)) copyFileSync(`${dist}/fav/${id}/favicon.ico`, `${dist}/favicon.ico`);
+const outrosTokens = { guia: 'Guia Fraunces', mundo: 'Mundo Grotesk', jogos: 'Jogos Anton', brasil: 'Brasil Archivo', play: 'Play Chakra' };
 const files = [];
 (function walk(d) { for (const f of readdirSync(d)) { const p = join(d, f); statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') && files.push(p); } })(dist);
 
@@ -15,7 +19,8 @@ const rows = [], erros = [], sitemap = [];
 for (const f of files) {
   let h = readFileSync(f, 'utf8');
   const rel = '/' + relative(dist, f).replace(/index\.html$/, '').replace(/\\/g, '/');
-  const main = (h.match(/<main[^>]*>([\s\S]*)<\/main>/) || [, ''])[1];
+  for (const [o, fam] of Object.entries(outrosTokens)) if (o !== id && h.includes(fam)) throw new Error(`Token de outro site (${o}) em ${rel}`);
+  const main = (h.match(/<main[^>]*>([\s\S]*)<\/main>/) || [, ''])[1].replace(/<section class="vit"[\s\S]*?<\/section>/g, ' ');
   const words = strip(main).split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
   const is404 = rel.startsWith('/404');
   let noindex = /name="robots" content="noindex/.test(h);
@@ -25,7 +30,7 @@ for (const f of files) {
   }
   // auditoria
   const title = (h.match(/<title>([^<]*)<\/title>/) || [, ''])[1];
-  const desc = (h.match(/<meta name="description" content="([^"]*)"/) || [, ''])[1];
+  const desc = (h.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1].replace(/&(#\d+|[a-z]+);/gi, "x");
   const h1s = (h.match(/<h1[\s>]/g) || []).length;
   if (h1s !== 1) erros.push(`${rel}: ${h1s} H1`);
   if (/<iframe/i.test(h)) erros.push(`${rel}: iframe no HTML inicial`);

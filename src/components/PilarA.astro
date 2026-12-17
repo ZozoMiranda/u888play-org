@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import GameCard from './GameCard.astro';
 import DemoCatalogo from './DemoCatalogo.astro';
 import { extras } from '../lib/catalogo.js';
@@ -46,11 +47,11 @@ const glossario = [
 const schema = [itemListLd(jogos), howToLd('Como criar conta na U888 em 5 passos', 'PT10M', cadastro), howToLd('Como sacar via PIX na U888', 'PT5M', saque), faqLd(faq)];
 ---
 <Layout title="Guia U888: Como Cadastrar, Depositar, Sacar e Jogar Slots" description="Guia U888 passo a passo: cadastro, depósito, saque via PIX, bônus e como escolher slots online, com glossário e dicas de jogo responsável. 18+." path="/" schema={schema} demos>
-  <link slot="head" rel="preload" as="image" href="/img/hero-guia.webp" fetchpriority="high">
+  <link slot="head" rel="preload" as="image" href="/img/hero-guia.webp" imagesrcset="/img/hero-guia-800.webp 800w, /img/hero-guia.webp 1400w" imagesizes="(max-width: 860px) 100vw, 50vw" fetchpriority="high">
 
   <section class="hero">
-    <div class="art"><img src="/img/hero-guia.webp" alt="Legionário romano do slot Reign of Rome, da Hacksaw Gaming" width="1400" height="933" fetchpriority="high"></div>
-    <div class="wrap">
+    <div class="wrap hero__in">
+      <div class="hero__txt">
       <p class="k">Guia U888 · Brasil · 18+</p>
       <h1>Guia U888: Passo a Passo para Começar e <em>Jogar Slots Online</em> no Brasil</h1>
       <p class="lead">Antes de depositar o primeiro real, vale saber o que vem pela frente: como funciona o cadastro, quais dados costumam ser pedidos para confirmar a identidade, onde ficam as regras de bônus e como sacar um prêmio sem tropeçar em detalhes.</p>
@@ -58,8 +59,11 @@ const schema = [itemListLd(jogos), howToLd('Como criar conta na U888 em 5 passos
         <a class="btn" href={AFF} rel="sponsored nofollow noopener" target="_blank">Criar conta na U888</a>
         <a class="btn ghost" href="#demos">Ver o guia de slots</a>
       </div>
+      </div>
+      <figure class="art"><img src="/img/hero-guia.webp" srcset="/img/hero-guia-800.webp 800w, /img/hero-guia.webp 1400w" sizes="(max-width: 860px) 100vw, 50vw" alt="Legionário romano do slot Reign of Rome, da Hacksaw Gaming" width="1400" height="933" fetchpriority="high"></figure>
     </div>
   </section>
+  <Vitrine />
 
   <div class="trust"><div class="wrap"><ul>
     <li><span class="b">18+</span>Conteúdo para maiores</li><li><span class="b">PIX</span>Depósito e saque explicados</li>

@@ -1,0 +1,27 @@
+/* mundou888.com — mundo noturno: vidro, mesh e lima. */
+@font-face{font-family:'Mundo Grotesk';src:url(/fonts/mundo/display.woff2) format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:'Mundo Inter';src:url(/fonts/mundo/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Mundo Mono';src:url(/fonts/mundo/mono.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Mundo Inter Fallback';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Mundo Grotesk Fallback';src:local('Arial');size-adjust:104%;ascent-override:88%;descent-override:26%;line-gap-override:0%}
+:root{--color-night:#07080C;--color-deep:#101528;--color-lime:#B8E023;
+--bg-0:#07080C;--bg-1:#0E1222;--bg-2:#151B33;--accent:#B8E023;--accent-2:#7DF0C8;--text:#EEF2F8;--muted:#9AA3B8;--line:rgba(255,255,255,.12);--on-accent:#07080C;--chrome:#C8D0E0;
+--hd:'Mundo Grotesk','Mundo Grotesk Fallback',system-ui,sans-serif;--bd:'Mundo Inter','Mundo Inter Fallback',system-ui,sans-serif;--mono:'Mundo Mono',ui-monospace,monospace;
+--hd-w:700;--hd-tt:none;--hd-ls:-.02em;--hd-lh:1.04;--hd-ws:0;--r:20px;
+--btn-r:999px;--btn-tt:none;--card-r:20px;--card-bd:1px solid rgba(255,255,255,.12);--card-bg:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));--card-sh:0 18px 40px rgba(0,0,0,.35);--card-pad:12px;--aspect-card:4/3;--thumb-pos:50% 35%;--card-hover:translateY(-4px);
+--pb1a:#C8F03A;--pb1b:#6FB52A;--pb2a:#8C6BFF;--pb2b:#4B2FC9;--pb1-fg:#07080C}
+body[data-site]{background:radial-gradient(1200px 600px at 85% -10%,rgba(125,240,200,.10),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(140,107,255,.12),transparent 60%),#07080C;background-attachment:fixed}
+[data-site] .hdr{background:rgba(7,8,12,.6);backdrop-filter:blur(14px)}
+[data-site] .hero{border:0}
+[data-site] .hero::before{background:radial-gradient(70% 90% at 0% 50%,rgba(7,8,12,.92),rgba(7,8,12,.3) 70%,transparent),linear-gradient(0deg,#07080C,transparent 35%)}
+[data-site] .hero__txt{background:rgba(10,13,24,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:clamp(24px,4vw,44px)}
+[data-site] .hero h1 em{background:linear-gradient(90deg,#B8E023,#7DF0C8);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-site] .btn{letter-spacing:.02em;font-size:14px}
+[data-site] .btn.ghost{background:rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+[data-site] .cc{backdrop-filter:blur(14px)}
+[data-site] .cc__img{border-radius:14px}
+[data-site] .cb--u{box-shadow:0 8px 24px rgba(184,224,35,.25)}
+[data-site] .game,[data-site] .faq details,[data-site] .aside .card,[data-site] .steps li,[data-site] .short a{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.12);border-radius:20px}
+[data-site] .final .box{background:linear-gradient(120deg,#B8E023,#7DF0C8);border-radius:28px}
+[data-site] .vit__b{border-radius:50%}
+[data-site] .tbl{border-radius:16px}

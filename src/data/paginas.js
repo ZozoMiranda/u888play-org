@@ -109,7 +109,7 @@ export const COMUNS = {
   },
   termos: {
     title: 'Termos e Condições', h1: 'Termos e condições',
-    description: 'Termos de uso deste site informativo sobre jogos da U888 Brasil: público 18+, natureza do conteúdo, links patrocinados, demos e limites de responsabilidade.',
+    description: 'Termos de uso deste site sobre jogos da U888 Brasil: público 18+, natureza do conteúdo, links patrocinados, demos e limites de responsabilidade.',
     secoes: [
       ['Aceite e público', ['Ao navegar por este site você concorda com estes termos. O conteúdo é destinado exclusivamente a maiores de 18 anos. Se você tem menos de 18 anos, não use o site nem os links para operadoras de apostas.']],
       ['Natureza do conteúdo', ['Este é um site editorial e informativo. Explicamos como funcionam jogos, bônus, cadastro, depósito e saque, mas não operamos apostas, não recebemos depósitos e não pagamos prêmios. Nenhum texto deste site é promessa de ganho, recomendação de investimento ou garantia de resultado. Jogos de cassino têm resultado aleatório, definido por gerador de números aleatórios certificado.']],

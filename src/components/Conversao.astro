@@ -1,0 +1,34 @@
+---
+// Barra fixa no celular (a partir de 30% de rolagem) e aviso discreto de saída no desktop (1x por sessão).
+// Nada cobre o conteúdo: a barra reserva espaço no fim da página e o aviso fica no canto, sem bloquear.
+import { affCom } from '../lib/vitrine.js';
+---
+<div class="stk" hidden>
+  <span class="stk__t">Demo grátis · 18+</span>
+  <a class="cb cb--u" href={affCom('sticky-mobile')} rel="sponsored nofollow noopener" target="_blank">Jogar na U888</a>
+  <button class="stk__x" type="button" aria-label="Fechar barra">&times;</button>
+</div>
+<aside class="exit" hidden aria-label="Antes de sair">
+  <button class="stk__x" type="button" aria-label="Fechar aviso">&times;</button>
+  <p class="exit__t">Antes de sair: teste uma demo grátis</p>
+  <p class="exit__s">Créditos fictícios, sem cadastro. Quando quiser jogar de verdade, a conta é na U888.</p>
+  <div class="cc__a"><a class="cb cb--demo" href="/#demos">Ver demos</a><a class="cb cb--u" href={affCom('exit-desktop')} rel="sponsored nofollow noopener" target="_blank">Jogar na U888</a></div>
+</aside>
+<script>
+  const ss = { get: (k: string) => { try { return sessionStorage.getItem(k); } catch { return '1'; } }, set: (k: string) => { try { sessionStorage.setItem(k, '1'); } catch {} } };
+  const stk = document.querySelector<HTMLElement>('.stk')!;
+  const mobile = matchMedia('(max-width: 899px)');
+  const onScroll = () => {
+    if (ss.get('u888-stk') || !mobile.matches) return;
+    const p = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    if (p > 0.3 && stk.hidden) { stk.hidden = false; document.body.classList.add('has-stk'); }
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  stk.querySelector('.stk__x')!.addEventListener('click', () => { stk.hidden = true; document.body.classList.remove('has-stk'); ss.set('u888-stk'); });
+  const exit = document.querySelector<HTMLElement>('.exit')!;
+  if (matchMedia('(pointer: fine) and (min-width: 900px)').matches && !ss.get('u888-exit')) {
+    const show = (e: MouseEvent) => { if (e.clientY > 0 || e.relatedTarget) return; exit.hidden = false; ss.set('u888-exit'); document.removeEventListener('mouseout', show); };
+    setTimeout(() => document.addEventListener('mouseout', show), 8000);
+  }
+  exit.querySelector('.stk__x')!.addEventListener('click', () => { exit.hidden = true; });
+</script>

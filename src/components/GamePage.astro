@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import Blocks from './Blocks.astro';
 import Faq from './Faq.astro';
@@ -35,7 +36,7 @@ const titleLen = title.length;
           <div><dt>Grade</dt><dd>{v(j.grade)}</dd></div><div><dt>Ganho máx.</dt><dd>{v(j.ganhoMax)}</dd></div>
         </dl>
         <div class="play">
-          <button class="pb demo-b" type="button" data-demo={j.slug} aria-label={`Abrir demo de ${j.nome}`}><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>Jogar demo grátis</button>
+          <button class="pb demo-b" type="button" data-demo={j.slug} aria-label={`Jogar demo grátis: ${j.nome}`}><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>Jogar demo grátis</button>
           <a class="pb real-b" href={AFF} rel="sponsored nofollow noopener" target="_blank">Jogar na U888</a>
           <small>18+. Jogue com responsabilidade.</small>
         </div>
@@ -70,4 +71,5 @@ const titleLen = title.length;
       </aside>
     </div>
   </div>
+  <Vitrine id="mais-demos-u888" titulo="Mais demos grátis na U888" ctx="rodape" eager={false} />
 </Layout>

@@ -1,0 +1,34 @@
+/* u888jogos.net — fliperama brutalista: roxo, dourado e magenta, bordas duras e sombra deslocada. */
+@font-face{font-family:'Jogos Anton';src:url(/fonts/jogos/display.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Jogos Inter';src:url(/fonts/jogos/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Jogos Mono';src:url(/fonts/jogos/mono.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Jogos Inter Fallback';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Jogos Anton Fallback';src:local('Impact');size-adjust:96%;ascent-override:118%;descent-override:32%;line-gap-override:0%}
+:root{--color-arcade:#140A26;--color-gold:#FFC42E;--color-magenta:#FF2E88;--color-purple:#7B2CBF;
+--bg-0:#140A26;--bg-1:#1D1036;--bg-2:#2A1850;--accent:#FFC42E;--accent-2:#FF2E88;--text:#F6F0FF;--muted:#B7A8D4;--line:rgba(255,196,46,.28);--on-accent:#140A26;--chrome:#E5DCF7;
+--hd:'Jogos Anton','Jogos Anton Fallback',Impact,sans-serif;--bd:'Jogos Inter','Jogos Inter Fallback',system-ui,sans-serif;--mono:'Jogos Mono',ui-monospace,monospace;
+--hd-w:400;--hd-tt:uppercase;--hd-ls:.01em;--hd-lh:1.1;--hd-ws:.06em;--r:0px;
+--btn-r:0px;--btn-tt:uppercase;--card-r:0px;--card-bd:2px solid #FFC42E;--card-bg:#1D1036;--card-sh:6px 6px 0 #FF2E88;--card-pad:12px;--aspect-card:1/1;--thumb-pos:50% 50%;--card-hover:translate(-2px,-2px);--cta-sh:4px 4px 0 #140A26;
+--pb1a:#FFD15C;--pb1b:#E6A00F;--pb2a:#FF4C9B;--pb2b:#C5146A;--pb1-fg:#140A26}
+[data-site] .hero::before{display:none}
+[data-site] .hero{background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),radial-gradient(80% 120% at 100% 0%,rgba(123,44,191,.55),transparent 60%),#140A26;border-bottom:2px solid #FFC42E}
+[data-site] .hero__in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+[data-site] .hero .art{position:relative;inset:auto;z-index:auto;aspect-ratio:1/1;border:2px solid #FFC42E;box-shadow:10px 10px 0 #FF2E88;overflow:hidden}
+[data-site] .hero .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 4px);pointer-events:none}
+[data-site] .hero .art img{object-position:50% 50%}
+[data-site] .hero h1 em{color:#FFC42E;text-shadow:3px 3px 0 #FF2E88}
+@media(max-width:860px){[data-site] .hero__in{grid-template-columns:1fr}[data-site] .hero .art{order:-1;aspect-ratio:16/10}}
+[data-site] .btn{box-shadow:4px 4px 0 #FF2E88;transition:transform .1s,box-shadow .1s}
+[data-site] .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #FF2E88}
+[data-site] .btn:active,[data-site] .cb:active{transform:translate(3px,3px);box-shadow:0 0 0 #FF2E88}
+[data-site] .btn.ghost{border:2px solid #F6F0FF;box-shadow:4px 4px 0 #7B2CBF}
+[data-site] .cb--demo{border:2px solid #F6F0FF}
+[data-site] .cb--u{border:2px solid #140A26}
+[data-site] .cc:hover{box-shadow:8px 8px 0 #FF2E88}
+[data-site] .cc__img{border:2px solid #140A26}
+[data-site] .vit__b{border:2px solid #FFC42E;border-radius:0}
+[data-site] .k{font-family:var(--mono);letter-spacing:.08em}
+[data-site] .game,[data-site] .faq details,[data-site] .aside .card,[data-site] .steps li{border:2px solid rgba(255,196,46,.6);border-radius:0;box-shadow:6px 6px 0 rgba(255,46,136,.6)}
+[data-site] .final .box{border-radius:0;box-shadow:10px 10px 0 #FF2E88}
+[data-site] .tbl th{background:#FFC42E}
+[data-site] :focus-visible{outline:3px solid #FF2E88;outline-offset:3px}

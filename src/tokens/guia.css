@@ -1,0 +1,45 @@
+/* guiau888.com — manual editorial impresso: papel, tinta e vermelho. Único site claro da rede. */
+@font-face{font-family:'Guia Fraunces';src:url(/fonts/guia/display.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Guia Inter';src:url(/fonts/guia/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Guia Mono';src:url(/fonts/guia/mono.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Guia Inter Fallback';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Guia Fraunces Fallback';src:local('Georgia');size-adjust:104%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+:root{--color-paper:#F4EFE6;--color-ink:#17120F;--color-red:#C8102E;
+--bg-0:#F4EFE6;--bg-1:#FBF8F2;--bg-2:#E9E1D2;--accent:#C8102E;--accent-2:#8F0B21;--text:#17120F;--muted:#5C524A;--line:rgba(23,18,15,.16);--on-accent:#fff;--chrome:#17120F;
+--hd:'Guia Fraunces','Guia Fraunces Fallback',Georgia,serif;--bd:'Guia Inter','Guia Inter Fallback',system-ui,sans-serif;--mono:'Guia Mono',ui-monospace,monospace;
+--hd-w:700;--hd-tt:none;--hd-ls:-.01em;--hd-lh:1.06;--hd-ws:0;--r:2px;
+--btn-r:2px;--btn-tt:uppercase;--card-r:2px;--card-bd:1px solid rgba(23,18,15,.22);--card-bg:#FBF8F2;--card-sh:none;--card-pad:14px;--aspect-card:16/9;--thumb-pos:50% 30%;--card-hover:translateY(-2px);
+--pb1a:#D9213E;--pb1b:#A50E26;--pb2a:#17120F;--pb2b:#17120F;--pb1-fg:#fff}
+[data-site] body,body[data-site]{background:var(--bg-0)}
+body[data-site]::after{opacity:.05}
+[data-site] .hdr{background:color-mix(in srgb,#F4EFE6 92%,transparent);border-bottom:2px solid var(--text)}
+[data-site] .top18{background:var(--text);color:#F4EFE6;border:0}
+[data-site] .top18 b{color:#FF8A9B}
+[data-site] .logo img,[data-site] .ftr a img{filter:invert(1) hue-rotate(180deg)}
+[data-site] .hero{border-bottom:2px solid var(--text)}
+[data-site] .hero::before{display:none}
+[data-site] .hero__in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+[data-site] .hero .art{position:relative;inset:auto;z-index:auto;aspect-ratio:4/3;border:1px solid var(--text);padding:10px;background:#FBF8F2;box-shadow:12px 12px 0 var(--accent)}
+[data-site] .hero .art img{object-position:50% 40%}
+[data-site] .hero h1 em{font-style:italic;color:var(--accent)}
+[data-site] .hero .k::before{content:"Nº 01 — ";font-family:var(--mono);color:var(--muted)}
+@media(max-width:860px){[data-site] .hero__in{grid-template-columns:1fr}[data-site] .hero .art{order:-1;aspect-ratio:16/9;box-shadow:8px 8px 0 var(--accent)}}
+[data-site] h2{border-top:1px solid var(--text);padding-top:14px}
+[data-site] .vit__hd h2,[data-site] .head h2,[data-site] .final h2,[data-site] .aside h2,[data-site] .callout h2,[data-site] .cat h2{border:0;padding:0}
+[data-site] .k{color:var(--accent);letter-spacing:.2em}
+[data-site] .cc{border-top:3px solid var(--text)}
+[data-site] .cc__std::before{content:"§ ";color:var(--muted)}
+[data-site] .btn.ghost{color:var(--text);border-color:var(--text)}
+[data-site] .final .box{background:var(--text);color:#F4EFE6;border-radius:2px}
+[data-site] .final .btn{background:var(--accent);color:#fff;border-color:var(--accent)}
+[data-site] .tbl th{background:var(--text);color:#F4EFE6}
+[data-site] .stage{background:var(--bg-2)}
+[data-site] .game{background:var(--bg-1);border:1px solid rgba(23,18,15,.22);border-radius:2px}
+[data-site] .spec div{background:#FBF8F2}
+[data-site] .faq details{background:#FBF8F2;border-radius:2px}
+[data-site] .steps li{background:#FBF8F2;border-radius:2px}
+[data-site] .ftr{background:var(--text);color:#F4EFE6}
+[data-site] .ftr a,[data-site] .ftr .note,[data-site] .ftr .legal{color:#CFC6BA}
+[data-site] .ftr .logo img,[data-site] .ftr a img{filter:none}
+[data-site] .demo__bar{background:var(--text);color:#F4EFE6}
+[data-site] .stk,[data-site] .exit{background:#FBF8F2}

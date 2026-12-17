@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import Blocks from './Blocks.astro';
 import Faq from './Faq.astro';
@@ -24,7 +25,7 @@ const pick = (...k) => k.map((x) => f[x]).find(Boolean);
 const spec = demo ? [['RTP', pick('RTP', 'RTP teórico')], ['Volatilidade', pick('Volatilidade')], ['Grade', pick('Layout', 'Grade', 'Formato')], ['Ganho máx.', pick('Ganho Máximo', 'Ganho máximo', 'Multiplicador máximo')]].filter(([, v]) => v) : [];
 const outros = jogosNet.filter((x) => x.slug !== p.slug);
 ---
-<Layout title={title} description={(p.meta.description || '').slice(0, 155)} path={path} schema={schema} demos={!!demo} og={demo ? `/img/jogos/${demo.slug}-wide.webp` : p.og}>
+<Layout title={title} description={(p.meta.description || '').slice(0, 155)} path={path} schema={schema} demos og={demo ? `/img/jogos/${demo.slug}-wide.webp` : p.og}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style={demo ? undefined : 'grid-template-columns:1fr'}>
@@ -33,7 +34,7 @@ const outros = jogosNet.filter((x) => x.slug !== p.slug);
         <h1 style="margin:14px 0 20px;max-width:24ch">{h1}</h1>
         {spec.length > 0 && <dl class="spec">{spec.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
         {demo && <div class="play">
-          <button class="pb demo-b" type="button" data-demo={demo.slug} aria-label={`Abrir demo de ${demo.nome}`}><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>Jogar demo grátis</button>
+          <button class="pb demo-b" type="button" data-demo={demo.slug} aria-label={`Jogar demo grátis: ${demo.nome}`}><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>Jogar demo grátis</button>
           <a class="pb real-b" href={AFF} rel="sponsored nofollow noopener" target="_blank">Jogar na U888</a>
           <small>Demo com créditos fictícios. 18+. Jogue com responsabilidade.</small>
         </div>}
@@ -57,4 +58,5 @@ const outros = jogosNet.filter((x) => x.slug !== p.slug);
       </aside>
     </div>
   </div>
+  <Vitrine id="mais-demos-u888" titulo="Mais demos grátis na U888" ctx="rodape" eager={false} />
 </Layout>

@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import { SITE } from '../lib/site.js';
 import { crumbLd } from '../lib/schema.js';
@@ -7,7 +8,7 @@ import { jogosArt, href, nomeCurto } from '../lib/jogosnet.js';
 const crumbs = [['Início', '/'], [SITE.artigosLabel, SITE.artigosBase]];
 const itemList = { '@type': 'ItemList', name: 'Artigos', itemListElement: jogosArt.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE.url + href(a), name: nomeCurto(a) })) };
 ---
-<Layout title={`Artigos sobre Slots e Apostas | ${SITE.nome}`} description="Artigos práticos sobre slots e apostas na U888: comparativos, free spins, Megaways, wilds e scatters, apostas mínimas e jogo responsável. 18+." path={SITE.artigosBase} schema={[crumbLd(crumbs), itemList]}>
+<Layout demos title={`Artigos sobre Slots e Apostas | ${SITE.nome}`} description="Artigos práticos sobre slots e apostas na U888: comparativos, free spins, Megaways, wilds e scatters, apostas mínimas e jogo responsável. 18+." path={SITE.artigosBase} schema={[crumbLd(crumbs), itemList]}>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style="grid-template-columns:1fr"><div><p class="k">Artigos · guia prático</p><h1 style="margin:14px 0 18px">Artigos sobre slots e apostas</h1>
@@ -16,4 +17,5 @@ const itemList = { '@type': 'ItemList', name: 'Artigos', itemListElement: jogosA
       <p>Muitos jogos citados têm demo grátis no <a href={SITE.jogosBase}>catálogo de jogos</a>. Testar dez minutos na demo antes de jogar com saldo é a forma mais simples de saber se o ritmo de um slot combina com o seu orçamento.</p></div></div></header>
     <div class="list" style="padding:20px 0 80px">{jogosArt.map((a) => <a href={href(a)}><h2>{a.meta.h1}</h2><p>{a.meta.description}</p></a>)}</div>
   </div>
+  <Vitrine id="vitrine-u888" titulo="Demos grátis em destaque na U888" ctx="hub" eager={false} />
 </Layout>

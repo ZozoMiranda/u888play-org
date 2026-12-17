@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Blocks from './Blocks.astro';
 import Faq from './Faq.astro';
 import { SITE, AFF } from '../lib/site.js';
@@ -22,19 +23,21 @@ const [h1a, ...h1b] = home.meta.h1.split(':');
 const h1 = SITE.heroH1 || (h1b.length ? `${h1a}: <em>${h1b.join(':').trim()}</em>` : h1a);
 ---
 <Layout title={home.meta.title} description={home.meta.description.slice(0, 155)} path="/" schema={schema} demos>
-  <link slot="head" rel="preload" as="image" href={SITE.hero} fetchpriority="high">
+  <link slot="head" rel="preload" as="image" href={SITE.hero} imagesrcset={`${SITE.hero.replace(".webp", "-800.webp")} 800w, ${SITE.hero} 1600w`} imagesizes="(max-width: 860px) 100vw, 50vw" fetchpriority="high">
   <section class="hero">
-    <div class="art"><img src={SITE.hero} alt={SITE.heroAlt} width="1600" height="900" fetchpriority="high"></div>
-    <div class="wrap">
+    <div class="wrap hero__in">
+      <div class="hero__txt">
       <p class="k">{SITE.nome} · guia para iniciantes · 18+</p>
       <h1 set:html={h1} />
       <p class="lead">{secoes[0].blocks[0]?.x}</p>
       <div class="ctas">{demoHome ? <button class="btn demo-b" type="button" data-demo={demoHome.slug}>Jogar demo de {demoHome.nome}</button> : <a class="btn" href="#demos">Ver demos grátis</a>}<a class="btn ghost" href={AFF} rel="sponsored nofollow noopener" target="_blank">Criar conta na U888</a></div>
+      </div>
+      <figure class="art"><img src={SITE.hero} srcset={`${SITE.hero.replace(".webp", "-800.webp")} 800w, ${SITE.hero} 1600w`} sizes="(max-width: 860px) 100vw, 50vw" alt={SITE.heroAlt} width="1600" height="900" fetchpriority="high"></figure>
     </div>
   </section>
+  <Vitrine id="demos" />
   <div class="wrap">
     <div class="prose" style="margin-top:32px;max-width:72ch"><Blocks blocks={secoes[0].blocks.slice(1)} /></div>
-    <DemoCatalogo itens={itens} titulo="Demos grátis para conhecer o jogo antes" intro="As demos são as versões oficiais dos estúdios, com créditos fictícios, e servem para entender a mecânica. Resultado na demo não indica resultado com dinheiro real." />
     <div class="article">
       <div class="prose">
         {secoes.slice(1).map((s) => <>{s.h2 && <h2>{s.h2}</h2>}<Blocks blocks={s.blocks} /></>)}

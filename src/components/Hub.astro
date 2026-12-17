@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import Vitrine from './Vitrine.astro';
 import Crumbs from './Crumbs.astro';
 import { SITE, jogos, editorial, isGuia } from '../lib/site.js';
 import { crumbLd, itemListLd } from '../lib/schema.js';
@@ -20,7 +21,7 @@ const intro = isGuia
   ? ['Este catálogo reúne oito slots da Hacksaw Gaming que você pode testar de graça, direto no navegador. A demo é a versão oficial do estúdio, com créditos fictícios, e abre em tela cheia sem cadastro.', 'Para cada jogo, a página de análise explica a mecânica principal, os bônus, como jogar e o que observar antes de colocar saldo. Os números da ficha, como RTP, volatilidade e ganho máximo, vêm do painel oficial de cada título.', 'Use a lista abaixo para comparar estilos. Quem prefere sessões mais estáveis tende a começar por Donny Dough, de volatilidade média. Quem busca potencial alto em bônus costuma olhar Reign of Rome e Pray for Three. Em qualquer caso, defina limites antes de jogar.', 'Uma forma prática de usar o catálogo é escolher dois jogos de perfis diferentes e jogar trinta giros na demo de cada um. Anote quantas vezes o recurso principal apareceu e quanto tempo o saldo fictício durou. Esse pequeno teste mostra, melhor do que qualquer número, qual ritmo combina com você.', 'Todos os jogos daqui são da Hacksaw Gaming, estúdio conhecido por mecânicas próprias como LootLines, Drop e Match-2-Win. Isso facilita comparar: a interface segue o mesmo padrão, então a diferença que você sente está na matemática e no design de cada título.']
   : ['Este catálogo reúne oito slots da Hacksaw Gaming escolhidos pela variedade visual: do traço de desenho dos anos 1930 à arte semirrealista, do neon de game show ao preto e branco gótico.', 'Cada análise começa pelo que a tela comunica, com paleta, personagens, animação e trilha, e só depois apresenta os números. A demo oficial roda na própria página, com créditos fictícios, para você conferir cada ponto.', 'Se você está começando a olhar slots pelo design, compare dois extremos: Pray for Three, quase todo monocromático, e Donny Dough, o mais saturado da seleção. A diferença mostra como cor e contraste organizam a informação na tela.', 'Ao jogar a demo, observe três coisas: se os símbolos de maior valor se destacam sem ler a tabela, se as animações de vitória atrasam o ritmo e se o som acompanha as mudanças de fase. São critérios simples que separam um slot bem produzido de um slot apenas bonito.', 'Todos os jogos daqui são da Hacksaw Gaming. A interface segue o mesmo padrão em todos, o que deixa a comparação mais justa: o que muda de um para outro é a direção de arte, a trilha e o ritmo das animações.'];
 ---
-<Layout title={title.length > 60 ? h1 : title} description={description} path={base} schema={[crumbLd(crumbs), itemListLd(jogos)]} demos>
+<Layout demos title={title.length > 60 ? h1 : title} description={description} path={base} schema={[crumbLd(crumbs), itemListLd(jogos)]} demos>
   <Crumbs items={crumbs} />
   <div class="wrap">
     <header class="art-hero" style="grid-template-columns:1fr"><div><p class="k">{SITE.jogosLabel} · Hacksaw Gaming</p><h1 style="margin:14px 0 18px">{h1}</h1><div class="prose">{intro.map((p) => <p>{p}</p>)}</div></div></header>
@@ -35,4 +36,5 @@ const intro = isGuia
     </div>
     <div style="padding-bottom:80px"><DemoCatalogo itens={extrasL} id="mais-demos" titulo="Outros estúdios: demos grátis" intro="Além da Hacksaw, estas demos oficiais de PG Soft e Pragmatic Play rodam aqui mesmo, com créditos fictícios." /></div>
   </div>
+  <Vitrine id="vitrine-u888" titulo="Demos grátis em destaque na U888" ctx="hub" eager={false} />
 </Layout>

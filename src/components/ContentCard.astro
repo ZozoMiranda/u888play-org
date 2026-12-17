@@ -1,0 +1,25 @@
+---
+// Card único da rede: mesma casca em todo lugar; o visual vem dos tokens de cada site.
+import { Image } from 'astro:assets';
+import { affCom } from '../lib/vitrine.js';
+const { d, pos = 1, ctx = 'grade', eager = false, h = 'h3' } = Astro.props;
+const imgs = import.meta.glob('../assets/jogos/*.webp', { eager: true, import: 'default' });
+const img = imgs[`../assets/jogos/${d.slug}.webp`];
+const H = h;
+const meta = [d.rtp && `RTP ${d.rtp}`, d.vol].filter(Boolean).join(' · ');
+---
+<article class="cc">
+  {d.href ? <a class="cc__img" href={d.href} tabindex="-1" aria-hidden="true">
+    <Image src={img} alt={`${d.nome}, slot da ${d.estudio} com demo grátis na U888`} widths={[240, 360, 480]} sizes="(max-width: 600px) 72vw, 260px" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager && pos === 1 ? 'high' : undefined} decoding="async" />
+  </a> : <div class="cc__img">
+    <Image src={img} alt={`${d.nome}, slot da ${d.estudio} com demo grátis na U888`} widths={[240, 360, 480]} sizes="(max-width: 600px) 72vw, 260px" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  </div>}
+  <p class="cc__std">{d.estudio}</p>
+  <H class="cc__t">{d.href ? <a href={d.href}>{d.nome}</a> : d.nome}</H>
+  <p class="cc__m">{meta}</p>
+  <div class="cc__a">
+    <button class="cb cb--demo demo-b" type="button" data-demo={d.slug} aria-label={`Jogar demo: ${d.nome}`}>Jogar demo</button>
+    <a class="cb cb--u" href={affCom(`${ctx}-${pos}-${d.slug}`)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Jogar na U888: ${d.nome}`}>Jogar na U888</a>
+  </div>
+  {d.href ? <a class="cc__g" href={d.href}>Ver guia de {d.nome.split(' (')[0]}</a> : <span class="cc__g" aria-hidden="true"></span>}
+</article>

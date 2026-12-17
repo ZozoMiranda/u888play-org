@@ -1,0 +1,31 @@
+/* u888play.org — painel de cassino ao vivo: azul, ciano, dados em mono e faixa ticker. */
+@font-face{font-family:'Play Chakra';src:url(/fonts/play/display.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Play Inter';src:url(/fonts/play/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Play Mono';src:url(/fonts/play/mono.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Play Inter Fallback';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Play Chakra Fallback';src:local('Arial');size-adjust:98%;ascent-override:96%;descent-override:26%;line-gap-override:0%}
+:root{--color-panel:#06131F;--color-blue:#1D9BF0;--color-cyan:#5FE1FF;--color-graphite:#1A2733;--color-gold:#F2C14E;
+--bg-0:#06131F;--bg-1:#0D1E2E;--bg-2:#1A2733;--accent:#5FE1FF;--accent-2:#F2C14E;--text:#EAF4FB;--muted:#8FA6B8;--line:rgba(95,225,255,.18);--on-accent:#06131F;--chrome:#C6D7E4;
+--hd:'Play Chakra','Play Chakra Fallback',system-ui,sans-serif;--bd:'Play Inter','Play Inter Fallback',system-ui,sans-serif;--mono:'Play Mono',ui-monospace,monospace;
+--hd-w:700;--hd-tt:uppercase;--hd-ls:.01em;--hd-lh:1.08;--hd-ws:.04em;--r:4px;
+--h1-fs:clamp(2.1rem,4.8vw,4rem);
+--btn-r:4px;--btn-tt:uppercase;--card-r:4px;--card-bd:1px solid rgba(95,225,255,.2);--card-bg:#0D1E2E;--card-sh:none;--card-pad:10px;--aspect-card:3/2;--thumb-pos:50% 30%;--card-hover:scale(.99);
+--pb1a:#7FE8FF;--pb1b:#1D9BF0;--pb2a:#F2C14E;--pb2b:#B8861C;--pb1-fg:#06131F}
+[data-site] .hero::before{display:none}
+[data-site] .hero{background:radial-gradient(60% 80% at 90% 10%,rgba(29,155,240,.25),transparent 60%),linear-gradient(180deg,#06131F,#081A2A)}
+[data-site] .hero__in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+[data-site] .hero .art{position:relative;inset:auto;z-index:auto;aspect-ratio:4/3;border:1px solid rgba(95,225,255,.35);border-radius:4px;overflow:hidden;box-shadow:0 0 0 6px rgba(95,225,255,.06),0 30px 80px rgba(29,155,240,.25)}
+[data-site] .hero .art img{object-position:60% 20%}
+[data-site] .hero .art::after{content:"DEMO OFICIAL";position:absolute;left:12px;top:12px;font:700 11px/1 var(--mono);letter-spacing:.08em;background:#06131F;color:#5FE1FF;border:1px solid #5FE1FF;padding:6px 8px;border-radius:2px}
+[data-site] .hero h1 em{color:#5FE1FF}
+@media(max-width:860px){[data-site] .hero__in{grid-template-columns:1fr}[data-site] .hero .art{order:-1;aspect-ratio:16/10}}
+[data-site] .top18{background:#0D1E2E;font-family:var(--mono);letter-spacing:.06em}
+[data-site] .k{font-family:var(--mono);letter-spacing:.08em;font-size:11px}
+[data-site] .cc__m{color:#5FE1FF}
+[data-site] .cc__std{color:#F2C14E}
+[data-site] .cb{font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+[data-site] .cc:hover{border-color:#5FE1FF;box-shadow:0 0 0 1px #5FE1FF inset}
+[data-site] .vit__bar span{background:linear-gradient(90deg,#1D9BF0,#5FE1FF)}
+[data-site] .spec dd,[data-site] .tbl td{font-variant-numeric:tabular-nums}
+[data-site] .final .box{background:linear-gradient(120deg,#1D9BF0,#5FE1FF);border-radius:4px}
+[data-site] .game,[data-site] .faq details,[data-site] .aside .card{border-radius:4px}

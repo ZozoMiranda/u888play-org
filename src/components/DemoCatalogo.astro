@@ -1,23 +1,13 @@
 ---
-// Cards de demo. href só quando a página do jogo existe neste site (sem links entre sites da rede).
+// Grade de demos com o mesmo card do carrossel. href só quando a página do jogo existe neste site.
+import ContentCard from './ContentCard.astro';
 const { itens = [], titulo = 'Demos grátis', intro = '', id = 'demos', h = 'h2' } = Astro.props;
 const H = h;
 ---
-<section id={id} aria-labelledby={`${id}-t`} style="margin:8px 0 40px">
+<section id={id} aria-labelledby={`${id}-t`} class="cat">
   <H id={`${id}-t`}>{titulo}</H>
-  {intro && <p style="color:var(--muted);max-width:70ch">{intro}</p>}
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:18px">
-    {itens.map((d) => (
-      <div class="card" style="display:flex;flex-direction:column;gap:10px">
-        {d.href ? <a href={d.href}><img src={`/img/jogos/${d.slug}.webp`} alt={`${d.nome}, slot da ${d.estudio}`} width="1000" height="1000" loading="lazy" style="width:100%;height:auto;border-radius:12px"></a>
-          : <img src={`/img/jogos/${d.slug}.webp`} alt={`${d.nome}, slot da ${d.estudio}`} width="1000" height="1000" loading="lazy" style="width:100%;height:auto;border-radius:12px">}
-        <p class="k" style="margin:0">{d.estudio}</p>
-        <h3 style="margin:0;font-size:19px">{d.href ? <a href={d.href}>{d.nome}</a> : d.nome}</h3>
-        {(d.rtp || d.vol) && <p style="margin:0;color:var(--muted);font-size:14px">{[d.rtp && `RTP ${d.rtp}`, d.vol].filter(Boolean).join(' · ')}</p>}
-        <div style="margin-top:auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-          <button class="btn demo-b" type="button" data-demo={d.slug} aria-label={`Abrir demo de ${d.nome}`}>Jogar demo</button>
-          {d.href && <a class="lk" href={d.href}>Ver guia</a>}
-        </div>
-      </div>))}
-  </div>
+  {intro && <p class="cat__intro">{intro}</p>}
+  <ul class="cat__g">
+    {itens.map((d, i) => <li><ContentCard d={d} pos={i + 1} ctx={`grade-${id}`} /></li>)}
+  </ul>
 </section>

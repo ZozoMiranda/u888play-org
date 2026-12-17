@@ -1,0 +1,52 @@
+---
+// Carrossel logo abaixo do banner: HTML completo no servidor, scroll-snap nativo; JS só para setas, teclado e contador.
+import ContentCard from './ContentCard.astro';
+import { SITE } from '../lib/site.js';
+import { vitrine } from '../lib/vitrine.js';
+const { titulo = 'Demos grátis em destaque na U888', id = 'vitrine', ctx = 'carrossel', eager = true } = Astro.props;
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: titulo, itemListElement: vitrine.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.nome, ...(d.href ? { url: SITE.url + d.href } : {}) })) };
+---
+<section class="vit" id={id} aria-labelledby={`${id}-t`}>
+  <div class="wrap">
+    <div class="vit__hd">
+      <div><p class="k">{vitrine.length} demos oficiais · créditos fictícios · 18+</p><h2 id={`${id}-t`}>{titulo}</h2></div>
+      <div class="vit__nav">
+        <span class="vit__n" aria-live="polite">1 / {vitrine.length}</span>
+        <button class="vit__b" type="button" data-dir="-1" aria-label="Jogos anteriores" disabled>&#8592;</button>
+        <button class="vit__b" type="button" data-dir="1" aria-label="Próximos jogos">&#8594;</button>
+      </div>
+    </div>
+    <div class="vit__track" role="region" aria-roledescription="carrossel" aria-label={titulo} tabindex="0">
+      <ul class="vit__list">
+        {vitrine.map((d, i) => <li><ContentCard d={d} pos={i + 1} ctx={ctx} eager={eager && i < 3} /></li>)}
+      </ul>
+    </div>
+    <div class="vit__bar" aria-hidden="true"><span></span></div>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</section>
+<script>
+  const init = (v: HTMLElement) => {
+    const t = v.querySelector<HTMLElement>('.vit__track')!;
+    const items = [...t.querySelectorAll<HTMLElement>('li')];
+    const [prev, next] = v.querySelectorAll<HTMLButtonElement>('.vit__b');
+    const n = v.querySelector('.vit__n')!;
+    const bar = v.querySelector<HTMLElement>('.vit__bar span')!;
+    const step = () => (items[1] ? items[1].offsetLeft - items[0].offsetLeft : t.clientWidth);
+    const go = (dir: number) => t.scrollBy({ left: dir * step(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const upd = () => {
+      const max = t.scrollWidth - t.clientWidth;
+      const i = Math.min(items.length, Math.round(t.scrollLeft / step()) + 1);
+      n.textContent = `${i} / ${items.length}`;
+      prev.disabled = t.scrollLeft < 4; next.disabled = t.scrollLeft > max - 4;
+      bar.style.width = `${Math.max(8, (t.clientWidth / t.scrollWidth) * 100)}%`;
+      bar.style.transform = `translateX(${max ? (t.scrollLeft / max) * (100 / (t.clientWidth / t.scrollWidth) - 100) : 0}%)`;
+    };
+    prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+    t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    t.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+    addEventListener('resize', upd, { passive: true }); upd();
+  };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); init(e.target as HTMLElement); } }), { rootMargin: '200px' });
+  document.querySelectorAll<HTMLElement>('.vit').forEach((v) => io.observe(v));
+</script>
